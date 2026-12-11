@@ -3,3 +3,6 @@
 brgstatic/ggxxac.html filter=lfs diff=lfs merge=lfs -text
 modded-balatro/*.data filter=lfs diff=lfs merge=lfs -text
 modded-balatro/*.pack filter=lfs diff=lfs merge=lfs -text
+ggxxacpr/*.zip filter=lfs diff=lfs merge=lfs -text
+mbaacc/*.zip filter=lfs diff=lfs merge=lfs -text
+mbaacc/mbaap/*.p filter=lfs diff=lfs merge=lfs -text
