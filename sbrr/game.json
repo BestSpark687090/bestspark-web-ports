@@ -1,0 +1,14 @@
+{
+  "title": "Silly Billy Remastered",
+  "mods": [
+    {
+      "id": "remastered",
+      "title": "Silly Billy Remastered",
+      "engine": "Psych Engine 1.0 mod",
+      "logo": "shared/images/logo.png",
+      "format": "psych",
+      "menuMusic": "shared/music/freakyMenu.ogg",
+      "menuBpm": 39
+    }
+  ]
+}

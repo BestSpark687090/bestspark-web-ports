@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="Sillynotes.png" width="388" height="388">
+  <SubTexture name="noteDown0001" x="0" y="0" width="194" height="194" frameX="-3" frameY="-3" frameWidth="194" frameHeight="271" />
+  <SubTexture name="noteLeft0001" x="194" y="0" width="194" height="194" frameX="-3" frameY="-3" frameWidth="194" frameHeight="271" />
+  <SubTexture name="noteRight0001" x="0" y="194" width="194" height="194" frameX="-3" frameY="-3" frameWidth="194" frameHeight="271" />
+  <SubTexture name="noteUp0001" x="194" y="194" width="194" height="194" frameX="-3" frameY="-3" frameWidth="194" frameHeight="271" />
+</TextureAtlas>

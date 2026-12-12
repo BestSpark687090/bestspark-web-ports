@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_freeplay.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="freeplay idle0000" x="732" y="162" width="544" height="103" frameX="-11" frameY="-122" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="freeplay idle0001" x="732" y="702" width="544" height="103" frameX="-11" frameY="-122" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="freeplay idle0002" x="732" y="432" width="544" height="103" frameX="-11" frameY="-122" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="freeplay idle0003" x="732" y="837" width="544" height="103" frameX="-11" frameY="-122" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="freeplay idle0004" x="732" y="297" width="544" height="103" frameX="-11" frameY="-122" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="freeplay idle0005" x="732" y="567" width="544" height="103" frameX="-11" frameY="-122" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="freeplay selected0000" x="0" y="837" width="732" height="135" frameX="-5" frameY="-150" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0000" x="0" y="0" width="712" height="162" frameX="-17" frameY="-137" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0001" x="712" y="0" width="721" height="145" frameX="-13" frameY="-146" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0002" x="0" y="432" width="732" height="135" frameX="-5" frameY="-150" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0003" x="0" y="567" width="732" height="135" frameX="-5" frameY="-150" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0004" x="0" y="702" width="732" height="135" frameX="-5" frameY="-150" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0005" x="0" y="162" width="732" height="135" frameX="-5" frameY="-150" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0006" x="0" y="297" width="732" height="135" frameX="-5" frameY="-150" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="freeplay confirmed0007" x="0" y="837" width="732" height="135" frameX="-5" frameY="-150" frameWidth="740" frameHeight="456"/>
+</TextureAtlas>

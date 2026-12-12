@@ -1,0 +1,101 @@
+import flixel.FlxSprite;
+import flixel.tweens.FlxTween;
+import flixel.util.FlxTimer;
+import funkin.play.PlayState;
+
+class GhostSystem
+{
+	public static var ghost:FlxSprite;
+
+	public static var oppghostMove:Float = 300;
+	public static var oppghostAlpha:Float = 0.7;
+	public static var oppghostDelay:Float = 0.3;
+
+	public static var oppoffX:Float = 0;
+	public static var oppoffY:Float = 15;
+
+	public static var oppdoubleNoteName:String = "No Animation";
+
+	// ==============================
+	// INIT (onCreatePost)
+	// ==============================
+	public static function init()
+	{
+		var ps = PlayState.instance;
+		var dad = ps.dad;
+
+		ghost = new FlxSprite(dad.x + oppoffX, dad.y - oppoffY);
+
+		// usar sprites del dad (IMPORTANTE)
+		ghost.frames = dad.frames;
+
+		// animaciones BIG del JSON
+		ghost.animation.addByPrefix("0", "ElLeftBIG", 24, false);
+		ghost.animation.addByPrefix("1", "ElDownBIG", 24, false);
+		ghost.animation.addByPrefix("2", "ElUpBIG", 24, false);
+		ghost.animation.addByPrefix("3", "ElRightBIG", 24, false);
+
+		ghost.alpha = 0;
+
+		ps.add(ghost);
+		ps.setObjectOrder(ghost, ps.getObjectOrder(ps.dadGroup) - 1);
+	}
+
+	// ==============================
+	// NOTE HIT (opponentNoteHit original)
+	// ==============================
+	public static function hit(noteData:Int, noteType:String)
+	{
+		if (noteType != oppdoubleNoteName) return;
+
+		var ps = PlayState.instance;
+		var dad = ps.dad;
+
+		// aparece ghost
+		ghost.alpha = oppghostAlpha;
+		ghost.visible = true;
+
+		FlxTween.cancelTweensOf(ghost);
+
+		// mover a la izquierda (igual Lua)
+		FlxTween.tween(ghost, {
+			x: dad.x - oppoffX - oppghostMove
+		}, 0.25, {ease: FlxTween.sineOut});
+
+		// animación según nota
+		switch(noteData)
+		{
+			case 0: ghost.animation.play("0");
+			case 1: ghost.animation.play("1");
+			case 2: ghost.animation.play("2");
+			case 3: ghost.animation.play("3");
+		}
+
+		// volver después
+		new FlxTimer().start(oppghostDelay, function(_)
+		{
+			FlxTween.tween(ghost, {
+				x: dad.x + oppoffX,
+				alpha: 0
+			}, 0.5, {ease: FlxTween.quartIn});
+		});
+	}
+
+	// ==============================
+	// UPDATE (seguir al dad)
+	// ==============================
+	public static function update()
+	{
+		var ps = PlayState.instance;
+		var dad = ps.dad;
+
+		if (ghost == null || dad == null) return;
+
+		// follow base position
+		if (ghost.alpha <= 0)
+		{
+			ghost.x = dad.x + oppoffX;
+			ghost.y = dad.y - oppoffY;
+		}
+	}
+}

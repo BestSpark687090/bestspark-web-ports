@@ -1,0 +1,43 @@
+{
+ "version": "2.2.4",
+ "songName": "Rewriting Reality",
+ "artist": "churgneygurgney Ironik0422 duccly spacenautics honkish",
+ "charter": "RSB",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "bfurself_RR",
+   "opponent": "evilLookalike-RR",
+   "opponentVocals": [
+    "evilLookalike-RR"
+   ],
+   "playerVocals": [
+    "bfurself_RR"
+   ]
+  },
+  "stage": "billy-RR",
+  "noteStyle": "funkin",
+  "ratings": {
+   "normal": 11,
+   "hard": 15,
+   "silly billy": 0,
+   "silly bily": 0
+  },
+  "album": "silly-billy-RR",
+  "previewEnd": 0
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 173,
+   "n": 1,
+   "d": 2,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="assets v.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="40" y="40" width="219" height="146"/>
+	<SubTexture name="idle0001" x="40" y="40" width="219" height="146"/>
+	<SubTexture name="idle0002" x="40" y="188" width="218" height="145" frameX="-1" frameY="-1" frameWidth="219" frameHeight="146"/>
+	<SubTexture name="idle0003" x="40" y="188" width="218" height="145" frameX="-1" frameY="-1" frameWidth="219" frameHeight="146"/>
+	<SubTexture name="idle0004" x="40" y="188" width="218" height="145" frameX="-1" frameY="-1" frameWidth="219" frameHeight="146"/>
+</TextureAtlas>

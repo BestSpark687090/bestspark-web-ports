@@ -1,0 +1,113 @@
+import funkin.play.PlayState;
+import funkin.Conductor;
+import flixel.FlxG;
+import funkin.play.event.ScriptedSongEvent;
+import funkin.Preferences;
+
+class SillyFlash extends ScriptedSongEvent
+{
+	public function new()
+	{
+		super("SillyFlash");
+	}
+
+	override function handleEvent(data):Void
+	{
+		if (PlayState.instance == null) return;
+		if (PlayState.instance.isMinimalMode) return;
+		if (!Preferences.flashingLights) return;
+
+		var duration:Float = data.getFloat("duration");
+		var color:Int = data.getInt("color");
+		var applyToHud:Bool = data.getBool("applyToHud");
+
+		// Defaults seguros
+		if (duration <= 0) duration = 4;
+		if (color < 0) color = 12;
+
+		var finalColor:Int = getColor(color);
+		var durSeconds:Float = (Conductor.instance.stepLengthMs * duration) / 1000;
+
+		if (!applyToHud)
+		{
+			FlxG.camera.flash(finalColor, durSeconds / PlayState.instance.playbackRate);
+		}
+		else
+		{
+			if (PlayState.instance.camHUD != null)
+			{
+				PlayState.instance.camHUD.flash(finalColor, durSeconds / PlayState.instance.playbackRate);
+			}
+		}
+	}
+
+	function getColor(color:Int):Int
+	{
+		switch (color)
+		{
+			case 0: return 0xFF000000; // Black
+			case 1: return 0xFF0000FF; // Blue
+			case 2: return 0xFFA52A2A; // Brown
+			case 3: return 0xFF00FFFF; // Cyan
+			case 4: return 0xFF808080; // Gray
+			case 5: return 0xFF008000; // Green
+			case 6: return 0xFF00FF00; // Lime
+			case 7: return 0xFFFF00FF; // Magenta
+			case 8: return 0xFFFFA500; // Orange
+			case 9: return 0xFF800080; // Purple
+			case 10: return 0xFFFF0000; // Red
+			case 11: return 0x00000000; // Transparent
+			case 12: return 0xFFFFFFFF; // White
+			case 13: return 0xFFFFFF00; // Yellow
+			default: return 0xFFFFFFFF;
+		}
+	}
+
+	override function getTitle()
+	{
+		return "SillyFlash";
+	}
+
+	override function getEventSchema()
+	{
+		return [
+			{
+				name: "duration",
+				title: "Duration",
+				defaultValue: 4.0,
+				step: 0.5,
+				min: 0.5,
+				type: "float",
+				units: "steps"
+			},
+			{
+				name: "applyToHud",
+				title: "Apply to HUD",
+				defaultValue: false,
+				type: "bool"
+			},
+			{
+				name: "color",
+				title: "Color",
+				defaultValue: 12,
+				type: "enum",
+				keys: [
+					"Black" => 0,
+					"Blue" => 1,
+					"Brown" => 2,
+					"Cyan" => 3,
+					"Gray" => 4,
+					"Green" => 5,
+					"Lime" => 6,
+					"Magenta" => 7,
+					"Orange" => 8,
+					"Purple" => 9,
+					"Red" => 10,
+					"Transparent" => 11,
+					"White" => 12,
+					"Yellow" => 13
+				]
+			}
+		];
+	}
+}

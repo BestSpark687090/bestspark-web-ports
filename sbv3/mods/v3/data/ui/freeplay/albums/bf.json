@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "name":"silly-billy-RR" ,
+  "bgAsset": "freeplay/silly_billy_bg_RR",
+  "selectorAsset": "freeplay/freeplaySelector/silly-billy-RR",
+  "numbersAsset": "digital_numbers",
+  "capsuleAsset": "freeplay/freeplayCapsule/capsule/freeplayCapsule",
+  "capsuleTextColors": ["#00ccff", "#00ccff"],
+  "startDelay": 1.0
+}

@@ -1,0 +1,49 @@
+import funkin.play.PlayStatePlaylist;
+import funkin.play.PlayState;
+import funkin.ui.freeplay.FreeplayState;
+//import funkin.ui.transition.StickerSubState;
+import funkin.modding.module.Module;
+import flixel.FlxG;
+import Std;
+
+class StoryModeForSillyTMISTB extends Module
+{
+	public function new()
+    {
+        super('storyModeForSillyTMISTB');
+    }  
+
+    function isInFreeplay(){
+        return Std.isOfType(FlxG.state.subState, FreeplayState);
+    }
+
+    function onUpdate(event)
+    {
+        super.onUpdate(event);
+
+        if (isInFreeplay())
+        {
+            if (FreeplayState.rememberedSongId == 'the-man-i-swore-to-be')
+                PlayStatePlaylist.isStoryMode = false; // <--- uinico cambio xd
+            else
+                PlayStatePlaylist.isStoryMode = false;
+        }
+    }
+    function onSongEnd(event)
+    {
+        super.onSongEnd(event);
+        if (PlayState.instance == null) return;
+
+        if (PlayState.instance.currentSong.id == 'the-man-i-swore-to-be')
+            PlayStatePlaylist.isStoryMode = false;
+    }
+    
+    public function onSubStateOpenBegin(event):Void 
+    {
+        super.onSubStateOpenBegin(event);
+        
+        //if (Std.isOfType(event.targetState, StickerSubState)) {
+            //if (PlayState.instance != null) PlayState.instance.camHUD.filters = [];
+        //} 
+    }
+}

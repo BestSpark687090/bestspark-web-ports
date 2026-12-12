@@ -1,0 +1,236 @@
+import funkin.play.PlayState;
+import funkin.modding.module.Module;
+import funkin.Preferences;
+import flixel.FlxCamera;
+import flixel.FlxCameraFollowStyle;
+import funkin.Paths;
+import flixel.util.FlxTimer;
+import flixel.FlxG;
+import flixel.FlxSprite;
+import StringTools;
+
+class OpponentStrumlineCover extends Module {
+	public function new()
+    {
+        super('opponentStrumlineCover', 998);
+    }
+
+    var game;
+    var cameraNotes:FlxCamera;
+
+    var updateNotes:Bool = true;
+    var firstLoad:Bool = true;
+    var oppNotesAlpha:Float = 0.5;
+
+    var covers:Array<FlxSprite> = [];
+    var coverColors:Array<String> = ['Purple', 'Blue', 'Green', 'Red'];
+
+    inline function isTargetSong():Bool {
+        if (PlayState.instance == null || PlayState.instance.currentSong == null) return false;
+        var id = PlayState.instance.currentSong.id;
+        return id != null && id.toLowerCase() == "silly-billy-cover";
+    }
+
+    public function onCountdownStart(event):Void {
+        super.onCountdownStart(event);
+        if (!isTargetSong()) return;
+
+        game = PlayState.instance;
+
+        if (firstLoad)
+        {
+            cameraNotes = new FlxCamera(0, 0, 1280, 720, 1);
+            cameraNotes.bgColor = 0x00000000;
+            
+            insertFlxCamera(FlxG.cameras.list.indexOf(game.camGame), cameraNotes, false);
+            cameraNotes.follow(game.cameraFollowPoint, FlxCameraFollowStyle.LOCKON, 0.04);
+            cameraNotes.alpha = 0.75;
+
+            game.opponentStrumline.cameras = [cameraNotes];
+            game.opponentStrumline.y = Preferences.downscroll ? game.opponentStrumline.y - 150 : game.opponentStrumline.y - 300;
+            game.opponentStrumline.x += 300;
+            game.opponentStrumline.alpha = oppNotesAlpha;
+            game.opponentStrumline.scale.set(0.9, 0.9);
+
+            game.opponentStrumline.strumlineNotes.forEach((strum) -> {
+                strum.x += (strum.direction * 115);
+            });
+
+            setupNoteHoldCoverSprite();
+        }
+    }
+
+    public function onPause(event):Void {
+        super.onPause(event);
+        if (!isTargetSong()) return;
+        updateNotes = false;
+    }
+
+    public function onResume(event):Void {
+        super.onResume(event);
+        if (!isTargetSong()) return;
+        updateNotes = true;
+    }
+
+    public function onSongEnd(event):Void {
+        super.onSongEnd(event);
+        if (!isTargetSong()) return;
+        if (cameraNotes != null) cameraNotes.filters = [];
+    }
+    
+    public function onSongStart(event):Void {
+        super.onSongStart(event);
+        if (!isTargetSong()) return;
+        firstLoad = false;
+    }
+    
+    public function onNoteIncoming(ev):Void {
+        super.onNoteIncoming(ev);
+        if (!isTargetSong()) return;
+
+        if (!ev.note.noteData.getMustHitNote()){
+            var strumlineX = game.opponentStrumline.strumlineNotes.members[ev.note.direction].x + 26;
+            ev.note.x = strumlineX;
+            ev.note.scale.set(0.9,0.9);
+
+            if (ev.note.noteData.length > 0 && ev.note.holdNoteSprite != null)
+            {
+                ev.note.holdNoteSprite.x = strumlineX + 27;
+                ev.note.holdNoteSprite.set_alpha(oppNotesAlpha);
+                ev.note.holdNoteSprite.updateHitbox();
+            }
+        }
+    }
+
+    override public function onNoteHit(event)
+    {
+        super.onNoteHit(event);
+        if (!isTargetSong()) return;
+
+        if (!event.note.noteData.getMustHitNote()){
+            if (event.note.noteData.length > 0 && event.note.holdNoteSprite != null) {
+                var holdNote = event.note.holdNoteSprite;
+
+                new FlxTimer().start(0.001, function(tmr) {
+                    if (holdNote != null) holdNote.set_alpha(oppNotesAlpha);
+                });
+
+                playNoteHoldCover(event.note.noteData.getDirection(), 'start');
+            }
+        }
+    }
+
+    public function onUpdate(event):Void {
+        super.onUpdate(event);
+        if (!isTargetSong()) return;
+
+        if (game == null || game.opponentStrumline == null) return;
+
+        if (game.opponentStrumline.noteHoldCovers != null)
+            game.opponentStrumline.noteHoldCovers.visible = false;
+
+        if (cameraNotes != null) {
+            cameraNotes.zoom = game.camGame.zoom;
+            cameraNotes.targetOffset = FlxG.camera.targetOffset;
+        }
+
+        noteHoldCoverUpdate();
+
+        if (!updateNotes) return;
+
+        for (note in game.opponentStrumline.notes) {
+            var opponentSine = (0.4 + Math.sin((note.y + 160) * 0.006)) * 161;
+
+            if (Preferences.downscroll)
+                note.y -= opponentSine;
+            else
+                note.y += opponentSine;
+
+            if (note.holdNoteSprite != null) {
+                if (Preferences.downscroll)
+                    note.holdNoteSprite.y -= opponentSine;
+                else
+                    note.holdNoteSprite.y += opponentSine;
+            }
+        }
+    }
+
+    function noteHoldCoverUpdate(){
+        if (covers == null || game == null) return;
+
+        for (index in 0...game.opponentStrumline.strumlineNotes.length) {
+            if (index >= covers.length) continue;
+
+            covers[index].x = game.opponentStrumline.strumlineNotes.members[index].x - 80;
+            covers[index].y = game.opponentStrumline.strumlineNotes.members[index].y - 70;
+
+            var oppStrumNotes = game.opponentStrumline.strumlineNotes;
+            if (oppStrumNotes.members[index].getCurrentAnimation() == "static")
+                covers[index].visible = false;
+        }
+
+        for (index in 0...covers.length) {
+            if (covers[index].animation != null &&
+                StringTools.startsWith(covers[index].animation.name, 'holdCoverStart') &&
+                covers[index].animation.finished)
+            {
+                playNoteHoldCover(index, 'continue');
+            }
+        }
+    }
+
+    function playNoteHoldCover(index:Int, state:String) {
+        if (index >= covers.length) return;
+
+        covers[index].visible = true;
+
+        switch (state)
+        {
+            case 'start':
+                covers[index].animation.play('holdCoverStart'+coverColors[index]);
+            case 'continue':
+                covers[index].animation.play('holdCover'+coverColors[index]);
+        }
+    }
+
+    function setupNoteHoldCoverSprite() {
+        covers = [];
+
+        for (i in 0...4) {
+            var spr = new FlxSprite();
+            spr.frames = Paths.getSparrowAtlas('holdCover'+ coverColors[i]);
+
+            spr.animation.addByPrefix('holdCoverStart'+ coverColors[i], 'holdCoverStart'+ coverColors[i] +'0', 24, false);
+            spr.animation.addByPrefix('holdCover'+ coverColors[i], 'holdCover'+ coverColors[i] + '0', 24, true);
+            spr.animation.addByPrefix('holdCoverEnd'+ coverColors[i], 'holdCoverEnd'+ coverColors[i] + '0', 24, false);
+
+            spr.animation.play('holdCoverEnd'+coverColors[i]);
+            spr.cameras = [cameraNotes];
+
+            game.add(spr);
+            spr.scale.set(1.15,1.15);
+
+            covers.push(spr);
+        }
+    }
+
+    public function onStateChangeEnd(event):Void {
+        super.onStateChangeEnd(event);
+        if (!Std.isOfType(event.targetState, PlayState)) firstLoad = true;
+    }
+
+    function insertFlxCamera(idx:Int,cam:FlxCamera,defDraw:Bool) {
+        var cameras = [
+            for (i in FlxG.cameras.list) {
+                cam: i,
+                defaultDraw: FlxG.cameras.defaults.contains(i)
+            }
+        ];
+    
+        for(i in cameras) FlxG.cameras.remove(i.cam, false);
+    
+        cameras.insert(idx, {cam: cam,defaultDraw: defDraw});
+    
+        for (i in cameras) FlxG.cameras.add(i.cam,i.defaultDraw);
+    }
+}

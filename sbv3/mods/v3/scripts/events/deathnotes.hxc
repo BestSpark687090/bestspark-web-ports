@@ -1,0 +1,52 @@
+import funkin.play.notes.notekind.NoteKind;
+import funkin.play.PlayState;
+import funkin.Highscore;
+
+class DeathNote extends NoteKind
+{
+	public function new(noteKind:String, description:String = "", ?noteStyleId:String, ?params:Array<NoteKindParam>)
+	{
+		super("SillyDeath", "Death Note (Silly)", "SillyDeath", []);
+	}
+
+	function onUpdate(event)
+	{
+		super.onUpdate(event);
+	}
+
+	function onNoteIncoming(event)
+	{
+		super.onNoteIncoming(event);
+		if (event.note.kind == "SillyDeath")
+		{
+			event.note.lowPriority = true;
+			event.note.offset.y = 90;
+		} 
+	}
+
+	function onNoteMiss(event:NoteScriptEvent)
+	{
+		if (event.note.noteData.kind == "SillyDeath")
+		{
+			event.cancelEvent();
+			Highscore.tallies.totalNotes--;
+		}
+	}
+
+	function onNoteHit(event:HitNoteScriptEvent)
+	{  
+		if (event.judgement == "perfect")
+		{
+			super.onNoteHit(event);
+			return;
+		}
+
+		if (event.note.noteData.kind == "SillyDeath")
+		{
+			event.cancelEvent();
+
+			PlayState.instance.playerStrumline.killNote(event.note);
+			PlayState.instance.health = -1;
+		}	
+	}
+}

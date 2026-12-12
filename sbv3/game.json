@@ -1,0 +1,18 @@
+{
+  "title": "Silly Billy v3",
+  "mods": [
+    {
+      "id": "v3",
+      "title": "Silly Billy v3",
+      "engine": "V-Slice 0.8 mod",
+      "logo": "images/logoSilly.png",
+      "format": "vslice",
+      "menuMusic": "music/freakyMenu.ogg",
+      "menuBpm": 102,
+      "mainMenu": [
+        "freeplay",
+        "options"
+      ]
+    }
+  ]
+}

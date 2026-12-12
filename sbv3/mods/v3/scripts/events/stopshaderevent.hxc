@@ -1,0 +1,38 @@
+import funkin.play.PlayState;
+import funkin.modding.module.Module;
+import funkin.modding.events.ScriptEvent;
+import funkin.graphics.shaders.AdjustColorShader;
+
+class SwapStageShaderEvent extends Module
+{
+    public function new()
+    {
+        super("SwapStageShader");
+    }
+
+    public override function onSongEvent(scriptEvent:SongEventScriptEvent)
+    {
+        super.onSongEvent(scriptEvent);
+
+        if (scriptEvent.eventData.eventKind == "SwapStageShader")
+        {
+            // هنا مباشرة اختار الشادر اللي تبيه بدل النص
+            var newShader = new AdjustColorShader(); // أو أي كلاس شادر آخر
+
+            var stage = PlayState.instance.currentStage;
+
+            // مسح أي شادر موجود على الشخصيات
+            var characters = [stage.getBoyfriend(), stage.getGirlfriend(), stage.getDad()];
+            for (char in characters)
+            {
+                if (char != null) char.shader = null;
+            }
+
+            // طبق الشادر الجديد
+            for (char in characters)
+            {
+                if (char != null) char.shader = newShader;
+            }
+        }
+    }
+}

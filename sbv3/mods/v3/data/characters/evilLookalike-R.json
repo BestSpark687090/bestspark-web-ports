@@ -1,0 +1,209 @@
+{
+	"version": "1.0.0",
+	"renderType": "multisparrow",
+	"offsets": [
+		0,
+		0
+	],
+	"danceEvery": 1,
+	"scale": 1,
+	"name": "Lookalike",
+	"flipX": false,
+	"singTime": 6.1,
+	"startingAnimation": "idle",
+	"isPixel": false,
+	"assetPath": "characters/Lookalike_Assets_R",
+	"healthIcon": {
+		"offsets": [
+			0,
+			0
+		],
+		"isPixel": false,
+		"scale": 1,
+		"flipX": false,
+		"id": "dad"
+	},
+	"animations": [
+		{
+			"flipY": false,
+			"offsets": [
+				-12,
+				3
+			],
+			"frameRate": 24,
+			"prefix": "ElIdleBIG",
+			"flipX": false,
+			"looped": false,
+			"name": "idle"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				102,
+				33
+			],
+			"frameRate": 24,
+			"prefix": "ElLeftBIG",
+			"flipX": false,
+			"looped": false,
+			"name": "singLEFT",
+			"cameraOffsets": [
+				-30,
+				0
+			]
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				9,
+				-128
+			],
+			"frameRate": 24,
+			"prefix": "ElDownBIG",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWN",
+			"indices": [
+				0,
+				1,
+				2,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				156,
+				280
+			],
+			"frameRate": 24,
+			"prefix": "ElUpBIG",
+			"flipX": false,
+			"looped": false,
+			"name": "singUP"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-22,
+				31
+			],
+			"frameRate": 24,
+			"prefix": "ElRightBIG",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHT"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-81,
+				-460
+			],
+			"frameRate": 24,
+			"prefix": "ElIdleSMALL",
+			"flipX": false,
+			"looped": false,
+			"name": "idle-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-24,
+				-437
+			],
+			"frameRate": 24,
+			"prefix": "ElLeftSMALL",
+			"flipX": false,
+			"looped": false,
+			"name": "singLEFT-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-78,
+				-507
+			],
+			"frameRate": 24,
+			"prefix": "ElDownSMALL",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWN-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-102,
+				-407
+			],
+			"frameRate": 24,
+			"prefix": "ElUpSMALL",
+			"flipX": false,
+			"looped": false,
+			"name": "singUP-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-90,
+				-457
+			],
+			"frameRate": 24,
+			"prefix": "ElRightSMALL",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHT-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				62,
+				2
+			],
+			"frameRate": 24,
+			"assetPath": "characters/Lookalike_Alt_R",
+			"prefix": "ElUngrow0",
+			"flipX": false,
+			"looped": false,
+			"name": "shrink",
+			"indices": [0,1,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32]
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				62,
+				2
+			],
+			"frameRate": 24,
+			"assetPath": "characters/Lookalike_Alt_R",
+			"prefix": "ElUngrow0",
+			"flipX": false,
+			"looped": false,
+			"name": "shrinkAnim",
+			"indices": [0,1,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32]
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				101,
+				143
+			],
+			"frameRate": 24,
+			"assetPath": "characters/unshrink_R",
+			"prefix": "ElUnshrink0",
+			"flipX": false,
+			"looped": false,
+			"name": "unshrink"
+		}
+	]
+}

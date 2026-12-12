@@ -1,0 +1,182 @@
+{
+	"version": "1.0.0",
+	"renderType": "multisparrow",
+	"offsets": [
+		0,
+		0
+	],
+	"danceEvery": 1,
+	"scale": 0.95,
+	"name": "bf-urself",
+	"flipX": true,
+	"cameraOffsets": [
+		0,
+		0
+	],
+	"singTime": 6.1,
+	"startingAnimation": "idle",
+	"isPixel": false,
+	"assetPath": "characters/Yourself_BF_Assets_RR",
+	"healthIcon": {
+		"offsets": [
+			0,
+			0
+		],
+		"id": "bfurself",
+		"flipX": false,
+		"isPixel": false,
+		"scale": 1
+	},
+	"animations": [
+		{
+			"flipY": false,
+			"offsets": [
+				4,
+				5
+			],
+			"frameRate": 24,
+			"prefix": "BFIdle0",
+			"flipX": false,
+			"looped": false,
+			"name": "idle"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				48,
+				4
+			],
+			"frameRate": 24,
+			"prefix": "BFLeft0",
+			"flipX": false,
+			"looped": false,
+			"name": "singLEFT"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-6,
+				-29
+			],
+			"frameRate": 24,
+			"prefix": "BFDown0",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWN"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-16,
+				35
+			],
+			"frameRate": 24,
+			"prefix": "BFUp0",
+			"flipX": false,
+			"looped": false,
+			"name": "singUP"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-22,
+				9
+			],
+			"frameRate": 24,
+			"prefix": "BFRight0",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHT"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				60,
+				0
+			],
+			"frameRate": 24,
+			"prefix": "BFLeftALT",
+			"flipX": false,
+			"looped": false,
+			"name": "singLEFT-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				57,
+				75
+			],
+			"frameRate": 24,
+			"prefix": "BFDownALT",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWN-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				37,
+				40
+			],
+			"frameRate": 24,
+			"prefix": "BFUpALT",
+			"flipX": false,
+			"looped": false,
+			"name": "singUP-alt"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-30,
+				6
+			],
+			"frameRate": 24,
+			"prefix": "BFRightALT",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHT-alt"
+		},
+		{
+			"offsets": [
+				-37,
+				11
+			],
+			"prefix": "BF dies",
+			"scale": 1.25,
+			"flipX": false,
+			"looped": false,
+			"name": "firstDeath",
+			"flipY": false,
+			"assetPath": "characters/BOYFRIEND",
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				4,
+				5
+			],
+			"prefix": "BF Dead Loop",
+			"scale": 1.25,
+			"flipX": false,
+			"looped": true,
+			"name": "deathLoop",
+			"flipY": false,
+			"assetPath": "characters/BOYFRIEND",
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				-37,
+				69
+			],
+			"prefix": "BF Dead confirm",
+			"scale": 1.25,
+			"flipX": false,
+			"looped": false,
+			"name": "deathConfirm",
+			"flipY": false,
+			"assetPath": "characters/BOYFRIEND",
+			"frameRate": 24
+		}
+	]
+}

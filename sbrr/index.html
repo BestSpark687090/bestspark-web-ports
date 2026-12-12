@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FNF Web Port</title>
+<link rel="stylesheet" href="style.css">
+<script src="vendor/fengari-web.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" width="1280" height="720"></canvas>
+
+  <section class="screen" id="boot">
+    <h1><span id="bootTitle">Friday Night Funkin'</span><small>web port</small></h1>
+    <p id="bootStatus">Reading mod…</p>
+    <button id="startBtn" hidden>Click to start</button>
+  </section>
+
+  <section class="screen" id="loading" hidden>
+    <p id="loadStatus">Loading…</p>
+  </section>
+
+  <div id="toasts"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+import funkin.play.PlayState;
+import funkin.play.event.ScriptedSongEvent;
+import flixel.FlxG;
+
+class SillyShake extends ScriptedSongEvent
+{
+    public function new()
+    {
+        super("SillyShake");
+    }
+
+    // Valores por defecto
+    public var DEFAULT_CAMGAME_INTENSITY:Float = 0.02;
+    public var DEFAULT_CAMHUD_INTENSITY:Float = 0.01;
+    public var DEFAULT_CAMMIRROR_INTENSITY:Float = 0.02; // nuevo
+    public var DEFAULT_DURATION:Float = 0.2; // en segundos
+    public var DEFAULT_DIRECTION:Int = 2;
+
+    override function handleEvent(data):Void
+    {
+        if (PlayState.instance == null) return;
+        if (PlayState.instance.isMinimalMode) return;
+
+        var intensity_CamGame:Float = data.getFloat('intensityCamGame') != null 
+            ? data.getFloat('intensityCamGame') 
+            : DEFAULT_CAMGAME_INTENSITY;
+
+        var intensity_CamHUD:Float = data.getFloat('intensityCamHUD') != null 
+            ? data.getFloat('intensityCamHUD') 
+            : DEFAULT_CAMHUD_INTENSITY;
+
+        var intensity_CamMirror:Float = data.getFloat('intensityCamMirror') != null 
+            ? data.getFloat('intensityCamMirror') 
+            : DEFAULT_CAMMIRROR_INTENSITY;
+
+        var duration:Float = data.getFloat('duration') != null 
+            ? data.getFloat('duration') 
+            : DEFAULT_DURATION;
+
+        var direction:Int = data.getInt('direction') != null 
+            ? data.getInt('direction') 
+            : DEFAULT_DIRECTION;
+
+        if (duration <= 0) return;
+
+        var dir:Int;
+        switch(direction)
+        {
+            case 0: dir = 0x01; // horizontal
+            case 1: dir = 0x10; // vertical
+            default: dir = 0x11; // ambos
+        }
+
+        // Shake del juego
+        if (intensity_CamGame > 0 && PlayState.instance.camGame != null)
+        {
+            PlayState.instance.camGame.shake(intensity_CamGame, duration, null, true, dir);
+        }
+
+        // Shake del HUD
+        if (intensity_CamHUD > 0 && PlayState.instance.camHUD != null)
+        {
+            PlayState.instance.camHUD.shake(intensity_CamHUD, duration, null, true, dir);
+        }
+
+        // Shake de la cámara espejo
+        if (intensity_CamMirror > 0 && PlayState.instance.camMirror != null)
+        {
+            PlayState.instance.camMirror.shake(intensity_CamMirror, duration, null, true, dir);
+        }
+    }
+
+    override function getTitle() { return "SillyShake"; }
+
+    override function getIconPath() { return 'ui/chart-editor/events/cameraShake'; }
+
+    override function getEventSchema()
+    {
+        return [
+            {
+                name: 'intensityCamGame',
+                title: 'CamGame Intensity',
+                defaultValue: DEFAULT_CAMGAME_INTENSITY,
+                step: 0.001,
+                min: 0,
+                type: "float",
+                units: 'x'
+            },
+            {
+                name: 'intensityCamHUD',
+                title: 'CamHUD Intensity',
+                defaultValue: DEFAULT_CAMHUD_INTENSITY,
+                step: 0.001,
+                min: 0,
+                type: "float",
+                units: 'x'
+            },
+            {
+                name: 'intensityCamMirror',
+                title: 'CamMirror Intensity',
+                defaultValue: DEFAULT_CAMMIRROR_INTENSITY,
+                step: 0.001,
+                min: 0,
+                type: "float",
+                units: 'x'
+            },
+            {
+                name: 'duration',
+                title: 'Duration (Seconds)',
+                defaultValue: DEFAULT_DURATION,
+                step: 0.05,
+                min: 0.05,
+                type: "float",
+                units: 's'
+            },
+            {
+                name: 'direction',
+                title: 'Direction',
+                defaultValue: DEFAULT_DIRECTION,
+                type: "enum",
+                keys: [
+                    "Horizontal" => 0,
+                    "Vertical" => 1,
+                    "Both" => 2
+                ]
+            }
+        ];
+    }
+}

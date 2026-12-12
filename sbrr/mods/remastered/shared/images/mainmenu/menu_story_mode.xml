@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_story_mode.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="story_mode idle0000" x="636" y="680" width="479" height="111" frameX="-37" frameY="-121" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="story_mode idle0001" x="0" y="936" width="479" height="111" frameX="-37" frameY="-121" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="story_mode idle0002" x="479" y="936" width="479" height="111" frameX="-37" frameY="-121" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="story_mode idle0003" x="479" y="825" width="479" height="111" frameX="-37" frameY="-121" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="story_mode idle0004" x="0" y="1047" width="479" height="111" frameX="-37" frameY="-121" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="story_mode idle0005" x="0" y="825" width="479" height="111" frameX="-37" frameY="-121" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="story_mode selected0000" x="728" y="435" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0000" x="0" y="0" width="728" height="192" frameX="0" frameY="-140" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0001" x="0" y="192" width="717" height="175" frameX="-8" frameY="-149" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0002" x="0" y="367" width="695" height="168" frameX="-23" frameY="-153" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0003" x="728" y="145" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0004" x="728" y="145" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0005" x="728" y="0" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0006" x="0" y="535" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0007" x="728" y="290" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0008" x="0" y="680" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="story_mode confirmed0009" x="728" y="435" width="636" height="145" frameX="-50" frameY="-163" frameWidth="740" frameHeight="456"/>
+</TextureAtlas>

@@ -1,0 +1,27 @@
+{
+	"songs": [
+		[
+			"silly billy (Pico Mix)",
+			"pico",
+			[
+				106,
+				255,
+				135
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"difficulties": "",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "go pico yea yea",
+	"weekName": "go pico yea",
+	"hideStoryMode": true,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

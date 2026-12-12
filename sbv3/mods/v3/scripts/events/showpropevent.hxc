@@ -1,0 +1,34 @@
+import funkin.play.PlayState;
+import funkin.modding.module.Module;
+import funkin.modding.events.ScriptEvent;
+
+class Alphachange extends Module
+{
+public function new()
+{
+super('Alphachange');
+}
+
+public override function onSongEvent(scriptEvent:SongEventScriptEvent)  
+{  
+    super.onSongEvent(scriptEvent);  
+
+    if (scriptEvent.eventData.eventKind == "Alphachange")  
+    {  
+        var propNames:Array<String> = scriptEvent.eventData.value.propNames; // array بدل propName واحد  
+        var newAlpha:Float = scriptEvent.eventData.value.alpha;  
+
+        for (propName in propNames)  
+        {  
+            var prop = PlayState.instance.currentStage.getNamedProp(propName);  
+            if (prop != null)  
+            {  
+                prop.alpha = newAlpha;  
+            }  
+        }  
+    }  
+}
+     
+
+}
+

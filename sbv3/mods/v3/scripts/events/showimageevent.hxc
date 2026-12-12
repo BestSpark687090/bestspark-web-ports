@@ -1,0 +1,132 @@
+import flixel.FlxSprite;
+import flixel.tweens.FlxTween;
+import flixel.util.FlxTimer;
+import funkin.Paths;
+import funkin.play.PlayState;
+import funkin.play.event.SongEvent;
+
+class ShowImageEvent extends SongEvent {
+    public function new() {
+        super("ShowImageEvent");
+    }
+
+    public override function handleEvent(data:Dynamic):Void {
+        var playState = PlayState.instance;
+
+        // --- FIXED DATA ---
+        var imageName:String = data.getString("image");
+        if (imageName == null || imageName == "") imageName = "GGMU";
+
+        var stayTime:Float = data.getFloat("stay");
+        if (stayTime <= 0) stayTime = 0.6;
+
+        var fadeInEnabled:Bool = data.getBool("fadeIn");
+        var fadeOutEnabled:Bool = data.getBool("fadeOut");
+
+        var fadeInTime:Float = data.getFloat("fadeInTime");
+        if (fadeInTime <= 0) fadeInTime = 0.4;
+
+        var fadeOutTime:Float = data.getFloat("fadeOutTime");
+        if (fadeOutTime <= 0) fadeOutTime = 0.4;
+
+        var shake:Bool = data.getBool("shake");
+
+        var shakeStrength:Float = data.getFloat("shakeStrength");
+        if (shakeStrength <= 0) shakeStrength = 5;
+
+        var shakeSpeed:Float = data.getFloat("shakeSpeed");
+        if (shakeSpeed <= 0) shakeSpeed = 0.05;
+
+        var scaleVal:Float = data.getFloat("scale");
+        if (scaleVal <= 0) scaleVal = 1;
+
+        var camType:String = data.getString("cam");
+        if (camType == null || camType == "") camType = "hud";
+
+        var posX:Float = data.getFloat("x");
+        var posY:Float = data.getFloat("y");
+
+        // --- SPRITE ---
+        var img = new FlxSprite();
+
+        // seguridad al cargar imagen
+        var path = Paths.image('Showimage/' + imageName);
+        img.loadGraphic(path);
+
+        img.scrollFactor.set(0, 0);
+        img.x = posX;
+        img.y = posY;
+        img.scale.set(scaleVal, scaleVal);
+
+        // --- CAMERA ---
+        switch (camType.toLowerCase()) {
+            case "game": img.cameras = [playState.camGame];
+            case "other": img.cameras = [playState.camOther];
+            default: img.cameras = [playState.camHUD];
+        }
+
+        playState.add(img);
+
+        // --- FADE IN ---
+        if (fadeInEnabled) {
+            img.alpha = 0;
+            FlxTween.tween(img, {alpha: 1}, fadeInTime);
+        }
+
+        // --- SHAKE ---
+        if (shake) {
+            var baseX = img.x;
+
+            FlxTween.tween(img, {x: baseX + shakeStrength}, shakeSpeed, {
+                onComplete: function(_) {
+                    FlxTween.tween(img, {x: baseX - shakeStrength}, shakeSpeed, {
+                        onComplete: function(_) {
+                            FlxTween.tween(img, {x: baseX}, shakeSpeed);
+                        }
+                    });
+                }
+            });
+        }
+
+        // --- TIMER / REMOVE ---
+        new FlxTimer().start(stayTime, function(_) {
+            if (fadeOutEnabled) {
+                FlxTween.tween(img, {alpha: 0}, fadeOutTime, {
+                    onComplete: function(_) {
+                        img.kill();
+                        img.destroy();
+                    }
+                });
+            } else {
+                img.kill();
+                img.destroy();
+            }
+        });
+    }
+
+    public override function getTitle():String {
+        return "Show Image Event";
+    }
+
+    public override function getIconPath():String {
+        return "ui/chart-editor/events/showImage";
+    }
+
+    public override function getEventSchema():Dynamic {
+        return [
+            { name: "image", title: "Image Name", defaultValue: "GGMU", type: "string" },
+            { name: "stay", title: "Stay Time", defaultValue: 0.6, type: "float" },
+            { name: "fadeIn", title: "Enable Fade In", defaultValue: true, type: "bool" },
+            { name: "fadeOut", title: "Enable Fade Out", defaultValue: true, type: "bool" },
+            { name: "fadeInTime", title: "Fade In Time", defaultValue: 0.4, type: "float" },
+            { name: "fadeOutTime", title: "Fade Out Time", defaultValue: 0.4, type: "float" },
+            { name: "shake", title: "Shake On Show", defaultValue: false, type: "bool" },
+            { name: "shakeStrength", title: "Shake Strength", defaultValue: 5, type: "float" },
+            { name: "shakeSpeed", title: "Shake Speed", defaultValue: 0.05, type: "float" },
+            { name: "scale", title: "Scale", defaultValue: 1, type: "float" },
+            { name: "cam", title: "Camera", defaultValue: "hud", type: "string" },
+            { name: "x", title: "X Position", defaultValue: 0, type: "float" },
+            { name: "y", title: "Y Position", defaultValue: 0, type: "float" }
+        ];
+    }
+}

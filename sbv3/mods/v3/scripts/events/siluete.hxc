@@ -1,0 +1,112 @@
+import funkin.play.PlayState;
+import funkin.play.event.ScriptedSongEvent;
+import flixel.FlxG;
+import flixel.FlxSprite;
+import flixel.util.FlxColor;
+import flixel.util.FlxTimer;
+
+class ColorSilhouette extends ScriptedSongEvent
+{
+    public var bnwBg:FlxSprite; // Fondo gigante
+
+    public function new()
+    {
+        super("ColorSilhouette");
+    }
+
+    override function handleEvent(data):Void
+    {
+        if (PlayState.instance == null) return;
+
+        var state = PlayState.instance;
+        var duration:Float = data.getFloat('duration') != null ? data.getFloat('duration') : 1.0;
+        var mode:String = data.getString('mode') != null ? data.getString('mode') : "1";
+
+        var chars = [state.boyfriend, state.dad, state.gf];
+
+        // Crear fondo gigante si no existe
+        if (bnwBg == null)
+        {
+            bnwBg = new FlxSprite(-2500, -1200);
+            bnwBg.makeGraphic(5000, 5000, FlxColor.WHITE);
+            bnwBg.scrollFactor.set(0,0);
+            bnwBg.alpha = 0;
+            state.add(bnwBg);
+        }
+
+        // Aplicar modo
+        switch(mode)
+        {
+            case "1": // Fondo blanco, personajes negros
+                bnwBg.color = FlxColor.WHITE;
+                bnwBg.alpha = 1;
+                for (char in chars)
+                    if (char != null)
+                    {
+                        char.color = FlxColor.BLACK;
+                        char.alpha = 1;
+                    }
+
+            case "2": // Fondo negro, personajes blancos
+                bnwBg.color = FlxColor.BLACK;
+                bnwBg.alpha = 1;
+                for (char in chars)
+                    if (char != null)
+                    {
+                        char.color = FlxColor.WHITE;
+                        char.alpha = 1;
+                    }
+
+            case "0": // Apagar
+                bnwBg.alpha = 0;
+                for (char in chars)
+                    if (char != null)
+                    {
+                        char.color = FlxColor.WHITE;
+                        char.alpha = 1;
+                    }
+        }
+
+        // Timer para restaurar todo automáticamente
+        new FlxTimer().start(duration, function(tmr:FlxTimer)
+        {
+            if (bnwBg != null) bnwBg.alpha = 0;
+            for (char in chars)
+                if (char != null)
+                {
+                    char.color = FlxColor.WHITE;
+                    char.alpha = 1;
+                }
+        });
+    }
+
+    override function getTitle() { return "Color Silhouette"; }
+
+    override function getIconPath() { return 'ui/chart-editor/events/cameraShake'; }
+
+    override function getEventSchema()
+    {
+        return [
+            {
+                name: 'mode',
+                title: 'Mode',
+                defaultValue: '1',
+                type: 'enum',
+                keys: [
+                    "White BG, Black Chars" => "1",
+                    "Black BG, White Chars" => "2",
+                    "Off" => "0"
+                ]
+            },
+            {
+                name: 'duration',
+                title: 'Duration (Seconds)',
+                defaultValue: 1.0,
+                step: 0.05,
+                min: 0.05,
+                type: "float",
+                units: "s"
+            }
+        ];
+    }
+}

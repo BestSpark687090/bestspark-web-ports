@@ -1,0 +1,216 @@
+import funkin.modding.module.Module;
+import funkin.util.ReflectUtil;
+import flixel.FlxG;
+import flixel.FlxSprite;
+
+class SillyFreeplayTint extends Module {
+  public function new() {
+    super("SillyFreeplayTint", 800);
+  }
+
+  static inline var BG_BLUE_DARK:Int = 0xFF020408;
+
+  static inline var TEXT_DARK:Int = 0xFF1B2C44;
+  static inline var TEXT_CYAN:Int = 0xFF5EE7FF;
+  static inline var TEXT_SOFT:Int = 0xFF4A6FA5;
+
+  static inline var CARD_PINK_PREINTRO:Int = 0xFFFFD4E9;
+
+  static var TARGET_SONGS:Array<String> = [
+    "silly-billy",
+    "silly-billy-rr",
+    "silly-billy-lyrics",
+    "the-man-i-swore-to-be",
+    "silly-bylly-remastered",
+    "immutable-boy",
+    "silly-billy-cover",
+    "silly-billy-pico"
+  ];
+
+  var savedBg = null;
+  var hasBg = false;
+
+  var savedCard = null;
+  var hasCard = false;
+
+  var captureCooldown = 0;
+  var lastBC:Dynamic = null;
+
+  var lastBacking:FlxSprite = null;
+  var lastBgPng:FlxSprite = null;
+
+  function isTargetSong(song:String):Bool {
+    if (song == null) return false;
+    return TARGET_SONGS.contains(song.toLowerCase());
+  }
+
+  function isFreeplay(sub):Bool {
+    return ReflectUtil.getClassNameOf(sub) == "funkin.ui.freeplay.FreeplayState";
+  }
+
+  function getBackingCard(sub) {
+    try return sub.backingCard catch (e:Dynamic) {}
+    return null;
+  }
+
+  function getBackingImage(sub):FlxSprite {
+    try return sub.backingImage catch (e:Dynamic) {}
+    return null;
+  }
+
+  function getFreeplayHost():Dynamic {
+    var st = FlxG.state;
+    if (st == null) return null;
+
+    if (ReflectUtil.getClassNameOf(st) == "funkin.ui.freeplay.FreeplayState")
+      return st;
+
+    var sub = st.subState;
+    if (sub != null && ReflectUtil.getClassNameOf(sub) == "funkin.ui.freeplay.FreeplayState")
+      return sub;
+
+    return null;
+  }
+
+  function getFreeplayBgPng(sub):FlxSprite {
+    try { var a:FlxSprite = sub.freeplayBG; if (a != null) return a; } catch (e:Dynamic) {}
+    try { var b:FlxSprite = sub.freeplayBg; if (b != null) return b; } catch (e:Dynamic) {}
+    try { var c:FlxSprite = sub.bg; if (c != null) return c; } catch (e:Dynamic) {}
+    try { var d:FlxSprite = sub.background; if (d != null) return d; } catch (e:Dynamic) {}
+    try { var e2:FlxSprite = sub.backgroundSprite; if (e2 != null) return e2; } catch (e:Dynamic) {}
+    return null;
+  }
+
+  function getSelectedSongId(sub:Dynamic):String {
+    var idx = -1; try idx = sub.curSelected catch (e:Dynamic) {}
+    var grp = null; try grp = sub.grpCapsules catch (e:Dynamic) {}
+
+    if (grp == null || grp.members == null || grp.members.length == 0) return null;
+
+    if (idx < 0) idx = 0;
+    if (idx >= grp.members.length) idx = grp.members.length - 1;
+
+    var cap = grp.members[idx];
+    if (cap == null) return null;
+
+    var song = null;
+    try song = cap.freeplayData?.data catch (e:Dynamic) {}
+
+    if (song == null) {
+      try song = cap.songData catch (e:Dynamic) {}
+    }
+
+    if (song == null || song.id == null) return null;
+
+    return Std.string(song.id).toLowerCase();
+  }
+
+  inline function setBoth(x:Dynamic, c:Int):Void {
+    if (x == null) return;
+    try x.funnyColor = c catch (e:Dynamic) {}
+    try x.color = c catch (e:Dynamic) {}
+  }
+
+  override function onSubStateOpenEnd(e) {
+    resetState();
+    captureCooldown = 2;
+  }
+
+  override function onSubStateCloseEnd(e) {
+    var sub = FlxG.state != null ? FlxG.state.subState : null;
+    if (sub != null && isFreeplay(sub)) restoreAll(sub);
+    resetState();
+  }
+
+  function resetState():Void {
+    savedBg = null; hasBg = false;
+    savedCard = null; hasCard = false;
+
+    captureCooldown = 0;
+    lastBC = null;
+    lastBacking = null;
+    lastBgPng = null;
+  }
+
+  override function onUpdate(e) {
+    var sub = getFreeplayHost();
+    if (sub == null) return;
+
+    var bc = getBackingCard(sub);
+    var backing = getBackingImage(sub);
+    var bgPng = getFreeplayBgPng(sub);
+
+    if (bc != null && bc != lastBC) {
+      lastBC = bc;
+      savedCard = null;
+      hasCard = false;
+      captureCooldown = 2;
+    }
+
+    if (backing != null && backing != lastBacking) {
+      lastBacking = backing;
+      savedBg = null;
+      hasBg = false;
+    }
+
+    if (bgPng != null && bgPng != lastBgPng) {
+      lastBgPng = bgPng;
+      savedBg = null;
+      hasBg = false;
+    }
+
+    if (!hasBg && (backing != null || bgPng != null)) {
+      captureBg(sub);
+    }
+
+    if (!hasCard && bc != null) {
+      if (captureCooldown > 0) captureCooldown--;
+      else captureCard(sub);
+    }
+
+    var song = getSelectedSongId(sub);
+
+    if (isTargetSong(song)) {
+      if (hasBg && hasCard) applyBlueCardTexts(sub);
+    } else {
+      restoreAll(sub);
+    }
+  }
+
+  function captureBg(sub):Void {
+    var backing = getBackingImage(sub);
+    var bgPng = getFreeplayBgPng(sub);
+
+    savedBg = {
+      backingCol: backing != null ? backing.color : null,
+      bgPngCol: bgPng != null ? bgPng.color : null
+    };
+    hasBg = true;
+  }
+
+  function captureCard(sub):Void {
+    var bc = getBackingCard(sub);
+    if (bc == null) return;
+
+    savedCard = {}; // simplificado para evitar errores
+    hasCard = true;
+  }
+
+  function applyBlueCardTexts(sub):Void {
+    var bc = getBackingCard(sub);
+    if (bc == null) return;
+
+    var pink = null; try pink = bc.pinkBack catch (e:Dynamic) {}
+    if (pink != null) pink.color = BG_BLUE_DARK;
+  }
+
+  function restoreAll(sub):Void {
+    if (!hasBg) return;
+
+    var backing = getBackingImage(sub);
+    if (backing != null && savedBg.backingCol != null) backing.color = savedBg.backingCol;
+
+    var bgPng = getFreeplayBgPng(sub);
+    if (bgPng != null && savedBg.bgPngCol != null) bgPng.color = savedBg.bgPngCol;
+  }
+}

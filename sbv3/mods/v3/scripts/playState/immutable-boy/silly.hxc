@@ -1,0 +1,388 @@
+import funkin.play.song.Song;
+import funkin.play.PlayState;
+import funkin.play.Countdown;
+import funkin.Paths;
+import funkin.graphics.FunkinSprite;
+import funkin.audio.FunkinSound;
+import flixel.util.FlxTimer;
+import funkin.play.PauseSubState;
+import funkin.util.Constants;
+import flixel.tweens.FlxEase;
+import flixel.tweens.FlxTween;
+import flixel.FlxSprite;
+import flixel.FlxCamera;
+import flixel.FlxCameraFollowStyle;
+import flixel.FlxG;
+import flixel.text.FlxText;
+import flixel.text.FlxTextBorderStyle;
+import flixel.addons.display.FlxRuntimeShader;
+import openfl.filters.ShaderFilter;
+import openfl.utils.Assets;
+import Std;
+
+class SillyBillyIMMU extends Song
+{
+    var game;
+    var clouds:FunkinSprite;
+
+
+    // pov metes un helper aca bien mascizo alv
+    function resetVisuals():Void {
+        if (game == null) return;
+
+
+        //imagina morir en las lyrics bruh
+        if (camZoomTween != null) {
+            camZoomTween.cancel();
+            camZoomTween = null;
+        }
+        // cancelar tweens w
+        FlxTween.cancelTweensOf(game.playerStrumline);
+        FlxTween.cancelTweensOf(game.scoreText);
+        if (lyrics != null) FlxTween.cancelTweensOf(lyrics);
+        if (bars != null) FlxTween.cancelTweensOf(bars);
+        if (vig != null) FlxTween.cancelTweensOf(vig);
+        if (blackScreen != null) FlxTween.cancelTweensOf(blackScreen);
+
+        // ache u de
+        game.playerStrumline.alpha = 1;
+        game.playerStrumline.visible = true;
+        game.scoreText.alpha = 1;
+        game.scoreText.visible = true;
+
+        // las barras (esto sirve aca? realmente no, puedo quitarlo? si, lo hare?, que weba) dudo en un futuro tocar las bars
+        if (bars != null) { bars.visible = true; bars.alpha = 1; }
+        if (vig  != null) { vig.visible  = true; vig.alpha  = 1; }
+
+        if (blackScreen != null) {
+            blackScreen.visible = true;
+            blackScreen.alpha = 0;
+        }
+
+        // lyrics
+        if (lyrics != null) {
+            lyrics.text = "";
+            lyrics.alpha = 1;
+            lyrics.visible = true; 
+        }
+    }
+
+    var blueShader = new FlxRuntimeShader(Assets.getText(Paths.frag("blue")), null);
+    var shader = new ShaderFilter(blueShader);
+
+    var camMirror:FlxCamera;
+
+    var mirror:FunkinSprite;
+    var vig:FunkinSprite;
+    var bars:FunkinSprite;    
+    var blackScreen:FunkinSprite;
+    
+    var lyrics:FlxText;
+
+    var camZoomTween:FlxTween;
+    
+    var isSmall:Bool = false;
+    var firstLoad:Bool = true;
+    
+    var defaultPlayerStrumX;
+
+	public function new()
+    {
+        super('immutable-boy');
+    }    
+
+    public function onCreate(ev):Void {
+        super.onCreate(ev);
+
+        game = PlayState.instance;
+
+        blueShader.setFloat('hue', 1.3);
+        blueShader.setFloat('pix', 0.00001);
+
+        Constants.STRUMLINE_X_OFFSET = 95;
+
+        PauseSubState.musicSuffix = '-urself';
+        PauseSubState.MUSIC_FINAL_VOLUME = 0.25;
+
+        camMirror = new FlxCamera(0, 0, FlxG.width, FlxG.height, 1);
+        camMirror.bgColor = 0x000000000;
+        
+        //FunkinSprite.preparePurgeCache();  
+        //FunkinSprite.cacheTexture(Paths.image('bg/broken_mirror_RR')); no hacen falta ya (no quitar comentario, nomas lo dejo porque viene de la vieja version cfff)
+        
+        
+        mirror = FunkinSprite.create(0, 0, 'bg/silly_mirror_RR');
+        mirror.loadTexture('bg/silly_mirror_RR');
+        mirror.zIndex = 1;
+        mirror.x -= 400;
+        mirror.y -= 750;
+        mirror.useColorTransform = true;
+        mirror.cameras = [camMirror];
+        game.add(mirror);
+
+        clouds = FunkinSprite.create(0, 0, 'bg/silly_clouds');
+        clouds.loadTexture('bg/silly_clouds');
+        clouds.x = -344;
+        clouds.y = -747;
+        clouds.zIndex = 0;
+        game.add(clouds);
+
+        game.insert(game.members.indexOf(game) + 1, clouds);
+        
+        game.comboPopUps.visible = false;
+        if (game.currentStage != null) game.currentStage.getGirlfriend(true);
+
+        vig = FunkinSprite.create(0, 0, 'vignette');
+        vig.screenCenter();
+        vig.zIndex = 250;
+        vig.cameras = [game.camHUD];
+        game.add(vig);
+        
+        bars = FunkinSprite.create(0, 0, 'bars');
+        bars.screenCenter();
+        bars.zIndex = 350;
+        bars.cameras = [game.camHUD];
+        game.add(bars);
+        
+        lyrics = new FlxText(0, 0, FlxG.width, "", 48);
+        lyrics.setFormat(Paths.font("Times New Roman.ttf"), 48, 0xFFcfa92d, 'center', FlxTextBorderStyle.OUTLINE, 0xFF000000);
+        lyrics.screenCenter(0x01);
+        lyrics.borderSize = 2;
+        lyrics.cameras = [game.camHUD];
+        lyrics.y = FlxG.height - lyrics.height + 4;
+        lyrics.zIndex = 400;
+        game.add(lyrics);
+
+        blackScreen = new FunkinSprite(0, 0);
+        blackScreen.makeSolidColor(FlxG.width * 2, FlxG.height * 2, 0xFF000000);
+        blackScreen.updateHitbox();
+        blackScreen.scrollFactor.set();
+        blackScreen.cameras = [game.camHUD];
+        blackScreen.screenCenter();
+        blackScreen.alpha = 0;
+        blackScreen.zIndex = 200;
+        game.add(blackScreen);
+
+        game.refresh();
+
+        game.camGame.bgColor = 0x00000000;
+        insertFlxCamera(FlxG.cameras.list.indexOf(game.camGame), camMirror, false);
+
+        //camMirror.follow(game.cameraFollowPoint, FlxCameraFollowStyle.LOCKON, 0.04); por ahora quitado por el 0.8 hasta ver qpdo
+    }   
+    
+    public function onGameOver(ev):Void {
+        super.onGameOver(ev);
+        game.camGame.filters = [];  
+        game.camHUD.filters = [];
+    }
+    
+    public function onDestroy(ev):Void {
+        super.onDestroy(ev);
+    }
+
+    public function onUpdate(eve):Void {
+        super.onUpdate(eve);
+
+
+        if (camMirror == null || game == null) return;
+
+        // copia todo lo relevante de la camara principal
+        camMirror.zoom = game.camGame.zoom;
+        camMirror.scroll.set(game.camGame.scroll.x, game.camGame.scroll.y); // uwu
+        camMirror.angle = game.camGame.angle;
+
+        camMirror.targetOffset.set(
+            game.camGame.targetOffset.x,
+            game.camGame.targetOffset.y
+        );
+}
+	public function onPause(event) {
+        super.onPause(event);
+    }
+    
+	public function onResume(event) {
+        super.onResume(event);
+    }
+
+    public function onSongRetry(ev):Void {
+        super.onSongRetry(ev);
+
+        game = PlayState.instance; 
+
+        resetVisuals(); //osea las barras, las lyrics
+
+        // limpiar weas de filtros
+        //blackScreen.alpha = 0;
+        //bars.visible = true;
+        //vig.visible = true;
+        //ya no sirven pq el helper lo hace
+
+
+
+        FlxTween.cancelTweensOf(mirror);
+
+
+        mirror.loadTexture('bg/silly_mirror_RR');
+        mirror.setColorTransform(1,1,1,1, 0,0,0,0);
+
+        mirror.visible = true;
+        mirror.alpha = 1;
+
+        if (game != null) {
+            game.camGame.filters = [];
+            game.camHUD.filters = [];
+        }
+        if (camMirror != null) camMirror.filters = [];
+
+        // reset de la camarota
+        if (game != null && game.cameraFollowPoint != null && game.camGame != null) {
+            game.cameraFollowPoint.x = game.camGame.scroll.x + FlxG.width * 0.5;
+            game.cameraFollowPoint.y = game.camGame.scroll.y + FlxG.height * 0.5;
+        }
+
+        // enganchar mi pija osea la folou
+        if (camMirror != null && game != null && game.cameraFollowPoint != null) {
+            camMirror.follow(game.cameraFollowPoint, FlxCameraFollowStyle.LOCKON, 0.04);
+            camMirror.targetOffset.set(0, 0);
+        }
+    }
+
+    public function onSongEnd(ev):Void{
+        super.onSongEnd(ev);
+
+        game.camGame.filters = [];  
+        game.camHUD.filters = [];
+        camMirror.filters = [];
+    }
+
+    public function onCountdownStart(event):Void {
+        super.onCountdownStart(event);
+
+        // orita agamos el follow majes
+        if (camMirror != null && game != null && game.cameraFollowPoint != null) {
+            camMirror.follow(game.cameraFollowPoint, FlxCameraFollowStyle.LOCKON, 0.04);
+            camMirror.targetOffset.set(0, 0);
+        }
+
+        new FlxTimer().start(0.00001, function(_) {
+            Countdown.skipCountdown(); //lo desactivo para tests
+        });
+
+        isSmall = false;
+        defaultPlayerStrumX = game.playerStrumline.x; 
+        // por si quieren cambiar la rapides del desvanecido de las silly_clouds estan aqui abajo
+        function cloudLoop():Void {
+            FlxTween.tween(clouds, {alpha: 1}, 3, {
+                ease: FlxEase.quadInOut,
+                onComplete: function(_) {
+                    FlxTween.tween(clouds, {alpha: 0}, 3, {
+                        ease: FlxEase.quadInOut,
+                        onComplete: function(_) {
+                            cloudLoop();
+                        }
+                    });
+                }
+            });
+        }
+
+        cloudLoop();
+    }
+
+    public function onSongEvent(event):Void 
+    {
+        super.onSongEvent(event);
+
+        if (event.eventData.eventKind == 'PlayAnimation') {
+            var ev = event.eventData.value;
+
+            switch (Std.string(ev.anim))
+            {
+                case 'shrink': 
+                    isSmall = true;
+                    trace('lookalike currently small = ' + isSmall);
+                case 'unshrink': 
+                    isSmall = false;
+                    trace('lookalike currently small = ' + isSmall);
+            }                
+        }
+        
+		if (event.eventData.eventKind == 'SillyEvents') {
+			var ev = event.eventData.value;
+
+            var floatVal1 = Std.parseFloat(ev.floatVal);
+            var floatVal2 = Std.parseFloat(ev.floatVal2);
+            if (ev.floatVal2 == null) floatVal2 = 0.25;
+
+			switch (Std.int(ev.sillyType))
+			{
+                case 2: //mirror brek
+                    mirror.loadTexture('bg/broken_mirror_RR');
+                    FlxTween.num(255, 0, 1.75, {ease: FlxEase.quadOut, onUpdate: function(twn) {
+                        mirror.setColorTransform(1,1,1,1,twn.value,twn.value,twn.value,0); 
+                    }});
+                    game.camGame.shake(0.01, 0.25);
+                    camMirror.shake(0.01, 0.25);
+                    FunkinSound.playOnce(Paths.sound("mirror_break"), 2);
+                case 3: //lyrics
+                    lyrics.text = Std.string(ev.stringVal);
+                    lyrics.updateHitbox(); // recalcula el ancho real del texto
+                    lyrics.screenCenter(0x01); // centra con el nuevo ancho
+                case 4: //hide huds
+                    FlxTween.tween(game.scoreText, {alpha: 0}, 2, {ease: FlxEase.quadIn});
+                    FlxTween.tween(game.playerStrumline, {alpha: 0}, 2, {ease: FlxEase.quadIn});
+                case 5: //middlescroll strum
+	            if (game.playerStrumline != null) FlxTween.tween(game.playerStrumline, {x: (FlxG.width -  game.playerStrumline.width) * 0.5}, 0.1, {ease: FlxEase.linear});
+                    FlxTween.tween(game.playerStrumline, {alpha: 1}, 1.5, {ease: FlxEase.quadOut});
+                case 6: //blackscreen
+                    FlxTween.tween(blackScreen, {alpha: 1}, 1.125, {ease: FlxEase.quadOut});
+                    camZoomTween = FlxTween.tween(game, {currentCameraZoom: 1.4}, 1, {ease: FlxEase.backIn});
+                case 7: //hurt
+                    if (game.health > 0.5) game.health -= 0.05;
+                case 9: //zoom add
+                    if (camZoomTween != null) camZoomTween.cancel();
+                    camZoomTween = FlxTween.tween(game, {currentCameraZoom: game.currentCameraZoom + floatVal1}, floatVal2, {ease: FlxEase.quartOut});
+				case 10: //camera bopp
+					game.cameraBopMultiplier = (Constants.DEFAULT_BOP_INTENSITY - 1.0) * floatVal1 + 1.05;
+					game.camHUD.zoom += (Constants.DEFAULT_BOP_INTENSITY - 1.0) * (floatVal1 * game.defaultHUDCameraZoom) * 2;
+                case 11: //my way done
+                    FlxTween.tween(game.playerStrumline, {x: defaultPlayerStrumX}, 2, {ease: FlxEase.quadOut});
+                    game.camGame.flash(0xFF000000, 2);   
+                    //game.camGame.filters = [shader];  
+                    //game.camHUD.filters = [shader];
+                    //camMirror.filters = [shader];
+                case 12: //instant blackscreen
+                    blackScreen.alpha = 1;
+                    blackScreen.visible = true;
+                case 13: //zoom set (not really)
+                    if (camZoomTween != null) camZoomTween.cancel();
+                    camZoomTween = FlxTween.tween(game, {currentCameraZoom: game.currentCameraZoom + (floatVal1 * 0.45)}, floatVal2, {ease: FlxEase.quartOut});
+
+                case 14: // return visuals
+                    FlxTween.tween(blackScreen, {alpha: 0}, 1, {ease: FlxEase.quartOut});
+                    blackScreen.visible = false;
+                    game.playerStrumline.alpha = 1;
+			}                
+		}
+    }
+    
+    public function onNoteIncoming(ev):Void {
+        super.onNoteIncoming(ev);
+        // nadita :#
+    }
+
+    function insertFlxCamera(idx:Int,cam:FlxCamera,defDraw:Bool) {
+        var cameras = [
+            for (i in FlxG.cameras.list) {
+                cam: i,
+                defaultDraw: FlxG.cameras.defaults.contains(i)
+            }
+        ];
+    
+        for(i in cameras) FlxG.cameras.remove(i.cam, false);
+    
+        cameras.insert(idx, {cam: cam,defaultDraw: defDraw});
+    
+        for (i in cameras) FlxG.cameras.add(i.cam,i.defaultDraw);
+    }
+}

@@ -1,0 +1,9 @@
+{
+	"idle_anim": "ElIdleBIG",
+	"antialiasing": true,
+	"confirm_anim": "ElUpBIG",
+	"position": [27, 280],
+	"scale": 0.35,
+	"flipX": false,
+	"image": "Menu_Dad"
+}

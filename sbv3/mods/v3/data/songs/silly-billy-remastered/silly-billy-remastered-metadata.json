@@ -1,0 +1,44 @@
+{
+ "version": "2.2.4",
+ "songName": "Remastered",
+ "artist": "Anassplatoon, churgneygurgney Ironik0422 duccly spacenautics honkish",
+ "charter": "RSB",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "bfurself-R",
+   "opponent": "evilLookalike-R",
+   "opponentVocals": [
+    "evilLookalike-R"
+   ],
+   "playerVocals": [
+    "bfurself-R"
+   ]
+  },
+  "stage": "billy-R",
+  "noteStyle": "funkin",
+  "ratings": {
+   "easy": 0,
+   "normal": 0,
+   "hard": 12,
+   "silly billy": 0,
+   "silly bily": 0
+  },
+  "album": "silly-billy-remastered",
+  "previewEnd": 0
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 173,
+   "n": 1,
+   "d": 2,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

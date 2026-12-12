@@ -1,0 +1,140 @@
+{
+	"version": "1.0.0",
+	"renderType": "multisparrow",
+	"offsets": [
+		0,
+		0
+	],
+	"danceEvery": 1,
+	"scale": 1.6,
+	"name": "pico-urself",
+	"flipX": true,
+	"cameraOffsets": [
+		0,
+		0
+	],
+	"singTime": 6.1,
+	"startingAnimation": "idle",
+	"isPixel": false,
+	"assetPath": "characters/picourself",
+	"healthIcon": {
+		"offsets": [
+			0,
+			0
+		],
+		"id": "picourself",
+		"flipX": false,
+		"isPixel": false,
+		"scale": 1
+	},
+	"animations": [
+		{
+			"flipY": false,
+			"offsets": [
+				4,
+				5
+			],
+			"frameRate": 24,
+			"prefix": "Pico Idle Dance0",
+			"flipX": false,
+			"looped": false,
+			"name": "idle"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				48,
+				4
+			],
+			"frameRate": 24,
+			"prefix": "Pico NOTE LEFT0",
+			"flipX": false,
+			"looped": false,
+			"name": "singLEFT"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-6,
+				-29
+			],
+			"frameRate": 24,
+			"prefix": "Pico Down Note0",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWN"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-16,
+				35
+			],
+			"frameRate": 24,
+			"prefix": "pico Up note0",
+			"flipX": false,
+			"looped": false,
+			"name": "singUP"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-22,
+				9
+			],
+			"frameRate": 24,
+			"prefix": "Pico Note Right0",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHT"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				48,
+				4
+			],
+			"frameRate": 24,
+			"prefix": "Pico NOTE LEFT miss0",
+			"flipX": false,
+			"looped": false,
+			"name":"singLEFTmiss"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-6,
+				-29
+			],
+			"frameRate": 24,
+			"prefix": "Pico Down Note MISS0",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWNmiss"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-16,
+				35
+			],
+			"frameRate": 24,
+			"prefix": "pico Up note miss0",
+			"flipX": false,
+			"looped": false,
+			"name": "singUPmiss"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-22,
+				9
+			],
+			"frameRate": 24,
+			"prefix": "Pico Note Right Miss0",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHTmiss"
+		}
+	]
+}

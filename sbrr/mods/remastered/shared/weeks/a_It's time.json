@@ -1,0 +1,27 @@
+{
+	"storyName": "i think he is silly",
+	"difficulties": "baby mode, Normal, 1 shot",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"gf",
+		"bf",
+		""
+	],
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"silly-billy",
+			"icon-sillybillylol",
+			[
+				160,
+				180,
+				255
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "siwwy"
+}

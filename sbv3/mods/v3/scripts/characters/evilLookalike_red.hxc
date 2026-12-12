@@ -1,0 +1,172 @@
+ import funkin.play.character.MultiSparrowCharacter;
+import funkin.play.character.CharacterType;
+import funkin.play.PlayState;
+import funkin.util.Constants;
+import funkin.graphics.adobeanimate.FlxAtlasSprite;
+import funkin.Paths;
+import flixel.util.FlxTimer;
+import Std;
+
+class EvilLookalikeRedCharacter extends MultiSparrowCharacter {
+	function new() {
+		super('evilLookalike_red');
+	}
+
+	var singDir:Array<String> = ['LEFT', 'DOWN', 'UP', 'RIGHT'];
+	var lookalikeLyrics:FlxAtlasSprite;
+	var game;
+	var animLock:Bool = false;
+
+	var isSmall:Bool = false;
+	var shrinkOffsetY:Float = 320;
+
+	// cam (x, y)
+	var defaultFocusPointX:Float = 0;
+	var defaultFocusPointY:Float = 0;
+	var cameraYOffset:Float = -70;
+
+	function onCreate(event) {
+		super.onCreate(event);
+	}
+
+	function onCountdownStart(event) {
+		game = PlayState.instance;
+
+
+		if (cameraFocusPoint != null) {
+			defaultFocusPointX = cameraFocusPoint.x;
+			defaultFocusPointY = cameraFocusPoint.y;
+			cameraFocusPoint.y = defaultFocusPointY + cameraYOffset; // aplicar el offset desde aqui xd
+		}
+
+		lookalikeLyrics = new FlxAtlasSprite(this.x, this.y, Paths.animateAtlas('lyricR'));
+		lookalikeLyrics.offset.set(150, 270);
+		lookalikeLyrics.zIndex = this.zIndex - 1;
+		lookalikeLyrics.anim.addBySymbol('story_of_yourtalebilly', 'story_of_yourtalebilly', 24, false);
+		lookalikeLyrics.antialiasing = true;
+
+		new FlxTimer().start(0.05, function(_) {
+			if (game.currentStage != null && game.currentStage.getDad() != null) {
+				game.currentStage.insert(game.currentStage.members.indexOf(game.currentStage.getDad()), lookalikeLyrics);
+				game.refresh(); // 
+			}
+		});
+		lookalikeLyrics.set_visible(false);
+
+		game.refresh();
+		super.onCountdownStart(event);	
+	}
+
+	public function onSongEvent(event):Void {
+		super.onSongEvent(event);
+
+		if (event.eventData.eventKind == 'SillyEvents') {
+			var ev = event.eventData.value;
+
+			switch (Std.parseInt(ev.sillyType)) {
+				case 0:
+					lookalikeLyrics.set_visible(true);
+					lookalikeLyrics.anim.play('story_of_yourtalebilly');
+					this.visible = false;
+
+				case 11:
+					lookalikeLyrics.set_visible(false);
+					this.visible = true;
+			}                
+		}
+
+		if (event.eventData.eventKind == 'PlayAnimation') {
+			var ev = event.eventData.value;
+
+			switch (Std.string(ev.anim)) {
+				case 'shrink':
+					if (!isSmall) {
+						cameraYOffset = shrinkOffsetY; // aplica solo visualmente xd
+						isSmall = true;
+					}
+					animLock = true;
+					playAnimation('shrink', true, true);
+					return;
+
+				case 'unshrink':
+					if (isSmall) {
+						cameraYOffset = 0; // restaurar offset visual xd
+						isSmall = false;
+					}
+					animLock = true;
+					playAnimation('unshrink', true, true);
+					return;
+			}
+		}
+	}
+
+	public function onSongRetry(event):Void {
+		super.onSongRetry(event);
+
+		game = PlayState.instance; // ojitos Void
+
+
+		cameraYOffset = 0;
+		isSmall = false;
+		animLock = false;
+		idleSuffix = '';
+        // para el retry
+		if (lookalikeLyrics != null) {
+			lookalikeLyrics.set_visible(false);
+			// por si aca
+			lookalikeLyrics.anim.stop();
+			lookalikeLyrics.alpha = 1;
+		}
+		this.visible = true; //la seguridad ante todo peppa
+		playAnimation('idle', true, true);	
+	}
+
+	override function onAnimationFinished(name:String) {
+		super.onAnimationFinished(name);
+
+		if (name == 'shrink') {
+			animLock = false;
+		} else if (name == 'unshrink') {
+			isSmall = false; 
+			idleSuffix = ''; 
+			animLock = false;
+		}
+	}
+
+	function onNoteHit(event:HitNoteScriptEvent) {
+		if (animLock) return;
+
+		if (!event.note.noteData.getMustHitNote() && characterType == CharacterType.DAD) {
+			if (game.health >= 0.1)
+				game.health -= Constants.HEALTH_MISS_PENALTY * -0.3;
+
+			var suffix = isSmall ? 'alt' : '';
+			holdTimer = 0;
+			playSingAnimation(event.note.noteData.getDirection(), false, suffix);
+			return;
+		}
+		super.onNoteHit(event);	
+	}
+
+
+
+	override public function playSingAnimation(dir:Int, miss:Bool = false, ?suffix:String = ''):Void {
+		var missString:String = miss ? 'miss' : '';
+		var suffixString:String = (suffix != '') ? '-' + suffix : '';
+		var anim:String = 'sing' + singDir[dir] + missString + suffixString;
+		this.playAnimation(anim, true, true);
+	}
+
+
+	override public function onUpdate(event):Void {
+		super.onUpdate(event);
+
+		idleSuffix = isSmall ? '-alt' : '';
+
+		if (cameraFocusPoint != null) {
+			cameraFocusPoint.y = defaultFocusPointY + cameraYOffset;
+		}
+	}
+
+
+}

@@ -1,0 +1,41 @@
+{
+ "version": "2.2.4",
+ "songName": "Shattered Melody",
+ "artist": "Maimymayo",
+ "charter": "RSB",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "bfurself_RR",
+   "opponent": "evilLookalike-RR",
+   "opponentVocals": [
+    "evilLookalike-RR"
+   ],
+   "playerVocals": [
+    "bfurself_RR"
+   ]
+  },
+  "stage": "billy-RR",
+  "noteStyle": "funkin",
+  "ratings": {
+   "easy": 0,
+   "normal": 0,
+   "hard": 12,
+   "silly billy RR": 0
+  },
+  "album": "silly-billy-lyrics",
+  "previewEnd": 0
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 173,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

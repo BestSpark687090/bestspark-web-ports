@@ -1,0 +1,13 @@
+{	
+	"titlex": 0,
+	"titley": -100,
+	"startx": 100,
+	"starty": 576,
+	"gfx": 500,
+	"gfy": -250,
+	"backgroundSprite": "",
+	"bpm": 39,
+	
+	"animation": "gfDance",
+	"idle": true
+}

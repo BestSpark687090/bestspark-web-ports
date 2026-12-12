@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_credits.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="credits idle0000" x="507" y="433" width="507" height="111" frameX="-24" frameY="-119" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="credits idle0001" x="0" y="433" width="507" height="111" frameX="-24" frameY="-119" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="credits idle0002" x="0" y="655" width="507" height="111" frameX="-24" frameY="-119" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="credits idle0003" x="0" y="544" width="507" height="111" frameX="-24" frameY="-119" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="credits idle0004" x="507" y="544" width="507" height="111" frameX="-24" frameY="-119" frameWidth="555" frameHeight="342"/>
+	<SubTexture name="credits selected0000" x="695" y="299" width="695" height="134" frameX="-25" frameY="-151" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="credits confirmed0000" x="0" y="0" width="690" height="165" frameX="-27" frameY="-141" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="credits confirmed0001" x="690" y="0" width="707" height="150" frameX="-20" frameY="-146" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="credits confirmed0002" x="0" y="165" width="695" height="134" frameX="-25" frameY="-151" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="credits confirmed0003" x="695" y="165" width="695" height="134" frameX="-25" frameY="-151" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="credits confirmed0004" x="0" y="299" width="695" height="134" frameX="-25" frameY="-151" frameWidth="740" frameHeight="456"/>
+	<SubTexture name="credits confirmed0005" x="695" y="299" width="695" height="134" frameX="-25" frameY="-151" frameWidth="740" frameHeight="456"/>
+</TextureAtlas>

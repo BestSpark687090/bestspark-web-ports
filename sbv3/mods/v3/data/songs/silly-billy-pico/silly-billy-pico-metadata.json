@@ -1,0 +1,42 @@
+{
+ "version": "2.2.4",
+ "songName": "Silly Billy Pico",
+ "artist": "churgneygurgney Ironik0422 duccly spacenautics honkish",
+ "charter": "RSB",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "picourself",
+   "opponent": "evilLookalike-RR",
+   "opponentVocals": [
+    "evilLookalike-RR"
+   ],
+   "playerVocals": [
+    "picourself"
+   ]
+  },
+  "stage": "billy-RR",
+  "noteStyle": "funkin",
+  "ratings": {
+   "normal": 11,
+   "hard": 12,
+   "silly billy": 0,
+   "silly bily": 0
+  },
+  "album": "silly-billy-pico",
+  "previewStart": 0.014950197155725,
+  "previewEnd": 0.266941109571597
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 173,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

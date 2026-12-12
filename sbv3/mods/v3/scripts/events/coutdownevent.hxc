@@ -1,0 +1,61 @@
+import funkin.play.event.SongEvent;
+import funkin.play.PlayState;
+import flixel.FlxSprite;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
+import flixel.util.FlxTimer;
+import funkin.Paths;
+
+class CountdownEvent extends SongEvent
+{
+    public function new()
+    {
+        super("CountdownEvent");
+    }
+
+    override function handleEvent(data:Dynamic)
+    {
+        if (PlayState.instance == null) return;
+
+        var delay:Float = if (data.getFloat("delay") != null) data.getFloat("delay") else 0.35;
+        var steps = ["ready", "set", "go"];
+
+        for (i in 0...steps.length)
+        {
+            new FlxTimer().start(i * delay, function(_) {
+                showStep(steps[i]);
+            });
+        }
+    }
+
+    function showStep(name:String)
+    {
+        var path = Paths.image('ui/countdown/funkin/' + name);
+        var spr = new FlxSprite().loadGraphic(path);
+
+        spr.cameras = [PlayState.instance.camHUD];
+        spr.screenCenter();
+        spr.alpha = 1;
+
+        PlayState.instance.add(spr);
+
+        FlxTween.tween(spr, {alpha: 0}, 0.7, {ease: FlxEase.cubeInOut, onComplete: (_) -> spr.destroy()});
+    }
+
+    override function getEventSchema()
+    {
+        return [
+            {name: "delay", title: "Step Delay", defaultValue: 0.35, type: "float"}
+        ];
+    }
+
+    override function getTitle()
+    {
+        return "Countdown Event";
+    }
+
+    override function getIconPath()
+    {
+        return "ui/chart-editor/events/countdown";
+    }
+}

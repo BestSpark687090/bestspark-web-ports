@@ -1,0 +1,56 @@
+{
+ "version": "2.2.4",
+ "songName": "Silly Billy",
+ "artist": "churgneygurgney Ironik0422 duccly spacenautics honkish",
+ "charter": "RSB",
+ "divisions": 96,
+ "looped": false,
+ "offsets": {
+  "instrumental": 0,
+  "altInstrumentals": {  },
+  "vocals": {  },
+  "altVocals": {  }
+ },
+ "playData": {
+  "songVariations": [],
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "bfurself",
+   "girlfriend": "",
+   "opponent": "evilLookalike",
+   "instrumental": "",
+   "altInstrumentals": [],
+   "opponentVocals": [
+    "evilLookalike"
+   ],
+   "playerVocals": [
+    "bfurself"
+   ]
+  },
+  "stage": "billy",
+  "noteStyle": "funkin",
+  "ratings": {
+   "hard": 12,
+   "silly bily": 0,
+   "silly billy": 0,
+   "normal": 11
+  },
+  "album": "silly-billy",
+  "previewStart": 0,
+  "previewEnd": 0
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.1",
+ "timeFormat": "ms",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 173,
+   "n": 4,
+   "d": 4,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

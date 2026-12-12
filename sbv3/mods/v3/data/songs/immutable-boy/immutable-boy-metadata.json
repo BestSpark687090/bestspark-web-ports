@@ -1,0 +1,38 @@
+{
+ "version": "2.2.4",
+ "songName": "Immutable Boy",
+ "artist": "Dodozilla",
+ "charter": "RSB",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "herself",
+   "opponent": "evilLookalike-IMMU",
+   "opponentVocals": [
+    "evilLookalike-IMMU"
+   ],
+   "playerVocals": [
+    "herself"
+   ]
+  },
+  "stage": "10illy-10illion",
+  "noteStyle": "funkin",
+  "ratings": {
+   "hard": 12
+  },
+  "album": "immutable-boy",
+  "previewEnd": 0.172663858001243
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 139,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

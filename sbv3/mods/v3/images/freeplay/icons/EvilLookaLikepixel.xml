@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="evilLookalikepixel.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="confirm0000" x="0" y="0" width="41" height="31" frameX="0" frameY="-3" frameWidth="42" frameHeight="39"/>
+	<SubTexture name="confirm0001" x="41" y="0" width="40" height="39" frameX="0" frameY="0" frameWidth="42" frameHeight="39"/>
+	<SubTexture name="confirm0002" x="81" y="0" width="42" height="35" frameX="0" frameY="-3" frameWidth="42" frameHeight="39"/>
+	<SubTexture name="idle0000" x="0" y="39" width="45" height="35"/>
+</TextureAtlas>

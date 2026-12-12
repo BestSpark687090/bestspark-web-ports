@@ -1,0 +1,164 @@
+import funkin.modding.module.Module;
+import funkin.util.ReflectUtil;
+import flixel.FlxG;
+import openfl.utils.Assets;
+import funkin.Paths;
+
+class SillyFreeplayArtBG extends Module {
+  public function new() {
+    super("SillyFreeplayArtBG", 900);
+  }
+
+  var lastSongId:String = "";
+  var originalKey:String = null;
+  var usingAlt:Bool = false;
+
+  inline function isFreeplay(sub:Dynamic):Bool {
+    return ReflectUtil.getClassNameOf(sub) == "funkin.ui.freeplay.FreeplayState";
+  }
+
+  function getBGForSong(id:String):String {
+    if (id == null) return null;
+
+    switch (id.toLowerCase()) {
+
+      case "silly-billy":
+        return "freeplay/silly_billy_bg";
+
+      case "the-man-i-swore-to-be":
+        return "freeplay/silly_billy_bg";
+
+      case "silly-billy-rr":
+        return "freeplay/silly_billy_bg_RR";
+
+      case "silly-billy-lyrics":
+        return "freeplay/silly_billy_bg_RR";
+
+        case "silly-billy-remastered":
+        return "freeplay/remastered_bg";
+
+          case "silly-billy-ipuwr":
+        return "freeplay/silly_billy_bg";
+
+         case "immutable-boy":
+        return "freeplay/silly_billy_bg";
+
+        case "silly-billy-cover":
+        return "freeplay/silly_billy_bg_RR";
+
+          case "silly-billy-pico":
+        return "freeplay/SillyPico";
+
+    }
+
+    return null;
+  }
+
+  function getSelectedSongId(sub:Dynamic):String {
+    var idx:Int = -1;
+    try idx = sub.curSelected catch (_:Dynamic) {}
+
+    var grp = null;
+    try grp = sub.grpCapsules catch (_:Dynamic) {}
+
+    if (grp == null || grp.members == null || grp.members.length == 0) return null;
+
+    if (idx < 0) idx = 0;
+    if (idx >= grp.members.length) idx = grp.members.length - 1;
+
+    var cap = grp.members[idx];
+    if (cap == null) return null;
+
+    var song = null;
+    try song = cap.freeplayData?.data catch (_:Dynamic) {}
+
+    if (song == null) {
+      try song = cap.songData catch (_:Dynamic) {}
+    }
+
+    if (song == null || song.id == null) return null;
+
+    return Std.string(song.id).toLowerCase();
+  }
+
+  inline function loadSpriteGraphicSafe(sp:Dynamic, assetId:String):Void {
+    try {
+      sp.loadTextureAsync(assetId);
+    } catch (_:Dynamic) {
+      try sp.loadGraphic(assetId) catch (_:Dynamic) {}
+    }
+  }
+
+  override function onSubStateCloseEnd(e):Void {
+    var st = FlxG.state;
+    if (st == null) return;
+
+    var sub = st.subState;
+    if (sub != null && isFreeplay(sub)) {
+      restoreIfNeeded(sub);
+    }
+
+    lastSongId = "";
+    originalKey = null;
+    usingAlt = false;
+  }
+
+  override function onUpdate(e) {
+    var st = FlxG.state;
+    if (st == null) return;
+
+    var sub = st.subState;
+    if (sub == null || !isFreeplay(sub)) return;
+
+    var songId = getSelectedSongId(sub);
+    if (songId == null) return;
+
+    var backing:Dynamic = null;
+    try backing = sub.backingImage catch (_:Dynamic) {}
+    if (backing == null) return;
+
+    if (originalKey == null) {
+      try originalKey = (backing.graphic != null ? backing.graphic.assetsKey : null) catch (_:Dynamic) {}
+    }
+
+    var shouldUpdate:Bool = (songId != lastSongId);
+
+    var bgPath = getBGForSong(songId);
+
+    if (bgPath != null) {
+      var altId = Paths.image(bgPath);
+
+      if (Assets.exists(altId)) {
+        var curKey:String = null;
+        try curKey = (backing.graphic != null ? backing.graphic.assetsKey : null) catch (_:Dynamic) {}
+
+        if (shouldUpdate || curKey != altId || !usingAlt) {
+          loadSpriteGraphicSafe(backing, altId);
+          usingAlt = true;
+        }
+      }
+    } else {
+      if (shouldUpdate || usingAlt) {
+        restoreIfNeeded(sub);
+      }
+    }
+
+    lastSongId = songId;
+  }
+
+  function restoreIfNeeded(sub:Dynamic):Void {
+    if (!usingAlt) return;
+
+    var backing:Dynamic = null;
+    try backing = sub.backingImage catch (_:Dynamic) {}
+    if (backing == null) return;
+
+    if (originalKey != null && Assets.exists(originalKey)) {
+      loadSpriteGraphicSafe(backing, originalKey);
+    } else {
+      try sub.switchBackingImage(null) catch (_:Dynamic) {}
+    }
+
+    usingAlt = false;
+  }
+}

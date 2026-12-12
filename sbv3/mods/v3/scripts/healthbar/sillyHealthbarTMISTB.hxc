@@ -1,0 +1,181 @@
+import funkin.play.PlayState;
+import funkin.play.components.HealthIcon;
+import funkin.Preferences;
+import funkin.Paths;
+import flixel.math.FlxMath;
+import flixel.tweens.FlxEase;
+import flixel.tweens.FlxTween;
+import flixel.FlxSprite;
+import flixel.ui.FlxBar;
+import flixel.ui.FlxBarFillDirection;
+import funkin.util.Constants;
+import funkin.graphics.FunkinSprite;
+import funkin.modding.module.Module;
+import Std;
+import flixel.FlxG;
+
+class sillyHealthbarTMISTB extends Module
+{
+    public function new() {
+        super('silly-Healthbar-TMISTB');
+    }
+
+    var isSilly:Bool = false;
+    var firstLoad:Bool = true;
+
+    var bar:FunkinSprite;
+    var iconOpp:FlxSprite;
+    var realBar:FlxBar;
+    var oppBar:FlxBar;
+    var healthLerp:Float = Constants.HEALTH_STARTING;
+    var huds:Array<Dynamic>;
+
+    public override function onCountdownStart(ev:ScriptEvent):Void {
+        super.onCountdownStart(ev);
+        if (FlxG == null || PlayState.instance == null) return;
+
+        isSilly = PlayState.instance.currentSong.id == 'the-man-i-swore-to-be';
+        if (!isSilly) return; 
+        if (isSilly && firstLoad) {
+            var game = PlayState.instance;
+            HealthIcon.BOP_SCALE = 0;
+            game.iconP1.autoUpdate = false;
+
+            // Fondo
+            bar = FunkinSprite.create(0, 0, 'Bar/Silly_Healthbar-blue');
+            bar.zIndex = 900;
+            bar.cameras = [game.camHUD];
+            bar.scale.set(0.5, 0.5);
+            bar.updateHitbox();
+            bar.screenCenter();
+            bar.x = FlxG.width * 0.5 - (bar.width * 0.5) - 250;
+            bar.y = (Preferences.downscroll ? (game.healthBarBG.y + 10) : (game.healthBarBG.y - 15)) - 150;
+            game.add(bar);
+
+            // Bar jugador
+            realBar = new FlxBar(0, 0, FlxBarFillDirection.LEFT_TO_RIGHT, 327.805, 32, this, 'healthLerp', 0, 2);
+            realBar.zIndex = 899;
+            realBar.cameras = [game.camHUD];
+            realBar.createGradientBar([0xFF000000], [0xFF1565C0, 0xFFFFFFFF], 1, 90);
+            realBar.updateBar();
+            realBar.setPosition(bar.x + (bar.width * 0.5) + 28, bar.y + 140);
+            game.add(realBar);
+
+            // Bar oponente
+            oppBar = new FlxBar(0, 0, FlxBarFillDirection.RIGHT_TO_LEFT, 330.805, 32, this, 'healthLerp', 0, 2);
+            oppBar.zIndex = 898;
+            oppBar.cameras = [game.camHUD];
+            oppBar.createGradientBar([0xFF000000], [0xFF8A0101, 0xFF000000], 1, 90);
+            oppBar.updateBar();
+            oppBar.setPosition(bar.x + (bar.width * 0.5) - oppBar.width - 5, bar.y + 145);
+            game.add(oppBar);
+
+            // Icon jugador
+            game.iconP1.zIndex = 902;
+            game.iconP1.setPosition(bar.x + (bar.width / 2) + 10, bar.y + (bar.height / 2) - (game.iconP1.height / 2));
+            game.iconP1.flipX = false;
+
+            // Icon oponente
+            var iconPath = "icons/billyiconTMISTB";
+            var ok = false;
+            iconOpp = new FlxSprite();
+            var iconAssetPath = Paths.image(iconPath);
+            if (Assets.exists(iconAssetPath)) {
+                iconOpp.loadGraphic(iconAssetPath);
+                var frameW = Std.int(iconOpp.width / 5);
+                var frameH = Std.int(iconOpp.height);
+                if (frameW > 0 && frameH > 0) {
+                    iconOpp.loadGraphic(iconAssetPath, true, frameW, frameH);
+                    iconOpp.animation.add('0', [0], 0, false);
+                    iconOpp.animation.add('1', [1], 0, false);
+                    iconOpp.animation.add('2', [2], 0, false);
+                    iconOpp.animation.add('3', [3], 0, false);
+                    iconOpp.animation.add('4', [4], 0, false);
+                    iconOpp.animation.play('1');
+                    iconOpp.zIndex = 901;
+                    iconOpp.cameras = [game.camHUD];
+                    iconOpp.setPosition(bar.x + (bar.width / 2) - iconOpp.width - 6, bar.y + (bar.height / 2) - (iconOpp.height / 2));
+                    iconOpp.centerOffsets();
+                    game.add(iconOpp);
+                    ok = true;
+                }
+            }
+
+            game.refresh();
+            game.healthBarBG.visible = false;
+            game.healthBar.visible = false;
+            game.iconP2.visible = false;
+            game.scoreText.y += Preferences.downscroll ? 35 : 15;
+
+            huds = [bar, game.iconP1, realBar, oppBar];
+            if (ok) huds.push(iconOpp);
+        }
+    }
+
+    public function onSongStart(event):Void {
+        super.onSongStart(event);
+        if (!isSilly || PlayState.instance == null) return;
+
+        firstLoad = false;
+        var game = PlayState.instance;
+        game.iconP1.flipX = false;
+        if (iconOpp != null && iconOpp.animation != null) iconOpp.animation.play('1');
+    }
+
+    public function onUpdate(eve):Void {
+        super.onUpdate(eve);
+        if (!isSilly || PlayState.instance == null) return;
+
+        var game = PlayState.instance;
+        updateHealth();
+
+        if (realBar != null) realBar.value = game.healthBar.value;
+        if (oppBar != null) oppBar.value = 2 - game.healthBar.value;
+
+        game.scoreText.x = bar.x + bar.width - 120;
+
+        if (game.health < 0.4) game.iconP1.animation.play('losing');
+        else game.iconP1.animation.play('idle');
+    }
+
+    public function onSongEvent(event):Void {
+        super.onSongEvent(event);
+        if (!isSilly || PlayState.instance == null) return;
+
+        if (event.eventData.eventKind == 'SillyEvents') {
+            var ev = event.eventData.value;
+            switch (Std.int(ev.sillyType)) {
+                case 4: for (h in huds) FlxTween.tween(h, {alpha: 0}, 2, {ease: FlxEase.quadIn});
+                case 8: if (iconOpp != null && iconOpp.animation != null) iconOpp.animation.play(Std.string(ev.intVal));
+            }
+        }
+    }
+
+    public function onSongRetry(ev):Void {
+        super.onSongRetry(ev);
+        if (!isSilly) return;
+
+        var game = PlayState.instance;
+        if (game == null) return;
+
+        if (huds != null) for (h in huds) if (h != null) FlxTween.cancelTweensOf(h);
+        if (huds != null) for (h in huds) if (h != null) { h.alpha = 1; h.visible = true; }
+
+        if (iconOpp != null) { iconOpp.alpha = 1; iconOpp.visible = true; if (iconOpp.animation != null) iconOpp.animation.play('1'); }
+        if (game.iconP1 != null) { game.iconP1.alpha = 1; game.iconP1.visible = true; game.iconP1.flipX = false; }
+
+        healthLerp = Constants.HEALTH_STARTING;
+    }
+
+    function updateHealth() {
+        if (isSilly) {
+            if (PlayState.instance.isBotPlayMode) healthLerp = Constants.HEALTH_MAX;
+            else healthLerp = FlxMath.lerp(healthLerp, PlayState.instance.health, 0.15);
+        }
+    }
+
+    public function onStateChangeEnd(event):Void {
+        super.onStateChangeEnd(event);
+        if (!Std.isOfType(event.targetState, PlayState)) firstLoad = true;
+    }
+}

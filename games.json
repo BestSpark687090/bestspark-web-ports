@@ -40,5 +40,10 @@
 {"name": "Super Mario Flash 3", "location": "smf3/index.html", "image": "smf3/icon.png"},
 {"name": "Super Mario Flash 4", "location": "smf4/index.html", "image": "smf4/icon.jpg"},
 {"name": "Two Ball 3D: Dark", "location": "2ball/twoball_index.html", "image": "2ball/2ball.webp"},
-{"name": "[NEW] Guilty Gear XX Accent Core Plus R", "location": "ggxxacpr/index.html", "image": "ggxxacpr/icon.ico"}
+{"name": "[NEW] Guilty Gear XX Accent Core Plus R", "location": "ggxxacpr/index.html", "image": "ggxxacpr/icon.ico"},
+{"name": "Hydrogen^6", "location": "hpower6/index.html", "image": "hpower6/icon.png"},
+{"name": "2,147,483,647", "location": "2147483647/index.html", "image": "2147483647/icon.png"},
+{"name": "OsseocayniOsseocarniPneumonoulPseudopseuThyroparatElectroencPsychoneurImmunoelecHepaticochDeinstitutElectrocarPneumoenceGastroenteElectroocuPsychopharImmunohemaImmunocytoNeuroendocAngiographRadioimmunElectrophysLaryngotraOtorhinolaSphygmomanMeningoencAdenosalpiTetramethyDimethylamDichlorodiEthylenediTrinitrophDehydroepiHydrochlorPolytetraflDihydroxypHexamethylCyclotrimetOctylphenoPyrrolidinHydroxydehOctamethylTetraphenylMicrospectrUltramicroDilinoleoylDimyristoyTaumatawhaChargoggagLlanfairpwMamungkukuKaiserslauSupercalifAntidisestFloccinaucHonorificaHippopotomBababadalgPerkodhuskKlikkaklakBladyughfoThingcrookLukkedoereBothallchoPappappappHusstenhasUllhodturdInternatioCounterrevUncharacteIncomprehe", "location": "osseo/index.html", "image": "osseo/icon.png"},
+{"name": "Silly Billy Remastered (FNF)", "location": "sbrr/index.html", "image": "sbrr/icon.png"},
+{"name": "Silly Billy v3 (FNF)", "location": "sbv3/index.html", "image": "sbv3/icon.png"}
 ]

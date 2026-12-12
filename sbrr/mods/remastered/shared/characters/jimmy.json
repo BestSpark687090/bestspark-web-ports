@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [101, 0],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "jimmy left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [160, 20],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "jimmy down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-36, 90],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "jimmy up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-210, -103],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "jimmy right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "jimmy idle",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/mrbeast",
+	"position": [430, 30],
+	"healthicon": "obama",
+	"flip_x": true,
+	"healthbar_colors": [93, 58, 30],
+	"camera_position": [-570, -120],
+	"sing_duration": 6.1,
+	"scale": 1.5,
+	"_editor_isPlayer": false
+}

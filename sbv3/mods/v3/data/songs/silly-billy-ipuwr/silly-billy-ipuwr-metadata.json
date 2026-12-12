@@ -1,0 +1,39 @@
+{
+ "version": "2.2.4",
+ "songName": "Mirror Resonance",
+ "artist": "Ipuwr",
+ "charter": "RSB",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "bfurself-RR",
+   "opponent": "evilLookalike-RR",
+   "opponentVocals": [
+    "evilLookalike-RR"
+   ],
+   "playerVocals": [
+    "bfurself-RR"
+   ]
+  },
+  "stage": "billy-RR",
+  "noteStyle": "funkin",
+  "ratings": {
+   "normal": 0,
+   "hard": 12
+  },
+  "album": "silly-billy-ipuwr",
+  "previewEnd": 0
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 173,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

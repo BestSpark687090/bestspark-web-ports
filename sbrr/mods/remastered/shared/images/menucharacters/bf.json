@@ -1,0 +1,8 @@
+{
+	"idle_anim": "BFIdle",
+	"confirm_anim": "BFIdle",
+	"antialiasing": true,
+	"position": [35, 130],
+	"scale": 0.3,
+	"image": "Menu_BF"
+}

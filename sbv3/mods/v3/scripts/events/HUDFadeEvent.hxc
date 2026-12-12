@@ -1,0 +1,92 @@
+import funkin.play.PlayState;
+import funkin.Conductor;
+import flixel.FlxG;
+import funkin.play.event.SongEvent;
+import funkin.data.event.SongEventSchema;
+import funkin.modding.PolymodErrorHandler;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
+import funkin.play.event.ScriptedSongEvent;
+import funkin.modding.module.ModuleHandler;
+import funkin.modding.module.ScriptedModule;
+import funkin.data.event.SongEventRegistry;
+
+class HUDFadeFixes extends ScriptedModule
+{
+  var shouldFixFadeEvent:Bool = true;
+
+  public function new(){
+    super('HUDFadeFixes');
+  }
+
+  function onGameOver(event:ScriptEvent){
+    super.onGameOver(event);
+    if (PlayState.instance.camHUD != null && shouldFixFadeEvent) PlayState.instance.camHUD.stopFade();
+  }
+
+  function onSongRetry(event:ScriptEvent){
+    super.onSongRetry(event);
+    if (PlayState.instance.camHUD != null && shouldFixFadeEvent) PlayState.instance.camHUD.stopFade();
+  }
+}
+
+class HUDFadeEvent extends ScriptedSongEvent 
+{
+  function new() {
+    super("HUDFadeEvent");
+  }
+
+  public var eventTitle:String = "HUD Fade";
+
+  public var DEFAULT_DURATION:Float = 4.0;
+  public var DEFAULT_SHOULDFADEIN:Bool = false;
+
+  override function handleEvent(data):Void {
+    if (PlayState.instance == null || PlayState.instance.currentStage == null) return;
+    if (PlayState.instance.isMinimalMode) return;
+
+    var duration:Float = data.getFloat('duration') != null ? data.getFloat('duration') : DEFAULT_DURATION;
+    var shouldFadeIn:Bool = data.getBool('shouldFadeIn') != null ? data.getBool('shouldFadeIn') : DEFAULT_SHOULDFADEIN;
+
+    // AHORA duration ya está en segundos directamente
+    var durSeconds:Float = duration;
+
+    if (duration < 0) {
+      PolymodErrorHandler.showAlert("Event execution error for " + eventTitle, "Duration cannot be less than 0.");
+      return;
+    }
+
+    if (!shouldFadeIn)
+    {
+      FlxTween.tween(PlayState.instance.camHUD, {alpha: 0.0}, durSeconds, {ease: FlxEase.quadInOut});
+    }  
+    else 
+    {
+      FlxTween.tween(PlayState.instance.camHUD, {alpha: 1.0}, durSeconds, {ease: FlxEase.quadInOut});
+    }    
+  }
+  
+  public override function getTitle() {
+    return eventTitle;
+  }
+
+  override function getEventSchema(){
+    return [
+      {
+        name: 'duration',
+        title: 'Duration',
+        defaultValue: 4.0,
+        step: 0.1,
+        min: 0.1,
+        type: "float",
+        units: 'seconds' // cambiado aquí
+      },
+      {
+        name: 'shouldFadeIn',
+        title: 'Fade in',
+        defaultValue: false,
+        type: "bool"
+      }
+    ];
+  }
+}

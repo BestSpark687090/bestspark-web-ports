@@ -1,0 +1,167 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-120, -126],
+			"anim": "dodge",
+			"fps": 12,
+			"name": "dodge",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-156, -174],
+			"anim": "hey",
+			"fps": 12,
+			"name": "hey",
+			"indices": []
+		},
+		{
+			"offsets": [-150, -180],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [-198, -180],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "rightnormal"
+		},
+		{
+			"offsets": [-144, -192],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "downnormal"
+		},
+		{
+			"offsets": [-144, -180],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "leftnormal"
+		},
+		{
+			"offsets": [-180, -162],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "upnormal"
+		},
+		{
+			"offsets": [-228, -186],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "rightalt"
+		},
+		{
+			"offsets": [-168, -198],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "downalt"
+		},
+		{
+			"offsets": [-162, -186],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "leftalt"
+		},
+		{
+			"offsets": [-216, -150],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "upalt"
+		},
+		{
+			"offsets": [-216, -150],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUPmiss-alt",
+			"indices": [],
+			"name": "missupalt"
+		},
+		{
+			"offsets": [-162, -186],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFTmiss-alt",
+			"indices": [],
+			"name": "missleftalt"
+		},
+		{
+			"offsets": [-168, -198],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWNmiss-alt",
+			"indices": [],
+			"name": "missdownalt"
+		},
+		{
+			"offsets": [-228, -186],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHTmiss-alt",
+			"indices": [],
+			"name": "missrightalt"
+		},
+		{
+			"offsets": [-198, -180],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "missright0000"
+		},
+		{
+			"offsets": [-144, -192],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "missdown0000"
+		},
+		{
+			"offsets": [-180, -162],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "missup0000"
+		},
+		{
+			"offsets": [-144, -180],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "missleft0000"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/PixelBFReanimReamastered",
+	"position": [0, 350],
+	"healthicon": "bf-pixel",
+	"flip_x": true,
+	"healthbar_colors": [123, 214, 246],
+	"camera_position": [290, -110],
+	"sing_duration": 4,
+	"scale": 8,
+	"_editor_isPlayer": true
+}

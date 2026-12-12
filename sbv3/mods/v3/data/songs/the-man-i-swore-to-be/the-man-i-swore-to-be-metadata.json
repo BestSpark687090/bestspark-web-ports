@@ -1,0 +1,38 @@
+{
+ "version": "2.2.4",
+ "songName": "The Man I Swore To Be",
+ "artist": "NicoisNXXT, Churgney",
+ "charter": "RSB",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "hard"
+  ],
+  "characters": {
+   "player": "bfurself_RR",
+   "opponent": "evilLookalike-TMISTB",
+   "opponentVocals": [
+    "evilLookalike-TMISTB"
+   ],
+   "playerVocals": [
+    "bfurself_RR"
+   ]
+  },
+  "stage": "billy-RR",
+  "noteStyle": "funkin",
+  "ratings": {
+   "hard": 12
+  },
+  "album": "the-man-i-swore-to-be",
+  "previewEnd": 0
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.4",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 100,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

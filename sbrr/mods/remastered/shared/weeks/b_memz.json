@@ -1,0 +1,36 @@
+{
+	"storyName": "",
+	"difficulties": "baby mode, Normal, 1 shot",
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"weekBefore": "",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"loony lunchly",
+			"ksi",
+			[
+				35,
+				35,
+				40
+			]
+		],
+		[
+			"oh",
+			"spooky",
+			[
+				255,
+				235,
+				215
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": ""
+}
