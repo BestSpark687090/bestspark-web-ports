@@ -1,0 +1,13 @@
+{
+"companyName": "Isnormalv",
+"productName": "Coperhagen",
+"dataUrl": "WebGLBuild.data.unityweb",
+"wasmCodeUrl": "WebGLBuild.wasm.code.unityweb",
+"wasmFrameworkUrl": "WebGLBuild.wasm.framework.unityweb",
+"TOTAL_MEMORY": 536870912,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#000000",
+"cacheControl": {"default": "must-revalidate"}
+}

@@ -6,6 +6,11 @@
     <title>Unity WebGL Player | 231-1Reworked002</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
+    <!-- fullwindow-port -->
+    <style>
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #000; }
+      #unity-container.unity-mobile { position: fixed; left: 0; top: 0; }
+    </style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -75,7 +80,7 @@
       // the canvas DOM size and WebGL render target sizes yourself.
       // config.matchWebGLToCanvasSize = false;
 
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      if (true) { // port: always fill the window
         // Mobile device style: fill the whole browser client area with the game canvas:
 
         var meta = document.createElement('meta');
@@ -89,7 +94,7 @@
         // performance, uncomment the following line:
         // config.devicePixelRatio = 1;
 
-        unityShowBanner('WebGL builds are not supported on mobile devices.');
+        
       } else {
         // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
 
@@ -115,5 +120,6 @@
       };
       document.body.appendChild(script);
     </script>
+    <p style="position:fixed;bottom:0;right:0;color:white;font-family:'Comic Sans MS', cursive">Web Port by BestSpark687090 - https://bestspark.org</p>
   </body>
 </html>
