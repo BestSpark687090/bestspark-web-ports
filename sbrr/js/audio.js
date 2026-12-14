@@ -10,6 +10,7 @@ export class AudioSys {
     this.sfxGain = this.ctx.createGain(); this.sfxGain.connect(this.master);
     this.menuMusic = null;
   }
+  clearCache() { bufCache.clear(); } // playing sources keep their own buffer refs
   resume() { if (this.ctx.state !== 'running') return this.ctx.resume(); }
   set volume(v) { this.master.gain.value = v; }
   get volume() { return this.master.gain.value; }

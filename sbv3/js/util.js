@@ -69,7 +69,8 @@ export async function loadJSON(url) {
   const t = await loadText(url);
   return JSON.parse(t.replace(/^﻿/, ''));
 }
-export function clearCache() { cache.clear(); }
+// Drops cached images/text so finished songs' assets can be garbage-collected.
+export function clearCache() { cache.clear(); loadedImages.clear(); }
 
 const fontLoads = new Map();
 export async function loadFont(mod, file) {

@@ -1,5 +1,5 @@
 // App shell: input, settings, scores, state switching and the main loop.
-import { Mod, W, H, loadJSON, loadFont } from './util.js';
+import { Mod, W, H, loadJSON, loadFont, clearCache } from './util.js';
 import { Renderer } from './gfx.js';
 import { AudioSys } from './audio.js';
 import { PlayState } from './play.js';
@@ -85,8 +85,10 @@ const game = {
     this.current = { entry, diffIndex: di };
     this.launch();
   },
-  async launch() {
+  async launch(restart = false) {
     const { entry, diffIndex } = this.current;
+    // free the previous song's/menu's images and audio; a restart reuses them
+    if (!restart) { clearCache(); this.audio.clearCache(); }
     showScreen('loading');
     const status = document.getElementById('loadStatus');
     status.textContent = 'Loading ' + (entry.name || entry.id) + '…';
@@ -106,7 +108,7 @@ const game = {
   },
   restartPlay() {
     if (this.state) { this.state.destroy(); this.state = null; }
-    this.launch();
+    this.launch(true);
   },
   // called by PlayState when a song finishes normally
   songFinished(ps) {
