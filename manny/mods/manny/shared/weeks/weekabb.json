@@ -1,0 +1,58 @@
+{
+	"storyName": "shit gets real",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "clamo",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"Clamorous-bside",
+			"manbi2bside",
+			[
+				80,
+				20,
+				40
+			]
+		],
+		[
+			"septuagint-bside",
+			"sepbside",
+			[
+				60,
+				0,
+				0
+			]
+		],
+		[
+			"vulgate",
+			"greenman",
+			[
+				40,
+				240,
+				40
+			]
+		],
+		[
+			"phonophobia",
+			"phono",
+			[
+				20,
+				0,
+				40
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"weekName": "bambalam"
+}

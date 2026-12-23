@@ -1,0 +1,49 @@
+{
+	"storyName": "fucked",
+	"difficulties": "Normal, Undercharted",
+	"hideFreeplay": false,
+	"weekBackground": "fucked",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"opposition-bside",
+			"oppo",
+			[
+				20,
+				20,
+				20
+			]
+		],
+		[
+			"thearchy-bside",
+			"thearexpunged",
+			[
+				20,
+				20,
+				20
+			]
+		],
+		[
+			"tsukareta-bside",
+			"oppo",
+			[
+				20,
+				20,
+				20
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "fucked"
+}

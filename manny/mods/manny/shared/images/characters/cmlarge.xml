@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cmlarge.png"><SubTexture name="cmlarge idle00000000" x="0" y="955" width="490" height="941" frameX="-294" frameY="-150" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge idle00010000" x="490" y="955" width="490" height="938" frameX="-315" frameY="-153" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge idle00020000" x="0" y="1896" width="504" height="930" frameX="-332" frameY="-161" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge left00000000" x="1958" y="937" width="537" height="931" frameX="-256" frameY="-178" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge left00010000" x="2576" y="0" width="537" height="931" frameX="-255" frameY="-174" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge left00020000" x="2576" y="931" width="537" height="931" frameX="-256" frameY="-178" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge down00000000" x="980" y="955" width="618" height="937" frameX="-220" frameY="-185" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge down00010000" x="1958" y="0" width="618" height="937" frameX="-221" frameY="-190" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge down00020000" x="980" y="955" width="618" height="937" frameX="-220" frameY="-185" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge up00000000" x="980" y="0" width="489" height="952" frameX="-294" frameY="-148" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge up00010000" x="1469" y="0" width="489" height="951" frameX="-295" frameY="-146" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge up00020000" x="980" y="0" width="489" height="952" frameX="-294" frameY="-148" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge right00000000" x="0" y="0" width="490" height="955" frameX="-313" frameY="-149" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge right00010000" x="490" y="0" width="490" height="954" frameX="-319" frameY="-149" frameWidth="1000" frameHeight="1130" />
+<SubTexture name="cmlarge right00020000" x="0" y="0" width="490" height="955" frameX="-313" frameY="-149" frameWidth="1000" frameHeight="1130" />
+</TextureAtlas>

@@ -1,0 +1,49 @@
+{
+	"storyName": "Dave omg!!1!1!!11!",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "david",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"yard",
+			"dave",
+			[
+				0,
+				0,
+				233
+			]
+		],
+		[
+			"cryophobia",
+			"cryo",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"trokhophobia",
+			"cryo",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"weekName": "Custom Week"
+}

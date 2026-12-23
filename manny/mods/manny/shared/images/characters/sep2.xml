@@ -1,0 +1,3 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sep2.png"><SubTexture name="sep2 idle0000" x="0" y="0" width="496" height="591" frameX="0" frameY="0" frameWidth="496" frameHeight="591" />
+</TextureAtlas>

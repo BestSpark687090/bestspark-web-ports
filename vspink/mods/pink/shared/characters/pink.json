@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "pink idle dance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [46, -3],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "pink note left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-25, -51],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "pink note down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [10, 55],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "pink note up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-65, -22],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "pink note right",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/pink",
+	"position": [-230, -320],
+	"healthicon": "pink",
+	"flip_x": false,
+	"healthbar_colors": [254, 146, 151],
+	"camera_position": [0, 240],
+	"sing_duration": 4,
+	"scale": 0.6,
+	"_editor_isPlayer": false
+}

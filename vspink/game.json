@@ -1,0 +1,13 @@
+{
+  "title": "Vs Pink",
+  "mods": [
+    {
+      "id": "pink",
+      "title": "Vs Pink",
+      "engine": "Ported by BestSpark687090 - TIP: Press H to heal",
+      "format": "psych",
+      "menuMusic": "shared/music/freakyMenu.ogg",
+      "menuBpm": 102
+    }
+  ]
+}

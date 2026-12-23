@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="heck.png"><SubTexture name="heck idle0000" x="0" y="0" width="685" height="759" frameX="0" frameY="0" frameWidth="685" frameHeight="759" />
+<SubTexture name="heck idle0001" x="685" y="0" width="685" height="759" frameX="0" frameY="0" frameWidth="685" frameHeight="759" />
+<SubTexture name="heck idle0002" x="1370" y="0" width="685" height="759" frameX="0" frameY="0" frameWidth="685" frameHeight="759" />
+<SubTexture name="heck idle0003" x="2055" y="0" width="685" height="759" frameX="0" frameY="0" frameWidth="685" frameHeight="759" />
+<SubTexture name="heck idle0004" x="0" y="759" width="685" height="759" frameX="0" frameY="0" frameWidth="685" frameHeight="759" />
+<SubTexture name="heck left0000" x="685" y="759" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck left0001" x="1486" y="759" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck left0002" x="2287" y="759" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck left0003" x="0" y="1518" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck left0004" x="801" y="1518" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck left0005" x="1602" y="1518" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck left0006" x="2403" y="1518" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck left0007" x="0" y="2264" width="801" height="746" frameX="0" frameY="0" frameWidth="801" frameHeight="746" />
+<SubTexture name="heck down0000" x="801" y="2264" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck down0001" x="1585" y="2264" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck down0002" x="2369" y="2264" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck down0003" x="0" y="3010" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck down0004" x="784" y="3010" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck down0005" x="1568" y="3010" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck down0006" x="2352" y="3010" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck down0007" x="0" y="3542" width="784" height="532" frameX="0" frameY="0" frameWidth="784" frameHeight="532" />
+<SubTexture name="heck up0000" x="784" y="3542" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck up0001" x="1369" y="3542" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck up0002" x="1954" y="3542" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck up0003" x="0" y="4182" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck up0004" x="585" y="4182" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck up0005" x="1170" y="4182" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck up0006" x="1755" y="4182" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck up0007" x="0" y="4822" width="585" height="640" frameX="0" frameY="0" frameWidth="585" frameHeight="640" />
+<SubTexture name="heck right0000" x="585" y="4822" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+<SubTexture name="heck right0001" x="1350" y="4822" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+<SubTexture name="heck right0002" x="2115" y="4822" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+<SubTexture name="heck right0003" x="0" y="5462" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+<SubTexture name="heck right0004" x="765" y="5462" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+<SubTexture name="heck right0005" x="1530" y="5462" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+<SubTexture name="heck right0006" x="2295" y="5462" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+<SubTexture name="heck right0007" x="0" y="6060" width="765" height="598" frameX="0" frameY="0" frameWidth="765" frameHeight="598" />
+</TextureAtlas>

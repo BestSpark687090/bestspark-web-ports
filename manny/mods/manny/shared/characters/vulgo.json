@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "sep2 idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": true,
+			"name": "sep2 idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": true,
+			"name": "sep2 idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": true,
+			"name": "sep2 idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": true,
+			"name": "sep2 idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sep2",
+	"position": [
+		-180,
+		-300
+	],
+	"healthicon": "greenman",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		255,
+		60
+	],
+	"camera_position": [
+		-40,
+		230
+	],
+	"sing_duration": 6.1,
+	"scale": 1.5
+}

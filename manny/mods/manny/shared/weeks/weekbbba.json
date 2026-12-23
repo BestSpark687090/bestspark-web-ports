@@ -1,0 +1,58 @@
+{
+	"songs": [
+		[
+			"omission",
+			"im",
+			[
+				10,
+				10,
+				10
+			]
+		],
+		[
+			"insane",
+			"insane",
+			[
+				20,
+				20,
+				20
+			]
+		],
+		[
+			"epitome",
+			"epi",
+			[
+				0,
+				50,
+				40
+			]
+		],
+		[
+			"seraphic",
+			"seraphic",
+			[
+				60,
+				113,
+				93
+			]
+		]
+	],
+	"hideFreeplay": false,
+	"weekBackground": "null",
+	"difficulties": "Normal",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "banger week",
+	"weekName": "null",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

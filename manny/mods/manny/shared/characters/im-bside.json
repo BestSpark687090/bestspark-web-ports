@@ -1,0 +1,34 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 28,
+			"name": "what idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/im-bside",
+	"position": [
+		-420,
+		-210
+	],
+	"healthicon": "im-bside",
+	"flip_x": true,
+	"healthbar_colors": [
+		0,
+		255,
+		132
+	],
+	"camera_position": [
+		-60,
+		170
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

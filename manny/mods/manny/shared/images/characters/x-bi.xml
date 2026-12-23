@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="x-bi.png"><SubTexture name="x-bi idle0000" x="0" y="0" width="486" height="580" frameX="0" frameY="0" frameWidth="486" frameHeight="580" />
+<SubTexture name="x-bi idle0001" x="486" y="0" width="486" height="580" frameX="0" frameY="0" frameWidth="486" frameHeight="580" />
+<SubTexture name="x-bi idle0002" x="972" y="0" width="486" height="580" frameX="0" frameY="0" frameWidth="486" frameHeight="580" />
+<SubTexture name="x-bi idle0003" x="1458" y="0" width="486" height="580" frameX="0" frameY="0" frameWidth="486" frameHeight="580" />
+<SubTexture name="x-bi idle0004" x="0" y="580" width="486" height="580" frameX="0" frameY="0" frameWidth="486" frameHeight="580" />
+<SubTexture name="x-bi idle0005" x="486" y="580" width="486" height="580" frameX="0" frameY="0" frameWidth="486" frameHeight="580" />
+<SubTexture name="x-bi left0000" x="972" y="580" width="640" height="580" frameX="0" frameY="0" frameWidth="640" frameHeight="580" />
+<SubTexture name="x-bi left0001" x="1612" y="580" width="640" height="580" frameX="0" frameY="0" frameWidth="640" frameHeight="580" />
+<SubTexture name="x-bi left0002" x="0" y="1160" width="640" height="580" frameX="0" frameY="0" frameWidth="640" frameHeight="580" />
+<SubTexture name="x-bi down0000" x="640" y="1160" width="795" height="577" frameX="0" frameY="0" frameWidth="795" frameHeight="577" />
+<SubTexture name="x-bi down0001" x="1435" y="1160" width="795" height="577" frameX="0" frameY="0" frameWidth="795" frameHeight="577" />
+<SubTexture name="x-bi down0002" x="2230" y="1160" width="795" height="577" frameX="0" frameY="0" frameWidth="795" frameHeight="577" />
+<SubTexture name="x-bi up0000" x="0" y="1740" width="496" height="580" frameX="0" frameY="0" frameWidth="496" frameHeight="580" />
+<SubTexture name="x-bi up0001" x="496" y="1740" width="496" height="580" frameX="0" frameY="0" frameWidth="496" frameHeight="580" />
+<SubTexture name="x-bi up0002" x="992" y="1740" width="496" height="580" frameX="0" frameY="0" frameWidth="496" frameHeight="580" />
+<SubTexture name="x-bi right0000" x="1488" y="1740" width="702" height="482" frameX="0" frameY="0" frameWidth="702" frameHeight="482" />
+<SubTexture name="x-bi right0001" x="0" y="2320" width="702" height="482" frameX="0" frameY="0" frameWidth="702" frameHeight="482" />
+<SubTexture name="x-bi right0002" x="702" y="2320" width="702" height="482" frameX="0" frameY="0" frameWidth="702" frameHeight="482" />
+</TextureAtlas>

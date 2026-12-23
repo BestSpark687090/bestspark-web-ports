@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				261,
+				10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "bamber left"
+		},
+		{
+			"offsets": [
+				210,
+				30
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "bamber down"
+		},
+		{
+			"offsets": [
+				164,
+				30
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "bamber up"
+		},
+		{
+			"offsets": [
+				130,
+				17
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "bamber right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "bamber idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/fard_bambi",
+	"position": [
+		60,
+		90
+	],
+	"healthicon": "upheaval",
+	"flip_x": false,
+	"healthbar_colors": [
+		100,
+		100,
+		100
+	],
+	"camera_position": [
+		-250,
+		-70
+	],
+	"sing_duration": 6.1,
+	"scale": 1.6
+}

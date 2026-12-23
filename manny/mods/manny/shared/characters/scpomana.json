@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": true,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": true,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": true,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-89,
+				-308
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": true,
+			"name": "idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/scoliosis-eye",
+	"position": [
+		-2610,
+		-2230
+	],
+	"healthicon": "cockicon",
+	"flip_x": false,
+	"healthbar_colors": [
+		140,
+		0,
+		0
+	],
+	"camera_position": [
+		-650,
+		-450
+	],
+	"sing_duration": 6.1,
+	"scale": 1.00000000000001
+}

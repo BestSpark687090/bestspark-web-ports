@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				392,
+				-200
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "phono left"
+		},
+		{
+			"offsets": [
+				-440,
+				-140
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "phono right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "phono idle"
+		},
+		{
+			"offsets": [
+				450,
+				-560
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "phono down"
+		},
+		{
+			"offsets": [
+				-106,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "phono up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/phono",
+	"position": [
+		-960,
+		-630
+	],
+	"healthicon": "phono",
+	"flip_x": false,
+	"healthbar_colors": [
+		60,
+		0,
+		140
+	],
+	"camera_position": [
+		-440,
+		-170
+	],
+	"sing_duration": 6.1,
+	"scale": 1.6
+}

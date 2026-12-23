@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bambi_slide_in.png">
+	<!-- Created with Adobe Animate version 21.0.9.42677 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bambi slide in down0000" x="0" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in down0001" x="0" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in down0002" x="500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in down0003" x="500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in down0004" x="500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in down0005" x="500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in left0000" x="1000" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in left0001" x="1000" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in left0002" x="1500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in left0003" x="1500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in left0004" x="1500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in left0005" x="1500" y="0" width="500" height="438"/>
+	<SubTexture name="bambi slide in right0000" x="0" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in right0001" x="0" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in right0002" x="500" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in right0003" x="500" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in right0004" x="500" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in right0005" x="500" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in up0000" x="1000" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in up0001" x="1000" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in up0002" x="1500" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in up0003" x="1500" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in up0004" x="1500" y="438" width="500" height="438"/>
+	<SubTexture name="bambi slide in up0005" x="1500" y="438" width="500" height="438"/>
+</TextureAtlas>

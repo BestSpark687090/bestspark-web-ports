@@ -1,0 +1,31 @@
+{
+	"storyName": "long",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "demi",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"demiurge",
+			"bambi-angey",
+			[
+				6,
+				215,
+				33
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "veryfucked"
+}

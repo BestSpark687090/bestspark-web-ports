@@ -1,0 +1,27 @@
+{
+	"storyName": "shop rain",
+	"difficulties": "hard",
+	"hideFreeplay": false,
+	"weekBackground": "pink",
+	"weekBefore": "pink",
+	"startUnlocked": false,
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"Shop",
+			"pink",
+			[
+				226,
+				193,
+				233
+			]
+		]
+	],
+	"weekCharacters": [
+		"pink",
+		"",
+		""
+	],
+	"weekName": "rain",
+	"hiddenUntilUnlocked": true
+}

@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [256, 560],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [344, 562],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "left"
+		},
+		{
+			"offsets": [300, 542],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "down"
+		},
+		{
+			"offsets": [359, 557],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "up"
+		},
+		{
+			"offsets": [248, 541],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/pink-shop-player",
+	"position": [0, 350],
+	"healthicon": "pink3",
+	"flip_x": true,
+	"healthbar_colors": [254, 146, 151],
+	"camera_position": [230, -550],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

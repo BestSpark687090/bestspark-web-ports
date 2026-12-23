@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bombATTACK.png">
+	<!-- Created with Adobe Animate version 24.0.13.5 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bomb attack0000" x="0" y="0" width="5016" height="715" frameX="0" frameY="-73" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0001" x="0" y="715" width="5016" height="861"/>
+	<SubTexture name="bomb attack0002" x="0" y="1576" width="5016" height="776" frameX="0" frameY="-43" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0003" x="0" y="0" width="5016" height="715" frameX="0" frameY="-73" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0004" x="0" y="2352" width="5016" height="594" frameX="0" frameY="-134" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0005" x="0" y="2946" width="5016" height="509" frameX="0" frameY="-177" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0006" x="0" y="3455" width="5016" height="339" frameX="0" frameY="-262" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0007" x="0" y="3794" width="5016" height="254" frameX="0" frameY="-305" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0008" x="0" y="4048" width="5016" height="182" frameX="0" frameY="-341" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0009" x="0" y="4230" width="5016" height="97" frameX="0" frameY="-384" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0010" x="0" y="4327" width="5016" height="48" frameX="0" frameY="-409" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb attack0011" x="0" y="4375" width="5016" height="36" frameX="0" frameY="-415" frameWidth="5016" frameHeight="861"/>
+	<SubTexture name="bomb ready0000" x="5016" y="4375" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0001" x="5016" y="4375" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0002" x="6040" y="4375" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0003" x="6040" y="4375" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0004" x="7064" y="4375" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0005" x="7064" y="4375" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0006" x="0" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0007" x="0" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0008" x="1024" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0009" x="1024" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0010" x="2048" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0011" x="2048" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0012" x="3072" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0013" x="3072" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0014" x="4096" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0015" x="4096" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0016" x="5120" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0017" x="5120" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0018" x="6144" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0019" x="6144" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0020" x="7168" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0021" x="7168" y="5399" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0022" x="0" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0023" x="0" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0024" x="1024" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0025" x="1024" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0026" x="2048" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0027" x="2048" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0028" x="3072" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0029" x="3072" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0030" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0031" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0032" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0033" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0034" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0035" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0036" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0037" x="4096" y="6423" width="1024" height="1024"/>
+	<SubTexture name="bomb ready0038" x="4096" y="6423" width="1024" height="1024"/>
+</TextureAtlas>

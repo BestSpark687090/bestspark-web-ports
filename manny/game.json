@@ -1,0 +1,15 @@
+{
+  "title": "Manny Edition",
+  "mods": [
+    {
+      "id": "manny",
+      "title": "Manny Edition",
+      "engine": "Ported by BestSpark687090",
+      "format": "psych",
+      "noteRGB": false,
+      "menuMusic": "shared/music/freakyMenu.ogg",
+      "menuBpm": 102,
+      "versionText": "Manny Engine v0.5.2h"
+    }
+  ]
+}

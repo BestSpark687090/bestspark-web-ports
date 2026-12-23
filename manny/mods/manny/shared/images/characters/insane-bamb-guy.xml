@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="insane-bamb-guy.png"><SubTexture name="idle0000" x="0" y="0" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="idle0001" x="724" y="0" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="idle0002" x="1448" y="0" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="idle0003" x="2172" y="0" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="down0000" x="0" y="817" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="down0001" x="724" y="817" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="left0000" x="1448" y="817" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="left0001" x="2172" y="817" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="right0000" x="0" y="1634" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="right0001" x="724" y="1634" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="up0000" x="1448" y="1634" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+<SubTexture name="up0001" x="2172" y="1634" width="724" height="817" frameX="0" frameY="0" frameWidth="724" frameHeight="817" />
+</TextureAtlas>

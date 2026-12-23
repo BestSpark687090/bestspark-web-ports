@@ -1,0 +1,76 @@
+{
+	"storyName": "long",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "demi",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"--bonus songs--",
+			"none",
+			[
+				190,
+				190,
+				190
+			]
+		],
+		[
+			"entropathia",
+			"cmlarge",
+			[
+				180,
+				190,
+				0
+			]
+		],
+		[
+			"omission-bside",
+			"im-bside",
+			[
+				0,
+					20,
+			  0
+			]
+		],
+		[
+			"scopomania-old",
+			"distortedbambi-old",
+			[
+				20,
+				0,
+				0
+			]
+		],
+		[
+			"ommetaphobia-old",
+			"omet-old",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"aznazkaozin",
+			"omet-old",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "veryfucked"
+}

@@ -1,0 +1,3 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="conbiz.png"><SubTexture name="conbiz idle0000" x="0" y="0" width="465" height="1003" frameX="0" frameY="0" frameWidth="465" frameHeight="1003" />
+</TextureAtlas>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="phono.png"><SubTexture name="phono idle0000" x="0" y="0" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono down0000" x="2258" y="0" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono down0001" x="4516" y="0" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono left0000" x="0" y="1822" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono left0001" x="2258" y="1822" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono right0000" x="4516" y="1822" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono right0001" x="0" y="3644" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono right0002" x="2258" y="3644" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono up0000" x="4516" y="3644" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono up0001" x="0" y="5466" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+<SubTexture name="phono up0002" x="2258" y="5466" width="2258" height="1822" frameX="0" frameY="0" frameWidth="2258" frameHeight="1822" />
+</TextureAtlas>

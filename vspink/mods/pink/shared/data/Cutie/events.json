@@ -1,0 +1,2327 @@
+{
+	"events": [
+		[
+			12333.3333333333,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			21250,
+			[
+				["Add Camera Zoom", "0.03", "0.03"]
+			]
+		],
+		[
+			21333.3333333333,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			22666.6666666667,
+			[
+				["CamaraZoom", "1.2", "10"]
+			]
+		],
+		[
+			32000,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			35666.6666666667,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			37333.3333333333,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			41916.6666666667,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			42250,
+			[
+				["Lyrics", "She's the", ""]
+			]
+		],
+		[
+			42666.6666666667,
+			[
+				["FlashHUD", "ffffff", "0.5"]
+			]
+		],
+		[
+			42670.1388888889,
+			[
+				["Lyrics", "She's the nya", ""]
+			]
+		],
+		[
+			43000,
+			[
+				["Lyrics", "She's the nya nya", ""]
+			]
+		],
+		[
+			43333.3333333333,
+			[
+				["Lyrics", "She's the nya nya girl", ""]
+			]
+		],
+		[
+			43666.6666666667,
+			[
+				["Lyrics", "She's the nya nya girl with", ""]
+			]
+		],
+		[
+			43833.3333333333,
+			[
+				["Lyrics", "She's the nya nya girl with the", ""]
+			]
+		],
+		[
+			44000,
+			[
+				["Lyrics", "She's the nya nya girl with the mya", ""]
+			]
+		],
+		[
+			44166.6666666667,
+			[
+				["Lyrics", "She's the nya nya girl with the mya mya", ""]
+			]
+		],
+		[
+			44333.3333333333,
+			[
+				["Lyrics", "She's the nya nya girl with the mya mya bri", ""]
+			]
+		],
+		[
+			44500,
+			[
+				["Lyrics", "She's the nya nya girl with the mya mya brigade.", ""]
+			]
+		],
+		[
+			44916.6666666667,
+			[
+				["Lyrics", "It", ""]
+			]
+		],
+		[
+			45083.3333333333,
+			[
+				["Lyrics", "It's", ""]
+			]
+		],
+		[
+			45333.3333333333,
+			[
+				["Lyrics", "It's fi", ""]
+			]
+		],
+		[
+			45416.6666666667,
+			[
+				["Lyrics", "It's fine", ""]
+			]
+		],
+		[
+			45500,
+			[
+				["Lyrics", "It's fine to", ""]
+			]
+		],
+		[
+			45583.3333333333,
+			[
+				["Lyrics", "It's fine to get", ""]
+			]
+		],
+		[
+			45666.6666666667,
+			[
+				["Lyrics", "It's fine to get all", ""]
+			]
+		],
+		[
+			45750,
+			[
+				["Lyrics", "It's fine to get all fir", ""]
+			]
+		],
+		[
+			45833.3333333333,
+			[
+				["Lyrics", "It's fine to get all fired", ""]
+			]
+		],
+		[
+			46000,
+			[
+				["Lyrics", "It's fine to get all fired up", ""]
+			]
+		],
+		[
+			46166.6666666667,
+			[
+				["Lyrics", "It's fine to get all fired up in", ""]
+			]
+		],
+		[
+			46333.3333333333,
+			[
+				["Lyrics", "It's fine to get all fired up in he", ""]
+			]
+		],
+		[
+			46500,
+			[
+				["Lyrics", "It's fine to get all fired up in hell,", ""]
+			]
+		],
+		[
+			46666.6666666667,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it", ""]
+			]
+		],
+		[
+			46833.3333333333,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's", ""]
+			]
+		],
+		[
+			46916.6666666667,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a", ""]
+			]
+		],
+		[
+			47000,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pre", ""]
+			]
+		],
+		[
+			47166.6666666667,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty", ""]
+			]
+		],
+		[
+			47333.3333333333,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty revo", ""]
+			]
+		],
+		[
+			47416.6666666667,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty revolution.", ""]
+			]
+		],
+		[
+			47746.5277777778,
+			[
+				["Lyrics", "I", ""]
+			]
+		],
+		[
+			47750,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			48000,
+			[
+				["Lyrics", "I'll", ""]
+			]
+		],
+		[
+			48250,
+			[
+				["Lyrics", "I'll pro", ""]
+			]
+		],
+		[
+			48416.6666666667,
+			[
+				["Lyrics", "I'll protect", ""]
+			]
+		],
+		[
+			48583.3333333334,
+			[
+				["Lyrics", "I'll protect the", ""]
+			]
+		],
+		[
+			48833.3333333334,
+			[
+				["Lyrics", "I'll protect the world.", ""]
+			]
+		],
+		[
+			49166.6666666667,
+			[
+				["Lyrics", "Keep", ""]
+			]
+		],
+		[
+			49416.6666666667,
+			[
+				["Lyrics", "Keep", ""]
+			]
+		],
+		[
+			49583.3333333334,
+			[
+				["Lyrics", "Keep the", ""]
+			]
+		],
+		[
+			49750,
+			[
+				["Lyrics", "Keep the rhythm", ""]
+			]
+		],
+		[
+			49833.3333333334,
+			[
+				["Lyrics", "Keep the rhythm with", ""]
+			]
+		],
+		[
+			49916.6666666667,
+			[
+				["Lyrics", "Keep the rhythm with my", ""]
+			]
+		],
+		[
+			50000,
+			[
+				["Lyrics", "Keep the rhythm with my meows", ""]
+			]
+		],
+		[
+			50166.6666666667,
+			[
+				["Lyrics", "Keep the rhythm with my meows too.", ""]
+			]
+		],
+		[
+			50416.6666666667,
+			[
+				["Lyrics", "She", ""]
+			]
+		],
+		[
+			50500,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			50583.3333333334,
+			[
+				["Lyrics", "She's sav", ""]
+			]
+		],
+		[
+			50750,
+			[
+				["Lyrics", "She's saving", ""]
+			]
+		],
+		[
+			50916.6666666667,
+			[
+				["Lyrics", "She's saving the", ""]
+			]
+		],
+		[
+			51166.6666666667,
+			[
+				["Lyrics", "She's saving the day.", ""]
+			]
+		],
+		[
+			51666.6666666667,
+			[
+				["Lyrics", "Mew", ""]
+			]
+		],
+		[
+			51833.3333333334,
+			[
+				["Lyrics", "Mew Mew", ""]
+			]
+		],
+		[
+			52000,
+			[
+				["Lyrics", "Mew Mew, sa", ""]
+			]
+		],
+		[
+			52166.6666666667,
+			[
+				["Lyrics", "Mew Mew, save", ""]
+			]
+		],
+		[
+			52333.3333333334,
+			[
+				["Lyrics", "Mew Mew, save me", ""]
+			]
+		],
+		[
+			52583.3333333334,
+			[
+				["Lyrics", "Mew Mew, save me~", ""]
+			]
+		],
+		[
+			53000,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			53166.6666666667,
+			[
+				["Lyrics", "She's the", ""]
+			]
+		],
+		[
+			53333.3333333334,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			53336.8055555556,
+			[
+				["Lyrics", "She's the nya", ""]
+			]
+		],
+		[
+			53666.6666666667,
+			[
+				["Lyrics", "She's the nya nya", ""]
+			]
+		],
+		[
+			54000,
+			[
+				["Lyrics", "She's the nya nya girl", ""]
+			]
+		],
+		[
+			54333.3333333334,
+			[
+				["Lyrics", "She's the nya nya girl who", ""]
+			]
+		],
+		[
+			54500,
+			[
+				["Lyrics", "She's the nya nya girl who is", ""]
+			]
+		],
+		[
+			54666.6666666667,
+			[
+				["Lyrics", "She's the nya nya girl who is ready", ""]
+			]
+		],
+		[
+			54833.3333333334,
+			[
+				["Lyrics", "She's the nya nya girl who is ready", ""]
+			]
+		],
+		[
+			55000,
+			[
+				["Lyrics", "She's the nya nya girl who is ready pl", ""]
+			]
+		],
+		[
+			55166.6666666667,
+			[
+				["Lyrics", "She's the nya nya girl who is ready play", ""]
+			]
+		],
+		[
+			55250,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			55253.4722222222,
+			[
+				["Lyrics", "She's the nya nya girl who is ready play.", ""]
+			]
+		],
+		[
+			55666.6666666667,
+			[
+				["Lyrics", "It's", ""]
+			]
+		],
+		[
+			56000,
+			[
+				["Lyrics", "It's fi", ""]
+			]
+		],
+		[
+			56166.6666666667,
+			[
+				["Lyrics", "It's fine", ""]
+			]
+		],
+		[
+			56333.3333333334,
+			[
+				["Lyrics", "It's fine to", ""]
+			]
+		],
+		[
+			56500,
+			[
+				["Lyrics", "It's fine to ki", ""]
+			]
+		],
+		[
+			56666.6666666667,
+			[
+				["Lyrics", "It's fine to kiss", ""]
+			]
+		],
+		[
+			56833.3333333334,
+			[
+				["Lyrics", "It's fine to kiss in", ""]
+			]
+		],
+		[
+			57000,
+			[
+				["Lyrics", "It's fine to kiss in heav", ""]
+			]
+		],
+		[
+			57166.6666666667,
+			[
+				["Lyrics", "It's fine to kiss in heaven,", ""]
+			]
+		],
+		[
+			57333.3333333334,
+			[
+				["Lyrics", "It's fine to kiss in heaven,", ""]
+			]
+		],
+		[
+			57500,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it", ""]
+			]
+		],
+		[
+			57583.3333333334,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's", ""]
+			]
+		],
+		[
+			57666.6666666667,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a", ""]
+			]
+		],
+		[
+			57833.3333333334,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie", ""]
+			]
+		],
+		[
+			58000,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie revolu", ""]
+			]
+		],
+		[
+			58083.3333333334,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie revolution.", ""]
+			]
+		],
+		[
+			58500,
+			[
+				["Lyrics", "I'm", ""]
+			]
+		],
+		[
+			58666.6666666667,
+			[
+				["Lyrics", "I'm dest", ""]
+			]
+		],
+		[
+			59000,
+			[
+				["Lyrics", "I'm destroying", ""]
+			]
+		],
+		[
+			59250,
+			[
+				["Lyrics", "I'm destroying the", ""]
+			]
+		],
+		[
+			59503.4722222223,
+			[
+				["Lyrics", "I'm destroying the world.", ""]
+			]
+		],
+		[
+			59833.3333333334,
+			[
+				["Lyrics", "And", ""]
+			]
+		],
+		[
+			60000,
+			[
+				["Lyrics", "And I've", ""]
+			]
+		],
+		[
+			60166.6666666667,
+			[
+				["Lyrics", "And I've forgot", ""]
+			]
+		],
+		[
+			60333.3333333334,
+			[
+				["Lyrics", "And I've forgotten", ""]
+			]
+		],
+		[
+			60500,
+			[
+				["Lyrics", "And I've forgotten my", ""]
+			]
+		],
+		[
+			60625,
+			[
+				["Lyrics", "And I've forgotten my lun", ""]
+			]
+		],
+		[
+			60833.3333333334,
+			[
+				["Lyrics", "And I've forgotten my lunch.", ""]
+			]
+		],
+		[
+			61166.6666666667,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			61333.3333333334,
+			[
+				["Lyrics", "She's sav", ""]
+			]
+		],
+		[
+			61500,
+			[
+				["Lyrics", "She's saving", ""]
+			]
+		],
+		[
+			61666.6666666667,
+			[
+				["Lyrics", "She's saving the", ""]
+			]
+		],
+		[
+			61833.3333333334,
+			[
+				["Lyrics", "She's saving the day.", ""]
+			]
+		],
+		[
+			62333.3333333334,
+			[
+				["Lyrics", "Mew", ""]
+			]
+		],
+		[
+			62500,
+			[
+				["Lyrics", "Mew Mew", ""]
+			]
+		],
+		[
+			62666.6666666667,
+			[
+				["Lyrics", "Mew Mew, sa", ""]
+			]
+		],
+		[
+			62833.3333333334,
+			[
+				["Lyrics", "Mew Mew, save", ""]
+			]
+		],
+		[
+			63000,
+			[
+				["Lyrics", "Mew Mew, save me", ""]
+			]
+		],
+		[
+			63166.6666666667,
+			[
+				["Lyrics", "Mew Mew, save me~", ""]
+			]
+		],
+		[
+			63666.6666666667,
+			[
+				["Lyrics", "She", ""]
+			]
+		],
+		[
+			63833.3333333334,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			64000,
+			[
+				["Lyrics", "She's sav", ""]
+			]
+		],
+		[
+			64166.6666666667,
+			[
+				["Lyrics", "She'ss saving", ""]
+			]
+		],
+		[
+			64333.3333333334,
+			[
+				["Lyrics", "She's saving the", ""]
+			]
+		],
+		[
+			64503.4722222223,
+			[
+				["Lyrics", "She's saving the day.", ""]
+			]
+		],
+		[
+			65000,
+			[
+				["Lyrics", "Coll", ""]
+			]
+		],
+		[
+			65166.6666666667,
+			[
+				["Lyrics", "Collect", ""]
+			]
+		],
+		[
+			65333.3333333334,
+			[
+				["Lyrics", "Collecting", ""]
+			]
+		],
+		[
+			65500,
+			[
+				["Lyrics", "Collecting kitt", ""]
+			]
+		],
+		[
+			65666.6666666667,
+			[
+				["Lyrics", "Collecting kittie", ""]
+			]
+		],
+		[
+			65833.3333333334,
+			[
+				["Lyrics", "Collecting kitties~", ""]
+			]
+		],
+		[
+			66329.8611111112,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			66333.3333333334,
+			[
+				["Lyrics", "She", ""]
+			]
+		],
+		[
+			66500,
+			[
+				["Lyrics", "She is", ""]
+			]
+		],
+		[
+			66666.6666666667,
+			[
+				["Lyrics", "She is sav", ""]
+			]
+		],
+		[
+			66833.3333333334,
+			[
+				["Lyrics", "She is saving", ""]
+			]
+		],
+		[
+			67000,
+			[
+				["Lyrics", "She is saving the", ""]
+			]
+		],
+		[
+			67166.6666666667,
+			[
+				["Lyrics", "She is saving the day.", ""]
+			]
+		],
+		[
+			67670.1388888889,
+			[
+				["Lyrics", "I", ""]
+			]
+		],
+		[
+			67833.3333333334,
+			[
+				["Lyrics", "I don't", ""]
+			]
+		],
+		[
+			68000,
+			[
+				["Lyrics", "I don't", ""]
+			]
+		],
+		[
+			68166.6666666667,
+			[
+				["Lyrics", "I don't understand", ""]
+			]
+		],
+		[
+			68333.3333333334,
+			[
+				["Lyrics", "I don't understand these", ""]
+			]
+		],
+		[
+			68500,
+			[
+				["Lyrics", "I don't understand these lyrics~", ""]
+			]
+		],
+		[
+			69000,
+			[
+				["Lyrics", "Cu", ""]
+			]
+		],
+		[
+			69166.6666666667,
+			[
+				["Lyrics", "Cutie", ""]
+			]
+		],
+		[
+			69333.3333333334,
+			[
+				["Flash", "ffffff", "999"]
+			]
+		],
+		[
+			69336.8055555556,
+			[
+				["Lyrics", "Cutie Mew", ""]
+			]
+		],
+		[
+			69666.6666666667,
+			[
+				["Lyrics", "Cutie Mew Mew", ""]
+			]
+		],
+		[
+			70000,
+			[
+				["Lyrics", "Cutie Mew Mew Ma", ""]
+			]
+		],
+		[
+			70166.6666666667,
+			[
+				["Lyrics", "Cutie Mew Mew Magic", ""]
+			]
+		],
+		[
+			70333.3333333334,
+			[
+				["Lyrics", "Cutie Mew Mew Magic, let", ""]
+			]
+		],
+		[
+			70500,
+			[
+				["Lyrics", "Cutie Mew Mew Magic, let’s", ""]
+			]
+		],
+		[
+			70666.6666666667,
+			[
+				["Lyrics", "Cutie Mew Mew Magic, let’s tran", ""]
+			]
+		],
+		[
+			71000,
+			[
+				["Lyrics", "Cutie Mew Mew Magic, let’s trans", ""]
+			]
+		],
+		[
+			71333.3333333334,
+			[
+				["Flash", "ffffff", "3"]
+			]
+		],
+		[
+			71336.8055555556,
+			[
+				["Lyrics", "Cutie Mew Mew Magic, let’s transfo", ""]
+			]
+		],
+		[
+			71666.6666666667,
+			[
+				["Lyrics", "Cutie Mew Mew Magic, let’s transform", ""]
+			]
+		],
+		[
+			72000,
+			[
+				["Lyrics", "Cutie Mew Mew Magic, let’s transform!", ""]
+			]
+		],
+		[
+			72333.3333333334,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			73000,
+			[
+				["Lyrics", "", ""]
+			]
+		],
+		[
+			77000,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			77333.3333333333,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			80333.3333333333,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			82666.6666666667,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			90333.3333333333,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			92208.3333333333,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			98666.6666666666,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			108666.666666667,
+			[
+				["Flash", "000000", "999"]
+			]
+		],
+		[
+			109000,
+			[
+				["FlashHUD", "000000", "999"]
+			]
+		],
+		[
+			109083.333333333,
+			[
+				["Change Character", "dad", "pink2"]
+			]
+		],
+		[
+			109125,
+			[
+				["Flash", "000000", "0.5"]
+			]
+		],
+		[
+			109194.444444444,
+			[
+				["CamaraZoom", "1.3", "12"]
+			]
+		],
+		[
+			109291.666666667,
+			[
+				["Cinematics", "1", ""]
+			]
+		],
+		[
+			109329.861111111,
+			[
+				["FlashHUD", "000000", "1"]
+			]
+		],
+		[
+			109333.333333333,
+			[
+				["black and white", "a", ""]
+			]
+		],
+		[
+			109333.333333333,
+			[
+				["Lyrics", "To", ""]
+			]
+		],
+		[
+			110333.333333333,
+			[
+				["Lyrics", "To my", ""]
+			]
+		],
+		[
+			110666.666666667,
+			[
+				["Lyrics", "To my sweet", ""]
+			]
+		],
+		[
+			111000,
+			[
+				["Lyrics", "To my sweet darling,", ""]
+			]
+		],
+		[
+			111333.333333333,
+			[
+				["Lyrics", "To my sweet darling, so", ""]
+			]
+		],
+		[
+			111666.666666667,
+			[
+				["Lyrics", "To my sweet darling, some", ""]
+			]
+		],
+		[
+			112000,
+			[
+				["Lyrics", "To my sweet darling, some bullets", ""]
+			]
+		],
+		[
+			112500,
+			[
+				["Lyrics", "To my sweet darling, some bullets, bull", ""]
+			]
+		],
+		[
+			112666.666666667,
+			[
+				["Lyrics", "To my sweet darling, some bullets, bullets", ""]
+			]
+		],
+		[
+			113166.666666667,
+			[
+				["Lyrics", "To my sweet darling, some bullets, bullets, wish", ""]
+			]
+		],
+		[
+			113333.333333333,
+			[
+				["Lyrics", "To my sweet darling, some bullets, bullets, wish you", ""]
+			]
+		],
+		[
+			113500,
+			[
+				["Lyrics", "To my sweet darling, some bullets, bullets, wish you lu", ""]
+			]
+		],
+		[
+			113666.666666667,
+			[
+				["Lyrics", "To my sweet darling, some bullets, bullets, wish you luck.", ""]
+			]
+		],
+		[
+			114333.333333333,
+			[
+				["Lyrics", "Hey", ""]
+			]
+		],
+		[
+			114500,
+			[
+				["Lyrics", "Hey, with", ""]
+			]
+		],
+		[
+			114666.666666667,
+			[
+				["Lyrics", "Hey, with my", ""]
+			]
+		],
+		[
+			115666.666666667,
+			[
+				["Lyrics", "with my Mad s", ""]
+			]
+		],
+		[
+			116000,
+			[
+				["Lyrics", "with my Mad sing", ""]
+			]
+		],
+		[
+			116333.333333333,
+			[
+				["Lyrics", "with my Mad singing", ""]
+			]
+		],
+		[
+			116666.666666667,
+			[
+				["Lyrics", "with my Mad singing vo", ""]
+			]
+		],
+		[
+			117000,
+			[
+				["Lyrics", "with my Mad singing voice", ""]
+			]
+		],
+		[
+			117333.333333333,
+			[
+				["Lyrics", "with my Mad singing voice, Mew", ""]
+			]
+		],
+		[
+			117833.333333333,
+			[
+				["Lyrics", "with my Mad singing voice, Mew it", ""]
+			]
+		],
+		[
+			118000,
+			[
+				["Lyrics", "with my Mad singing voice, Mew it, mew", ""]
+			]
+		],
+		[
+			118416.666666667,
+			[
+				["Lyrics", "with my Mad singing voice, Mew it, mew it", ""]
+			]
+		],
+		[
+			118666.666666667,
+			[
+				["Lyrics", "with my Mad singing voice, Mew it, mew it, you'll", ""]
+			]
+		],
+		[
+			118833.333333333,
+			[
+				["Lyrics", "with my Mad singing voice, Mew it, mew it, you'll be", ""]
+			]
+		],
+		[
+			119000,
+			[
+				["Lyrics", "with my Mad singing voice, Mew it, mew it, you'll be struck.", ""]
+			]
+		],
+		[
+			119666.666666667,
+			[
+				["Lyrics", "But", ""]
+			]
+		],
+		[
+			119833.333333333,
+			[
+				["Lyrics", "But my", ""]
+			]
+		],
+		[
+			120000,
+			[
+				["Lyrics", "But my dream", ""]
+			]
+		],
+		[
+			121000,
+			[
+				["Lyrics", "But my dreaming", ""]
+			]
+		],
+		[
+			121333.333333333,
+			[
+				["Lyrics", "But my dreaming he", ""]
+			]
+		],
+		[
+			121666.666666667,
+			[
+				["Lyrics", "But my dreaming heart", ""]
+			]
+		],
+		[
+			122000,
+			[
+				["Lyrics", "But my dreaming heart is", ""]
+			]
+		],
+		[
+			122333.333333333,
+			[
+				["Lyrics", "But my dreaming heart is squeez", ""]
+			]
+		],
+		[
+			122666.666666667,
+			[
+				["Lyrics", "But my dreaming heart is squeezing", ""]
+			]
+		],
+		[
+			123166.666666667,
+			[
+				["Lyrics", "But my dreaming heart is squeezing ti", ""]
+			]
+		],
+		[
+			123333.333333333,
+			[
+				["Lyrics", "But my dreaming heart is squeezing tight", ""]
+			]
+		],
+		[
+			123833.333333333,
+			[
+				["Lyrics", "But my dreaming heart is squeezing tight with", ""]
+			]
+		],
+		[
+			124000,
+			[
+				["Lyrics", "But my dreaming heart is squeezing tight with de", ""]
+			]
+		],
+		[
+			124333.333333333,
+			[
+				["Lyrics", "But my dreaming heart is squeezing tight with deter", ""]
+			]
+		],
+		[
+			124666.666666667,
+			[
+				["Lyrics", "But my dreaming heart is squeezing tight with determin", ""]
+			]
+		],
+		[
+			125000,
+			[
+				["Lyrics", "But my dreaming heart is squeezing tight with determina", ""]
+			]
+		],
+		[
+			125333.333333333,
+			[
+				["Lyrics", "But my dreaming heart is squeezing tight with determination.", ""]
+			]
+		],
+		[
+			127333.333333333,
+			[
+				["Lyrics", "Cu", ""]
+			]
+		],
+		[
+			127666.666666666,
+			[
+				["Lyrics", "Cutie's", ""]
+			]
+		],
+		[
+			128000,
+			[
+				["Lyrics", "Cutie's here.", ""]
+			]
+		],
+		[
+			130000,
+			[
+				["Lyrics", "Kit", ""]
+			]
+		],
+		[
+			130333.333333333,
+			[
+				["Lyrics", "Kitty's", ""]
+			]
+		],
+		[
+			130666.666666666,
+			[
+				["Lyrics", "Kitty's here.", ""]
+			]
+		],
+		[
+			132666.666666666,
+			[
+				["Lyrics", "To", ""]
+			]
+		],
+		[
+			133333.333333333,
+			[
+				["Lyrics", "To SAVE", ""]
+			]
+		],
+		[
+			134663.194444444,
+			[
+				["Lyrics", "To SAVE you.", ""]
+			]
+		],
+		[
+			134666.666666667,
+			[
+				["FlashHUD", "000000", "999"]
+			]
+		],
+		[
+			134833.333333333,
+			[
+				["Flash", "000000", "999"]
+			]
+		],
+		[
+			135833.333333333,
+			[
+				["FlashHUD", "000000", "1"]
+			]
+		],
+		[
+			136000,
+			[
+				["black and white", "b", ""]
+			]
+		],
+		[
+			136583.333333333,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			136916.666666667,
+			[
+				["Lyrics", "She's the", ""]
+			]
+		],
+		[
+			137329.861111111,
+			[
+				["FlashHUD", "ffffff", "0.5"]
+			]
+		],
+		[
+			137333.333333333,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			137333.333333333,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			137333.333333333,
+			[
+				["Lyrics", "She's the nya", ""]
+			]
+		],
+		[
+			137444.444444444,
+			[
+				["Cinematics", "", "2"]
+			]
+		],
+		[
+			137666.666666667,
+			[
+				["Lyrics", "She's the nya nya", ""]
+			]
+		],
+		[
+			138000,
+			[
+				["Lyrics", "She's the nya nya girl", ""]
+			]
+		],
+		[
+			138333.333333333,
+			[
+				["Lyrics", "She's the nya nya girl with", ""]
+			]
+		],
+		[
+			138500,
+			[
+				["Lyrics", "She's the nya nya girl with the", ""]
+			]
+		],
+		[
+			138666.666666667,
+			[
+				["Lyrics", "She's the nya nya girl with the mya", ""]
+			]
+		],
+		[
+			138833.333333333,
+			[
+				["Lyrics", "She's the nya nya girl with the mya mya", ""]
+			]
+		],
+		[
+			139000,
+			[
+				["Lyrics", "She's the nya nya girl with the mya mya bri", ""]
+			]
+		],
+		[
+			139166.666666667,
+			[
+				["Lyrics", "She's the nya nya girl with the mya mya brigade.", ""]
+			]
+		],
+		[
+			139666.666666667,
+			[
+				["Lyrics", "It's", ""]
+			]
+		],
+		[
+			139833.333333333,
+			[
+				["Lyrics", "It's fine", ""]
+			]
+		],
+		[
+			140000,
+			[
+				["Lyrics", "It's fine to", ""]
+			]
+		],
+		[
+			140166.666666667,
+			[
+				["Lyrics", "It's fine to get", ""]
+			]
+		],
+		[
+			140250,
+			[
+				["Lyrics", "It's fine to get all", ""]
+			]
+		],
+		[
+			140333.333333333,
+			[
+				["Lyrics", "It's fine to get all fir", ""]
+			]
+		],
+		[
+			140500,
+			[
+				["Lyrics", "It's fine to get all fired", ""]
+			]
+		],
+		[
+			140583.333333333,
+			[
+				["Lyrics", "It's fine to get all fired up", ""]
+			]
+		],
+		[
+			140833.333333333,
+			[
+				["Lyrics", "It's fine to get all fired up in", ""]
+			]
+		],
+		[
+			141000,
+			[
+				["Lyrics", "It's fine to get all fired up in hell", ""]
+			]
+		],
+		[
+			141166.666666667,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's", ""]
+			]
+		],
+		[
+			141333.333333333,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a", ""]
+			]
+		],
+		[
+			141500,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pre", ""]
+			]
+		],
+		[
+			141583.333333333,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty", ""]
+			]
+		],
+		[
+			141666.666666667,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty re", ""]
+			]
+		],
+		[
+			141750,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty revo", ""]
+			]
+		],
+		[
+			141833.333333333,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty revolu", ""]
+			]
+		],
+		[
+			142000,
+			[
+				["Lyrics", "It's fine to get all fired up in hell, it's a pretty revolution.", ""]
+			]
+		],
+		[
+			142500,
+			[
+				["Lyrics", "I", ""]
+			]
+		],
+		[
+			142666.666666667,
+			[
+				["Lyrics", "I'll", ""]
+			]
+		],
+		[
+			143000,
+			[
+				["Lyrics", "I'll pro", ""]
+			]
+		],
+		[
+			143083.333333333,
+			[
+				["Lyrics", "I'll protect", ""]
+			]
+		],
+		[
+			143250,
+			[
+				["Lyrics", "I'll protect the", ""]
+			]
+		],
+		[
+			143500,
+			[
+				["Lyrics", "I'll protect the world.", ""]
+			]
+		],
+		[
+			143833.333333333,
+			[
+				["Lyrics", "Keep the", ""]
+			]
+		],
+		[
+			144166.666666667,
+			[
+				["Lyrics", "Keep the rhythm", ""]
+			]
+		],
+		[
+			144333.333333333,
+			[
+				["Lyrics", "Keep the rhythm with", ""]
+			]
+		],
+		[
+			144500,
+			[
+				["Lyrics", "Keep the rhythm with my", ""]
+			]
+		],
+		[
+			144583.333333333,
+			[
+				["Lyrics", "Keep the rhythm with my meows", ""]
+			]
+		],
+		[
+			144833.333333333,
+			[
+				["Lyrics", "Keep the rhythm with my meows too.", ""]
+			]
+		],
+		[
+			145166.666666667,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			145333.333333333,
+			[
+				["Lyrics", "She's sav", ""]
+			]
+		],
+		[
+			145500,
+			[
+				["Lyrics", "She's saving", ""]
+			]
+		],
+		[
+			145666.666666667,
+			[
+				["Lyrics", "She's saving the", ""]
+			]
+		],
+		[
+			145833.333333333,
+			[
+				["Lyrics", "She's saving the day.", ""]
+			]
+		],
+		[
+			146333.333333333,
+			[
+				["Lyrics", "Mew", ""]
+			]
+		],
+		[
+			146500,
+			[
+				["Lyrics", "Mew Mew", ""]
+			]
+		],
+		[
+			146666.666666667,
+			[
+				["Lyrics", "Mew Mew, sa", ""]
+			]
+		],
+		[
+			146833.333333333,
+			[
+				["Lyrics", "Mew Mew, save", ""]
+			]
+		],
+		[
+			147166.666666667,
+			[
+				["Lyrics", "Mew Mew, save me~", ""]
+			]
+		],
+		[
+			147583.333333333,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			147833.333333333,
+			[
+				["Lyrics", "She's the", ""]
+			]
+		],
+		[
+			147996.527777778,
+			[
+				["Lyrics", "She's the nya", ""]
+			]
+		],
+		[
+			148000,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			148333.333333333,
+			[
+				["Lyrics", "She's the nya nya", ""]
+			]
+		],
+		[
+			148666.666666667,
+			[
+				["Lyrics", "She's the nya nya girl", ""]
+			]
+		],
+		[
+			148833.333333333,
+			[
+				["Lyrics", "She's the nya nya girl who", ""]
+			]
+		],
+		[
+			149000,
+			[
+				["Lyrics", "She's the nya nya girl who is", ""]
+			]
+		],
+		[
+			149166.666666667,
+			[
+				["Lyrics", "She's the nya nya girl who is re", ""]
+			]
+		],
+		[
+			149333.333333333,
+			[
+				["Lyrics", "She's the nya nya girl who is ready", ""]
+			]
+		],
+		[
+			149500,
+			[
+				["Lyrics", "She's the nya nya girl who is ready to", ""]
+			]
+		],
+		[
+			149666.666666667,
+			[
+				["Lyrics", "She's the nya nya girl who is ready to pl", ""]
+			]
+		],
+		[
+			149833.333333333,
+			[
+				["Lyrics", "She's the nya nya girl who is ready to play.", ""]
+			]
+		],
+		[
+			150333.333333333,
+			[
+				["Lyrics", "It", ""]
+			]
+		],
+		[
+			150500,
+			[
+				["Lyrics", "It's", ""]
+			]
+		],
+		[
+			150666.666666667,
+			[
+				["Lyrics", "It's fine", ""]
+			]
+		],
+		[
+			150833.333333333,
+			[
+				["Lyrics", "It's fine to", ""]
+			]
+		],
+		[
+			150916.666666667,
+			[
+				["Lyrics", "It's fine to kiss", ""]
+			]
+		],
+		[
+			151000,
+			[
+				["Lyrics", "It's fine to kiss in", ""]
+			]
+		],
+		[
+			151166.666666667,
+			[
+				["Lyrics", "It's fine to kiss in he", ""]
+			]
+		],
+		[
+			151250,
+			[
+				["Lyrics", "It's fine to kiss in heav", ""]
+			]
+		],
+		[
+			151500,
+			[
+				["Lyrics", "It's fine to kiss in heaven", ""]
+			]
+		],
+		[
+			151666.666666667,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's", ""]
+			]
+		],
+		[
+			151833.333333333,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a", ""]
+			]
+		],
+		[
+			152000,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cu", ""]
+			]
+		],
+		[
+			152166.666666667,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie", ""]
+			]
+		],
+		[
+			152250,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie re", ""]
+			]
+		],
+		[
+			152333.333333333,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie revo", ""]
+			]
+		],
+		[
+			152500,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie revolu", ""]
+			]
+		],
+		[
+			152666.666666667,
+			[
+				["Lyrics", "It's fine to kiss in heaven, it's a cutie revolution.", ""]
+			]
+		],
+		[
+			153166.666666667,
+			[
+				["Lyrics", "I'm", ""]
+			]
+		],
+		[
+			153333.333333333,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			153333.333333333,
+			[
+				["Lyrics", "I'm dest", ""]
+			]
+		],
+		[
+			153666.666666667,
+			[
+				["Lyrics", "I'm destroy", ""]
+			]
+		],
+		[
+			153833.333333333,
+			[
+				["Lyrics", "I'm destroying", ""]
+			]
+		],
+		[
+			154000,
+			[
+				["Lyrics", "I'm destroying the", ""]
+			]
+		],
+		[
+			154166.666666667,
+			[
+				["Lyrics", "I'm destroying the world.", ""]
+			]
+		],
+		[
+			154500,
+			[
+				["Lyrics", "And", ""]
+			]
+		],
+		[
+			154833.333333333,
+			[
+				["Lyrics", "And I've", ""]
+			]
+		],
+		[
+			155000,
+			[
+				["Lyrics", "And I've forgot", ""]
+			]
+		],
+		[
+			155166.666666667,
+			[
+				["Lyrics", "And I've forgotten", ""]
+			]
+		],
+		[
+			155250,
+			[
+				["Lyrics", "And I've forgotten my", ""]
+			]
+		],
+		[
+			155500,
+			[
+				["Lyrics", "And I've forgotten my lunch.", ""]
+			]
+		],
+		[
+			155833.333333333,
+			[
+				["Lyrics", "She's", ""]
+			]
+		],
+		[
+			155996.527777778,
+			[
+				["Lyrics", "She's sav", ""]
+			]
+		],
+		[
+			156000,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			156166.666666667,
+			[
+				["Lyrics", "She's saving", ""]
+			]
+		],
+		[
+			156333.333333333,
+			[
+				["Lyrics", "She's saving the", ""]
+			]
+		],
+		[
+			156500,
+			[
+				["Lyrics", "She's saving the day.", ""]
+			]
+		],
+		[
+			157000,
+			[
+				["Lyrics", "Mew", ""]
+			]
+		],
+		[
+			157166.666666667,
+			[
+				["Lyrics", "Mew Mew", ""]
+			]
+		],
+		[
+			157333.333333333,
+			[
+				["Lyrics", "Mew Mew, sa", ""]
+			]
+		],
+		[
+			157500,
+			[
+				["Lyrics", "Mew Mew, save", ""]
+			]
+		],
+		[
+			157666.666666667,
+			[
+				["Lyrics", "Mew Mew, save me", ""]
+			]
+		],
+		[
+			157833.333333333,
+			[
+				["Lyrics", "Mew Mew, save me~", ""]
+			]
+		],
+		[
+			158333.333333333,
+			[
+				["Lyrics", "She", ""]
+			]
+		],
+		[
+			158500,
+			[
+				["Lyrics", "She is", ""]
+			]
+		],
+		[
+			158663.194444444,
+			[
+				["Lyrics", "She is sav", ""]
+			]
+		],
+		[
+			158666.666666667,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			158833.333333333,
+			[
+				["Lyrics", "She is saving", ""]
+			]
+		],
+		[
+			159000,
+			[
+				["Lyrics", "She is saving the", ""]
+			]
+		],
+		[
+			159166.666666667,
+			[
+				["Lyrics", "She is saving the day.", ""]
+			]
+		],
+		[
+			159666.666666667,
+			[
+				["Lyrics", "Coll", ""]
+			]
+		],
+		[
+			159833.333333333,
+			[
+				["Lyrics", "Collect", ""]
+			]
+		],
+		[
+			160000,
+			[
+				["Lyrics", "Collecting", ""]
+			]
+		],
+		[
+			160166.666666667,
+			[
+				["Lyrics", "Collecting kit", ""]
+			]
+		],
+		[
+			160333.333333333,
+			[
+				["Lyrics", "Collecting kittie", ""]
+			]
+		],
+		[
+			160500,
+			[
+				["Lyrics", "Collecting kitties~", ""]
+			]
+		],
+		[
+			161000,
+			[
+				["Lyrics", "She", ""]
+			]
+		],
+		[
+			161166.666666667,
+			[
+				["Lyrics", "She is", ""]
+			]
+		],
+		[
+			161333.333333333,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			161333.333333333,
+			[
+				["Lyrics", "She is sav", ""]
+			]
+		],
+		[
+			161500,
+			[
+				["Lyrics", "She is saving", ""]
+			]
+		],
+		[
+			161666.666666667,
+			[
+				["Lyrics", "She is saving the", ""]
+			]
+		],
+		[
+			161833.333333333,
+			[
+				["Lyrics", "She is saving the day.", ""]
+			]
+		],
+		[
+			162333.333333333,
+			[
+				["Lyrics", "I", ""]
+			]
+		],
+		[
+			162500,
+			[
+				["Lyrics", "I don't", ""]
+			]
+		],
+		[
+			162666.666666667,
+			[
+				["Lyrics", "I don't under", ""]
+			]
+		],
+		[
+			162833.333333333,
+			[
+				["Lyrics", "I don't understand", ""]
+			]
+		],
+		[
+			163000,
+			[
+				["Lyrics", "I don't understand these", ""]
+			]
+		],
+		[
+			163166.666666667,
+			[
+				["Lyrics", "I don't understand these lyrics~", ""]
+			]
+		],
+		[
+			163666.666666667,
+			[
+				["Lyrics", "Cu", ""]
+			]
+		],
+		[
+			163833.333333333,
+			[
+				["Lyrics", "Cutie", ""]
+			]
+		],
+		[
+			164000,
+			[
+				["Flash", "ffffff", "999"]
+			]
+		],
+		[
+			164000,
+			[
+				["Lyrics", "Cutie Mew", ""]
+			]
+		],
+		[
+			164333.333333333,
+			[
+				["Lyrics", "Cutie Mew Mew", ""]
+			]
+		],
+		[
+			164666.666666667,
+			[
+				["Lyrics", "Cutie Mew Mew Ma", ""]
+			]
+		],
+		[
+			164833.333333333,
+			[
+				["Lyrics", "Cutie Mew Mew Magic", ""]
+			]
+		],
+		[
+			165166.666666667,
+			[
+				["Lyrics", "Cutie Mew Mew Magic,let's", ""]
+			]
+		],
+		[
+			165333.333333333,
+			[
+				["Lyrics", "Cutie Mew Mew Magic,let's tran", ""]
+			]
+		],
+		[
+			165666.666666667,
+			[
+				["Lyrics", "Cutie Mew Mew Magic,let's trans", ""]
+			]
+		],
+		[
+			166000,
+			[
+				["Lyrics", "Cutie Mew Mew Magic,let's transfo", ""]
+			]
+		],
+		[
+			166333.333333333,
+			[
+				["Lyrics", "Cutie Mew Mew Magic,let's transform", ""]
+			]
+		],
+		[
+			166663.194444445,
+			[
+				["Lyrics", "Cutie Mew Mew Magic,let's transform!", ""]
+			]
+		],
+		[
+			166666.666666667,
+			[
+				["Flash", "ffffff", "1"]
+			]
+		],
+		[
+			168000,
+			[
+				["Lyrics", "", ""]
+			]
+		],
+		[
+			174000,
+			[
+				["bombATTACK", "1", ""]
+			]
+		],
+		[
+			181333.333333334,
+			[
+				["bombATTACK", "1", ""]
+			]
+		]
+	],
+	"format": "psych_v1"
+}

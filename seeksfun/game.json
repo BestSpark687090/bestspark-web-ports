@@ -1,0 +1,15 @@
+{
+  "title": "Seek's Cool Deltarune Mod (The Fun Update)",
+  "mods": [
+    {
+      "id": "fun",
+      "title": "Seek's Cool Deltarune Mod",
+      "engine": "Ported by BestSpark687090",
+      "format": "psych",
+      "noteRGB": false,
+      "menuMusic": "shared/music/freakyMenu.ogg",
+      "menuBpm": 102,
+      "versionText": "Psych Engine v0.6.2"
+    }
+  ]
+}

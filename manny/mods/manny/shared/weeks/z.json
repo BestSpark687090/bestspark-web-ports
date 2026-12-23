@@ -1,0 +1,40 @@
+{
+	"songs": [
+		[
+			"Scopomania",
+			"distortedbambi",
+			[
+				50,
+				0,
+				0
+			]
+		],
+		[
+			"ommetaphobia",
+			"goofy",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"hideFreeplay": false,
+	"weekBackground": "fuckeder",
+	"difficulties": "Normal",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "eyes",
+	"weekName": "regret",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

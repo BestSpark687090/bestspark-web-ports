@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				-120,
+				160
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Thearchy Man Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-160,
+				-50
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Thearchy Man Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-60,
+				-360
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Thearchy Man Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-60,
+				-230
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Thearchy Man Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-70,
+				-20
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Thearchy Man Left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Thearchy_Man",
+	"position": [
+		-1260,
+		-490
+	],
+	"healthicon": "ThearExpunged",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		30,
+		-470
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Free texture packer v0.6.7 http://free-tex-packer.com
+-->
+<TextureAtlas imagePath="light.png" width="712" height="1212">
+  <SubTexture name="flash0001" x="0" y="0"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0010" x="0" y="202"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0011" x="0" y="404"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0012" x="0" y="606"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0005" x="0" y="808"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0006" x="0" y="1010"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0013" x="0" y="0"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0004" x="0" y="202"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0003" x="0" y="404"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0002" x="0" y="606"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0009" x="0" y="808"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0007" x="0" y="1010"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+  <SubTexture name="flash0008" x="0" y="1010"  width="712" height="202" frameX="-928" frameY="-922" frameWidth="2560" frameHeight="1400"/>
+</TextureAtlas>

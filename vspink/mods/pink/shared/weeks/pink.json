@@ -1,0 +1,27 @@
+{
+	"storyName": "vs pink",
+	"difficulties": "",
+	"hideFreeplay": false,
+	"weekBackground": "pink",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"songs": [
+		[
+			"cutie",
+			"pink",
+			[
+				255,
+				153,
+				153
+			]
+		]
+	],
+	"weekCharacters": [
+		"pink",
+		"",
+		""
+	],
+	"hideStoryMode": false,
+	"hiddenUntilUnlocked": false,
+	"weekName": "Custom Week"
+}
