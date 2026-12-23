@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vs Sonic</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+	html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+	body { display: flex; align-items: center; justify-content: center; }
+	#game { display: block; image-rendering: auto; }
+	#overlay { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; font: 20px monospace; background: #000; cursor: pointer; z-index: 10; }
+	#overlay h1 { font-size: 34px; margin: 0 0 16px; color: #5af; letter-spacing: 2px; }
+	#luadbg { position: fixed; left: 4px; top: 4px; margin: 0; color: #fff; font: 11px monospace; text-shadow: 1px 1px #000; pointer-events: none; z-index: 5; max-width: 60vw; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="overlay"><h1>VS SONIC</h1><div id="status">Loading...</div></div>
+<script src="js/lib/wasmoon.js"></script>
+<script src="js/lib/hscript.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

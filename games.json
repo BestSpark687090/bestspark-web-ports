@@ -48,5 +48,16 @@
 {"name": "Silly Billy v3 (FNF)", "location": "sbv3/index.html", "image": "sbv3/icon.png"},
 {"name": "ONE MORE GAME", "location": "onemoregame/index.html", "image": "onemoregame/icon.webp"},
 {"name": "Coperhagen", "location": "coperhagen/index.html", "image": "coperhagen/icon.jpg"},
-{"name": "Mr Ant Tenna's FEACHER Presentation", "location": "feacher/FEACHER.html", "image": "feacher/icon.webp"}
+{"name": "Mr Ant Tenna's FEACHER Presentation", "location": "feacher/FEACHER.html", "image": "feacher/icon.webp"},
+{"name": "Melty Blood Actress Again Current Code", "location": "mbaacc/index.html", "image": "mbaacc/icon.jpg"},
+{"name": "Super Smash Flash 2", "location": "ssf2/index.html", "image": "ssf2/icon.jpg"},
+{"name": "FNF Vs. Rewrite Round 2", "location": "rewrite/index.html", "image": "rewrite/icon.jpg"},
+{"name": "Pico's School", "location": "picosschool/index.html", "image": "picosschool/icon.png"},
+{"name": "FNF: Evil B01-K1LL3R", "location": "b01/index.html", "image": "b01/favicon.png"},
+{"name": "FNF: Manny Edition", "location": "manny/index.html", "image": "manny/favicon.png"},
+{"name": "FNF: Vs. Pink", "location": "vspink/index.html", "image": "vspink/favicon.png"},
+{"name": "FNF: Seek's Cool Deltarune Mod", "location": "seeksfun/index.html", "image": "seeksfun/favicon.png"},
+{"name": "FNF: Seek's Ultimate Deltarune Mod", "location": "seeksult/index.html", "image": "seeksult/favicon.png"},
+{"name": "Sonic Heroes", "location": "sonicheroes/index.html", "image": "sonicheroes/icon.jpg"},
+{"name": "Jewelrift", "location": "jewelrift/Jewelrift.html", "image": "jewelrift/icon.jpg"}
 ]

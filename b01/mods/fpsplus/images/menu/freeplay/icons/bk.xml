@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bkpixelhead.png">
+	<SubTexture name="idle0001" x="1" y="1" width="45" height="35"/>
+
+	<SubTexture name="confirm0001" x="1" y="1" width="45" height="35"/>
+	<SubTexture name="confirm0002" x="48" y="1" width="45" height="35"/>
+	<SubTexture name="confirm0003" x="1" y="38" width="45" height="35"/>
+	<SubTexture name="confirm0004" x="48" y="38" width="45" height="35"/>
+
+	<SubTexture name="confirm-hold0001" x="48" y="38" width="45" height="35"/>
+</TextureAtlas>

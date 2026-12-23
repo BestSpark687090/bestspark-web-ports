@@ -1,0 +1,63 @@
+package cutscenes;
+
+import flixel.sound.FlxSound;
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+
+class BKFinalEnding extends ScriptedCutscene
+{
+
+	var black:FlxSprite;
+	var image1:FlxSprite;
+	var image2:FlxSprite;
+
+	public function new(args:Array<Dynamic>){
+		super(args);
+
+		FlxG.sound.cache(Paths.music("tuesday1/2-nintendo-switches-end"));
+
+		black = new FlxSprite(-50, -50).makeGraphic(1, 1, 0xFF000000);
+		black.scale.set(1400, 1400);
+		black.updateHitbox();
+		black.scrollFactor.set();
+		black.visible = true;
+		black.cameras = [playstate.camOverlay];
+
+		image1 = new FlxSprite(625, 300).loadGraphic(Paths.image("tuesday1/end-cutscene/0"));
+		image1.alpha = 0;
+		image1.cameras = [playstate.camOverlay];
+
+		image2 = new FlxSprite(625, 300).loadGraphic(Paths.image("tuesday1/end-cutscene/1"));
+		image2.visible = false;
+		image2.cameras = [playstate.camOverlay];
+
+		addEvent(0, startFadeIn);
+		addEvent(5.8, switchImage);
+		addEvent(11.6, fadeOut);
+		addEvent(19, endItNow);
+	}
+
+	function startFadeIn(){
+		playstate.playSound(Paths.music("tuesday1/2-nintendo-switches-end"));
+
+		addGeneric(black);
+		addGeneric(image1);
+		addGeneric(image2);
+		
+		tween.tween(image1, {alpha: 1}, 5);
+	}
+	
+	function switchImage(){
+		image1.visible = false;
+		image2.visible = true;
+	}
+	
+	function fadeOut(){
+		tween.tween(image2, {alpha: 0}, 6.6);
+	}
+	
+	function endItNow(){
+		next();
+	}
+
+}

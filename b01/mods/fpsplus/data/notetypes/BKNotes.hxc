@@ -1,0 +1,64 @@
+package notetypes;
+
+import flixel.tweens.FlxEase;
+import flixel.FlxG;
+
+class BKNotes extends NoteType
+{
+
+	override function defineTypes():Void{
+		registerNoteType({prefix: "forceMiss", skin: "ForceMiss", scoring: {
+			scoring: 0,
+			healing: 0,
+			penalty: 0,
+			damage: 0,
+
+			sustainScoring: 0,
+			sustainHealing: 0,
+			sustainPenalty: 0,
+			sustainDamage: 0,
+
+			countHit: false,
+			countMiss: false,
+
+			autoplayIgnore: true,
+
+			hitRegion: {sick: -1, good: -1, bad: -1, shit: -1}
+		}});
+
+		registerNoteType({prefix: "noHeal", scoring: {
+			healing: 0,
+			sustainHealing: 0,
+		}});
+
+		registerNoteType({prefix: "damagePlayer", noteHit: damagePlayerHit, editor: {arguments: [
+			{name: "Damage Percent", type: "float", value: "1"}
+		]}});
+
+		registerNoteType({prefix: "dadNote", noteHit: dadNoteHit, noteMiss: dadNoteMiss, sustainHit: dadNoteSustain, sustainMiss: dadNoteSustain});
+	}
+
+
+
+	final DAMAGE_SAFE_ZONE:Float = 0.001;
+	function damagePlayerHit(note:Note, character:Character){
+		var args = NoteType.getArgs(note.type);
+		var damageAmount:Float = (Events.parseFloat(args[0])/100) * 2;
+		playstate.defaultNoteHit(note, character);
+		if(playstate.health > damageAmount + DAMAGE_SAFE_ZONE){
+			playstate.health -= damageAmount;
+		}
+		else{
+			playstate.health = DAMAGE_SAFE_ZONE;
+		}
+	}
+
+
+
+	function dadNoteHit(note:Note, character:Character){
+		playstate.getExtraCamMovement(note);
+	}
+	function dadNoteMiss(note:Note, character:Character){}
+	function dadNoteSustain(note:NoteSustain, character:Character){}
+	
+}

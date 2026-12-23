@@ -1,0 +1,31 @@
+{
+	"title":"EVIL B01-K1LL3R",
+	"description":"Yet another one of Dad's schemes to get BF out of the picture. This time, he's gotten the evil Dr. Jack Einhoff to develop the ultimate rapping machine... EVIL B01-K1LL3R, a robot designed to surpass Boyfriend's rapping ability. If Dad cant beat him, maybe he'll lose to himself...",
+	"homepage": "https://github.com/ThatRozebudDude/FPS-Plus-Public",
+	"contributors": [
+		{
+			"name": "Mr. DJ",
+			"role": "Director, Concept, Art, Animation"
+		},
+		{
+			"name": "Rozebud",
+			"role": "Programming, Music, Art"
+		},
+		{
+			"name": "Speedz",
+			"role": "Music"
+		},
+		{
+			"name": "Elikapika",
+			"role": "Art"
+		},
+		{
+			"name": "JADS",
+			"role": "Music"
+		}
+	],
+	"uid": "mod.mrdj.ebk",
+	"api_version": "1.9.0",
+	"mod_version": "1.0.0",
+	"license": "no ai okay alright buddy"
+}

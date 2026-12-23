@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "queen left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "queen right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "queen up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, -6],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "queen down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceLeft",
+			"fps": 20,
+			"name": "queen idle",
+			"indices": [0, 1, 1, 2, 2]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceRight",
+			"fps": 20,
+			"name": "queen idle",
+			"indices": [0, 1, 1, 2, 2]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/queen",
+	"position": [820, 470],
+	"healthicon": "no",
+	"flip_x": false,
+	"healthbar_colors": [121, 201, 255],
+	"camera_position": [-880, -350],
+	"sing_duration": 4.5,
+	"scale": 6,
+	"_editor_isPlayer": false
+}

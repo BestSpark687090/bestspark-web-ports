@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="menu_achievements.png"><SubTexture name="achievements idle0000" x="136" y="0" width="108" height="108" frameX="-48" frameY="-52" frameWidth="207" frameHeight="211" />
+<SubTexture name="achievements selected0000" x="0" y="0" width="136" height="136" frameX="-20" frameY="-52" frameWidth="207" frameHeight="211" />
+</TextureAtlas>

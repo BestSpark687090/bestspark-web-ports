@@ -1,0 +1,69 @@
+package cutscenes;
+
+import flixel.sound.FlxSound;
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+
+class GunsIntro extends ScriptedCutscene
+{
+
+	var tankman:AtlasSprite;
+
+	var bgm:FlxSound;
+
+	var originalZoom:Float;
+
+	public function new(args:Array<Dynamic>){
+		super(args);
+		
+		tankman = new AtlasSprite(-20, 272, Paths.getTextureAtlas("week7/cutscene/tankman"));
+		tankman.addAnimationByLabel("ugh1", "Ugh 1", 24, false);
+		tankman.addAnimationByLabel("ugh2", "Ugh 2", 24, false);
+		tankman.addAnimationByLabel("guns", "Guns", 24, false);
+		tankman.addAnimationByLabel("stress1", "Stress 1", 24, false);
+		tankman.addAnimationByLabel("stress2", "Stress 2", 24, false);
+
+		originalZoom = playstate.defaultCamZoom;
+
+		bgm = Utils.createPausedSound(Paths.music("week7/distorto"));
+		bgm.volume = 0;
+
+		addEvent(0, guns1);
+		addEvent(4.1, guns2);
+		addEvent(4.55, guns3);
+		addEvent(11, guns4);
+	}
+
+	function guns1(){
+		addToCharacterLayer(tankman);
+		tankman.playAnim("guns", true);
+		gf.playAnim("idleLoop", true);
+		dad.visible = false;
+		FlxG.sound.play(Paths.sound("week7/tankSong2"));
+		bgm.play();
+		bgm.fadeIn(5, 0, 0.2);
+		playstate.camFocusOpponent();
+		playstate.camChangeZoom(originalZoom * 1.3, 4, FlxEase.quadInOut);
+		playstate.hudShader.alpha = 0;
+	}
+
+	function guns2(){
+		playstate.camChangeZoom(originalZoom * 1.4, 0.4, FlxEase.quadOut);
+		gf.playAnim("drop10");
+	}
+
+	function guns3(){
+		playstate.camChangeZoom(originalZoom * 1.3, 0.7, FlxEase.quadInOut);  
+	}
+
+	function guns4(){
+		bgm.fadeOut(Conductor.getCrotchet() * 5, 0);
+		playstate.camChangeZoom(originalZoom, Conductor.getCrotchet() * 5, FlxEase.quadInOut);
+		dad.visible = true;
+		tankman.visible = false;
+		removeFromCharacterLayer(tankman);
+		focusCameraBasedOnFirstSection(Conductor.getCrotchet() * 5, FlxEase.quadInOut);
+		next();
+	}
+
+}

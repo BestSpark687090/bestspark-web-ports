@@ -1,0 +1,15 @@
+{
+  "title": "FNF: Evil B01-K1LL3R",
+  "mods": [
+    {
+      "id": "fpsplus",
+      "title": "FPS Plus",
+      "engine": "Ported by BestSpark687090 - https://bestspark.org",
+      "format": "fpsplus",
+      "menuMusic": "music/klaskiiLoop.ogg",
+      "menuBpm": 158,
+      "iconFrames": 3,
+      "menuVolume": 0.9
+    }
+  ]
+}

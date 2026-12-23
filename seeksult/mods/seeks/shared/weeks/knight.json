@@ -1,0 +1,27 @@
+{
+	"storyName": "the lord of screens, cleaved red by blade.",
+	"difficulties": "Easy, Normal",
+	"hideFreeplay": false,
+	"weekBackground": "knight",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"swoon",
+			"no",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"weekName": "knight",
+	"hiddenUntilUnlocked": false
+}

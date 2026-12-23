@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="queen.png"><SubTexture name="queen idle0000" x="181" y="0" width="63" height="74" frameX="-22" frameY="-19" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen idle0001" x="181" y="74" width="63" height="74" frameX="-22" frameY="-19" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen idle0002" x="0" y="159" width="63" height="74" frameX="-22" frameY="-19" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen up0000" x="123" y="0" width="58" height="77" frameX="-27" frameY="-18" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen up0001" x="0" y="82" width="58" height="77" frameX="-27" frameY="-18" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen right0000" x="0" y="0" width="61" height="82" frameX="-28" frameY="-17" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen right0001" x="61" y="0" width="62" height="82" frameX="-27" frameY="-17" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen down0000" x="116" y="82" width="59" height="76" frameX="-26" frameY="-21" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen down0001" x="58" y="82" width="58" height="77" frameX="-27" frameY="-20" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen left0000" x="126" y="159" width="63" height="73" frameX="-20" frameY="-21" frameWidth="112" frameHeight="123" />
+<SubTexture name="queen left0001" x="63" y="159" width="63" height="74" frameX="-20" frameY="-20" frameWidth="112" frameHeight="123" />
+</TextureAtlas>

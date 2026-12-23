@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="swoontext.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="swine10000" x="0" y="42" width="52" height="9" frameX="-5" frameY="-4" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine20000" x="0" y="0" width="46" height="14" frameX="-15" frameY="-2" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine30000" x="0" y="0" width="46" height="14" frameX="-16" frameY="-2" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine40000" x="0" y="0" width="46" height="14" frameX="-17" frameY="-3" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine50000" x="0" y="0" width="46" height="14" frameX="-18" frameY="-6" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine60000" x="0" y="0" width="46" height="14" frameX="-18" frameY="-8" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine70000" x="0" y="0" width="46" height="14" frameX="-18" frameY="-9" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine80000" x="0" y="0" width="46" height="14" frameX="-18" frameY="-8" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine90000" x="0" y="0" width="46" height="14" frameX="-18" frameY="-8" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine100000" x="0" y="0" width="46" height="14" frameX="-18" frameY="-8" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine110000" x="46" y="0" width="46" height="14" frameX="-18" frameY="-8" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine120000" x="0" y="14" width="46" height="14" frameX="-18" frameY="-8" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine130000" x="0" y="28" width="46" height="14" frameX="-18" frameY="-8" frameWidth="68" frameHeight="43"/>
+	<SubTexture name="swine140000" x="46" y="14" width="4" height="4" frameX="0" frameY="0" frameWidth="68" frameHeight="43"/>
+</TextureAtlas>

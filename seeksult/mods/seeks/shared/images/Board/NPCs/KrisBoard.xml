@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="KrisBoard.png">
+	<SubTexture name="up_00000" x="40" y="0" width="20" height="20" frameX="2" frameY="2" frameWidth="16" frameHeight="16"/>
+	<SubTexture name="up_10000" x="0" y="0" width="20" height="20" frameX="2" frameY="2" frameWidth="16" frameHeight="16"/>
+	<SubTexture name="right_00000" x="20" y="20" width="18" height="20" frameX="1" frameY="2" frameWidth="16" frameHeight="16"/>
+	<SubTexture name="right_10000" x="0" y="40" width="18" height="19" frameX="1" frameY="1" frameWidth="16" frameHeight="16"/>
+	<SubTexture name="down_00000" x="20" y="0" width="20" height="20" frameX="2" frameY="2" frameWidth="16" frameHeight="16"/>
+	<SubTexture name="down_10000" x="0" y="20" width="20" height="20" frameX="2" frameY="2" frameWidth="16" frameHeight="16"/>
+	<SubTexture name="left_00000" x="38" y="20" width="18" height="20" frameX="1" frameY="2" frameWidth="16" frameHeight="16"/>
+	<SubTexture name="left_10000" x="18" y="40" width="18" height="19" frameX="1" frameY="1" frameWidth="16" frameHeight="16"/>
+</TextureAtlas>

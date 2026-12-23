@@ -1,0 +1,169 @@
+package characters;
+
+import shaders.TextureMixShader;
+import objects.ABot;
+import flixel.FlxG;
+
+class NeneDark extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		includeInCharacterList = false;
+		includeInGfList = true;
+
+		info.name = "nene";
+		info.spritePath = "week2/nene_dark";
+		info.frameLoadType = setAtlas();
+		
+		info.iconName = "face";
+		info.focusOffset.set(-86, 34);
+
+		addByLabelWithOffset("danceLeft", offset(0, 0), "Idle", 0, 15, 24, loop(false, 0));
+		addByLabelWithOffset("danceRight", offset(0, 0), "Idle", 15, 15, 24, loop(false, 0));
+		addByLabel("idleLoop", offset(0, 0), "Idle", 24, loop(true, 0));
+		
+		addByLabel("laugh", offset(0, 0), "Laugh", 24, loop(true, -6));
+		addByLabelIndices("laughCutscene", offset(0, 0), "Laugh", [0,1,2,3,4,5,6,7,8,9,10,11,7,8,9,10,11,7,8,9,10,11,7,8,9,10,11,7,8,9,10,11,7,8,9,10,11], 24, loop(false));
+
+		addByLabel("raiseKnife", offset(0, 0), "Knife Raise", 24, loop(false, 0));
+		addByLabel("idleKnife", offset(0, 0), "Idle (holding Knife)", 24, loop(false, 0));
+		addByLabel("lowerKnife", offset(0, 0), "Knife Lower", 24, loop(false, 0));
+
+		addByLabel("combo50", offset(0, 0), "Cheer", 24, loop(false, 0));
+		addByLabel("combo200", offset(0, 0), "Fawn", 24, loop(false, 0));
+
+		addAnimChain("raiseKnife", "idleKnife");
+		addAnimChain("laughCutscene", "idleLoop");
+
+		addAnimAlias("drop10", "laugh");
+		//Adds combo aliases.
+		for(i in 2...20){ addAnimAlias("combo" + (i * 50), "combo50"); }
+		for(i in 2...5){ addAnimAlias("combo" + (i * 200), "combo200"); }
+
+		info.idleSequence = ["danceLeft", "danceRight"];
+		info.bopFrequency = 1;
+
+		info.functions.create = create;
+		info.functions.songStart = songStart;
+		info.functions.songEnd = songEnd;
+		info.functions.update = update;
+		info.functions.beat = beat;
+		info.functions.countdownBeat = countdownBeat;
+		info.functions.danceOverride = danceOverride;
+
+		addAction("flashOn", flashOn);
+		addAction("flashOff", flashOff);
+		addAction("flashFade", flashFade);
+
+		addExtraData("reposition", [11, -144]);
+	}
+
+	var knifeRaised:Bool = false;
+	var blinkTime:Float = 0;
+
+	var flash:Character;
+
+	var abot:ABot;
+	var abotLookDir:Bool = false;
+
+	var abotShader:TextureMixShader = new TextureMixShader(Paths.image("week2/abot_dark/abotSystem/spritemap1"));
+
+	final BLINK_MIN:Float = 1;
+	final BLINK_MAX:Float = 3;
+
+	function create(character:Character):Void{
+		abot = new ABot(-126, 380.5);
+		abot.lookLeft();
+		abot.system.shader = abotShader.shader;
+		addToCharacter(abot);
+
+		flash = new Character(0, 0, "NeneNoSpeaker", characterReference.isPlayer, characterReference.isGirlfriend, characterReference.debugMode);
+		flash.noLogic = true;
+		character.attachCharacter(flash, [withPlayAnim]);
+		addToCharacter(flash);
+	}
+
+	function update(character:Character, elapsed:Float):Void{
+		
+		if(character.curAnim == "idleKnife"){
+			blinkTime -= elapsed;
+
+			if(blinkTime <= 0){
+				character.playAnim("idleKnife", true);
+				blinkTime = FlxG.random.float(BLINK_MIN, BLINK_MAX);
+			}
+		}
+
+		if(isInPlayState){
+			if(playstate.camFocus == "dad" && abotLookDir){
+				abotLookDir = !abotLookDir;
+				abot.lookLeft();
+			}
+			else if(playstate.camFocus == "bf" && !abotLookDir){
+				abotLookDir = !abotLookDir;
+				abot.lookRight();
+			}
+		}
+		
+	}
+
+	function beat(character:Character, beat:Int) {
+		abot.bop();
+
+		//raise knife on low health
+		if(PlayState.chart.meta.song.toLowerCase() != "blazin"){
+			if(PlayState.instance.health < 0.4 && !knifeRaised){
+				knifeRaised = true;
+				blinkTime = FlxG.random.float(BLINK_MIN, BLINK_MAX);
+				character.playAnim("raiseKnife", true);
+			} 
+			else if(PlayState.instance.health >= 0.4 && knifeRaised && (character.curAnim == "idleKnife" || character.curAnim == "drop10")){
+				knifeRaised = false;
+				character.playAnim("lowerKnife", true);
+				character.idleSequenceIndex = 1;
+				character.danceLockout = true;
+			}
+		}
+
+	}
+
+	function countdownBeat(character:Character, beat:Int) {
+		abot.bop();
+	}
+
+	function danceOverride(character:Character):Void{
+		if(!knifeRaised){
+			character.defaultDanceBehavior();
+		}
+	}
+
+	function songStart(character:Character):Void{
+		abot.setAudioSource(FlxG.sound.music);
+		abot.startVisualizer();
+	}
+
+	function songEnd(character:Character):Void{
+		abot.visualizer.alpha = 0;
+		abot.visualizer.visible = false;
+	}
+
+	function flashOn(character:Character):Void{
+		character.getSprite().alpha = 0;
+		abotShader.mix = 0;
+	}
+
+	function flashOff(character:Character):Void{
+		character.getSprite().alpha = 1;
+		abotShader.mix = 1;
+	}
+
+	function flashFade(character:Character):Void{
+		character.getSprite().alpha = 0;
+		playstate.tweenManager.tween(character.getSprite(), {alpha: 1}, 1.5);
+
+		abotShader.mix = 0;
+		playstate.tweenManager.tween(abotShader, {mix: 1}, 1.5);
+	}
+}

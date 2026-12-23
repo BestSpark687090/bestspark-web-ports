@@ -1,0 +1,305 @@
+package stages;
+
+import graphics.PerspectiveSkewSprite;
+
+class BkGarageWithDad extends BaseStage
+{
+
+	final BACK_SCROLL_FACTOR:Float = 0.8;
+	final FRONT_SCROLL_FACTOR:Float = 1.2;
+
+	var dadFriend:Character;
+
+	var einhoffBopper:AtlasSprite;
+	var turnOffSprite:AtlasSprite;
+
+	var friendlyMessage:FlxSprite;
+	var friendlyMessageBlack:FlxSprite;
+
+	var bgElements:Array<Dynamic> = [];
+
+	public function new(){
+		super();
+
+		name = "garage";
+		startingZoom = 0.8;
+
+		//var bgRef:FlxSprite = new FlxSprite(-340, -350).loadGraphic(Paths.image("tuesday1/stage/bg"));
+		//bgRef.scrollFactor.set(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		//bgRef.alpha = 0.3;
+		//addToBackground(bgRef);
+		
+		var backWall:FlxSprite = new FlxSprite(300, 150).loadGraphic(Paths.image("tuesday1/stage/back-wall"));
+		backWall.scrollFactor.set(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		addToBackground(backWall);
+		bgElements.push(backWall);
+
+		var ceiling = new PerspectiveSkewSprite();
+		ceiling.setPositions(745, 160, 745, 160-387);
+		ceiling.setScrollFactors(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		ceiling.sprite.loadGraphic(Paths.image("tuesday1/stage/ceiling"));
+		ceiling.updateSkew();
+		addToBackground(ceiling);
+		bgElements.push(ceiling);
+		
+		var floor = new PerspectiveSkewSprite();
+		floor.setPositions(745, 560+387, 745, 560);
+		floor.setScrollFactors(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		floor.sprite.loadGraphic(Paths.image("tuesday1/stage/floor"));
+		floor.updateSkew();
+		addToBackground(floor);
+		bgElements.push(floor);
+
+		var rightWall = new PerspectiveSkewSprite();
+		rightWall.setPositions(1170+882, 360, 1170, 360);
+		rightWall.setScrollFactors(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		rightWall.sprite.loadGraphic(Paths.image("tuesday1/stage/right-wall"));
+		rightWall.verticalSkew = true;
+		rightWall.updateSkew();
+		addToBackground(rightWall);
+		bgElements.push(rightWall);
+
+		var leftWall = new PerspectiveSkewSprite();
+		leftWall.setPositions(315, 360, 315-882, 360);
+		leftWall.setScrollFactors(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		leftWall.sprite.loadGraphic(Paths.image("tuesday1/stage/left-wall"));
+		leftWall.verticalSkew = true;
+		leftWall.updateSkew();
+		addToBackground(leftWall);
+		bgElements.push(leftWall);
+
+		var buttons:FlxSprite = new FlxSprite(1185, 350).loadGraphic(Paths.image("tuesday1/stage/buttons"));
+		buttons.scrollFactor.set(rightWall.getScrollFactorFromPosition(buttons.x + 30).x, rightWall.getScrollFactorFromPosition(buttons.x + 30).y);
+		addToBackground(buttons);
+		bgElements.push(buttons);
+
+		var board:FlxSprite = new FlxSprite(-400, 30).loadGraphic(Paths.image("tuesday1/stage/board"));
+		board.scrollFactor.set(leftWall.getScrollFactorFromPosition(board.x + 200).x, leftWall.getScrollFactorFromPosition(board.x + 200).y);
+		addToBackground(board);
+		bgElements.push(board);
+
+		var closedBox:FlxSprite = new FlxSprite(1240, 570).loadGraphic(Paths.image("tuesday1/stage/closed-box"));
+		closedBox.scrollFactor.set(floor.getScrollFactorFromPosition(closedBox.y + closedBox.height - 25).x, floor.getScrollFactorFromPosition(closedBox.y + closedBox.height - 25).y);
+		addToBackground(closedBox);
+		bgElements.push(closedBox);
+		
+		var openBox:FlxSprite = new FlxSprite(1308, 563).loadGraphic(Paths.image("tuesday1/stage/open-box"));
+		openBox.scrollFactor.set(floor.getScrollFactorFromPosition(openBox.y + openBox.height - 50).x, floor.getScrollFactorFromPosition(openBox.y + openBox.height - 50).y);
+		addToBackground(openBox);
+		bgElements.push(openBox);
+ 
+		var glow:FlxSprite = new FlxSprite(160, 250).loadGraphic(Paths.image("tuesday1/stage/glow"));
+		glow.scrollFactor.set(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		glow.blend = BlendMode.ADD;
+		addToBackground(glow);
+		bgElements.push(glow);
+
+		dadFriend = new Character(730, -10, "DadBk", true);
+		//dadFriend.isPlayer = false;
+		dadFriend.scrollFactor.set(floor.getScrollFactorFromPosition(dadFriend.y + dadFriend.height - 50).x, floor.getScrollFactorFromPosition(dadFriend.y + dadFriend.height - 50).y);
+		dadFriend.color = 0xFFF4C8BD;
+		addToCharacter(dadFriend);
+
+		einhoffBopper = new AtlasSprite(175, -35, Paths.getTextureAtlas("tuesday1/stage/einhoff"));
+		einhoffBopper.addAnimationByLabel("bop0", "Worried 1", 24, false);
+		einhoffBopper.addAnimationByLabel("bop1", "Worried 2", 24, false);
+		einhoffBopper.addAnimationByLabel("fried", "Fried", 24, false);
+		einhoffBopper.addAnimationByLabel("puff", "Puff", 24, false);
+		einhoffBopper.scrollFactor.set(floor.getScrollFactorFromPosition(einhoffBopper.y + einhoffBopper.height - 30).x, floor.getScrollFactorFromPosition(einhoffBopper.y + einhoffBopper.height - 30).y);
+		einhoffBopper.playAnim("bop0", true);
+		addToBackground(einhoffBopper);
+		bgElements.push(einhoffBopper);
+
+		var rightLight:AtlasSprite = new AtlasSprite(700, -250, Paths.getTextureAtlas("tuesday1/stage/lights"));
+		rightLight.addAnimationByLabel("on", "On");
+		rightLight.addAnimationByLabel("off", "Off");
+		rightLight.scrollFactor.set(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		rightLight.playAnim("off", true);
+		addToForeground(rightLight);
+		bgElements.push(rightLight);
+
+		var leftLight:AtlasSprite = new AtlasSprite(-200, -250, Paths.getTextureAtlas("tuesday1/stage/lights"));
+		leftLight.addAnimationByLabel("on", "On");
+		leftLight.addAnimationByLabel("off", "Off");
+		leftLight.scrollFactor.set(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		leftLight.playAnim("on", true);
+		addToForeground(leftLight);
+		bgElements.push(leftLight);
+
+		var rightLight:AtlasSprite = new AtlasSprite(700, -250, Paths.getTextureAtlas("tuesday1/stage/lights"));
+		rightLight.addAnimationByLabel("on", "On");
+		rightLight.addAnimationByLabel("off", "Off");
+		rightLight.scrollFactor.set(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		rightLight.playAnim("off", true);
+		addToForeground(rightLight);
+		bgElements.push(rightLight);
+
+		var foregroundBox:FlxSprite = new FlxSprite(-225, 700).loadGraphic(Paths.image("tuesday1/stage/foreground-box"));
+		foregroundBox.scrollFactor.set(FRONT_SCROLL_FACTOR + 0.15, FRONT_SCROLL_FACTOR + 0.15);
+		addToForeground(foregroundBox);
+		bgElements.push(foregroundBox);
+
+		var vignette:FlxSprite = new FlxSprite(0, 0).loadGraphic(Paths.image("tuesday1/stage/vignette"));
+		addToOverlay(vignette);
+		bgElements.push(vignette);
+
+		turnOffSprite = new AtlasSprite(-340, -170, Paths.getTextureAtlas("tuesday1/stage/turn-off"));
+		turnOffSprite.applyStageMatrix = true;
+		turnOffSprite.addFullAnimation("off", 24, false);
+		turnOffSprite.visible = false;
+		addToOverlay(turnOffSprite);
+
+		friendlyMessageBlack = Utils.makeColoredSprite(1, 1, 0xFF000000);
+		ScriptingUtil.screenCenter(friendlyMessageBlack);
+		friendlyMessageBlack.scale.set(1300, 1300);
+		friendlyMessageBlack.visible = false;
+		addToHud(friendlyMessageBlack);
+		
+		friendlyMessage = new FlxSprite().loadGraphic(Paths.image("tuesday1/stage/friendly-message"));
+		ScriptingUtil.screenCenter(friendlyMessage);
+		friendlyMessage.visible = false;
+		addToHud(friendlyMessage);
+
+		gfStart.x -= 20;
+		gfStart.y -= 20;
+		bfStart.x += 220;
+		bfStart.y += 60;
+		dadStart.y -= 20;
+
+		useStaticStageCameras = true;
+		staticDadCamera.set(650, 450);
+		staticBfCamera.set(800, 450);
+		staticGfCamera.set(725, 400);
+
+		//boyfriend.scrollFactor.set(floor.getScrollFactorFromPosition(bfStart.y - 40).x, floor.getScrollFactorFromPosition(bfStart.y - 40).y);
+		//dad.scrollFactor.set(floor.getScrollFactorFromPosition(dadStart.y - 30).x, floor.getScrollFactorFromPosition(dadStart.y - 30).y);
+		//gf.scrollFactor.set(floor.getScrollFactorFromPosition(gfStart.y - 15).x, floor.getScrollFactorFromPosition(gfStart.y - 15).y);
+
+		boyfriend.scrollFactor.set(1.07, 1.07);
+		dad.scrollFactor.set(1.07, 1.07);
+		gf.scrollFactor.set(0.98, 0.98);
+
+		trace(boyfriend.scrollFactor);
+		trace(dad.scrollFactor);
+		trace(gf.scrollFactor);
+
+		gf.color = 0xFFF4C8BD;
+		boyfriend.color = 0xFFF4C8BD;
+
+		addEvent("garage-gameoverFakeout", gameoverFakeout);
+		addEvent("garage-turnOff", turnOff);
+		addEvent("garage-einhoffFried", einhoffFried);
+		addEvent("garage-einhoffPuff", einhoffPuff);
+		addEvent("garage-showMessage", showMessage);
+		addEvent("garage-hideMessage", hideMessage);
+
+		addEvent("dadFriend-toggleAnimLock", toggleDadFriendAnimLock);
+		addEvent("dadFriend-playAnim", dadFriendPlayAnim);
+	}
+
+	override public function update(elapsed:Float){
+		if(dadFriend.holdTimer > Conductor.getStepCrotchet() * dadFriend.stepsUntilRelease && !playstate.upHold && !playstate.downHold && !playstate.rightHold && !playstate.leftHold && dadFriend.canAutoAnim && ((dadFriend.characterInfo.info.characterPropertyOverrides.preventShortIdle != null ? dadFriend.characterInfo.info.characterPropertyOverrides.preventShortIdle : Character.PREVENT_SHORT_IDLE) ? !playstate.anyPlayerNoteInRange : true)){
+			if(dadFriend.isSinging){
+				dadFriend.dance();
+				dadFriend.danceLockout = true;
+			}	
+		}
+	}
+
+	override public function beat(curBeat:Int):Void{
+		if(einhoffBopper.curAnim == "bop0" || einhoffBopper.curAnim == "bop1"){
+			if(curBeat % 2 == 0){
+				einhoffBopper.playAnim("bop0", true);
+			}
+			if(curBeat % 2 == 1){
+				einhoffBopper.playAnim("bop1", true);
+			}
+		}
+
+		if(
+			curBeat % 2 == 0 && 
+			dadFriend.canAutoAnim && dadFriend.holdTimer == 0 && 
+			!dadFriend.isSinging && 
+			((dadFriend.characterInfo.info.characterPropertyOverrides.preventShortIdle != null ? dadFriend.characterInfo.info.characterPropertyOverrides.preventShortIdle : Character.PREVENT_SHORT_IDLE) ? !playstate.anyPlayerNoteInRange : true) &&
+			(ScriptingUtil.contains(dadFriend.curAnim, "sing") || dadFriend.idleSequence.contains(dadFriend.curAnim) || dadFriend.timeInCurrentAnimation > 1/24)){
+				dadFriend.dance();
+		}
+	}
+
+	override public function countdownBeat(curBeat:Int):Void{
+		beat(curBeat);
+	}
+
+	override public function noteHit(character:Character, note:Note){
+		if(note.type == "dadNote" || note.type == "bothNote"){
+			playstate.defaultNoteHit(note, dadFriend);
+		}
+	}
+
+	override public function noteMiss(character:Character, note:Note, countedMiss:Bool){
+		if(note.type == "dadNote" || note.type == "bothNote"){
+			playstate.defaultNoteMiss(note, dadFriend);
+		}
+	}
+
+	public function sustainHit(character:Character, note:NoteSustain){
+		if(note.type == "dadNote" || note.type == "bothNote"){
+			playstate.defaultSustainHit(note, dadFriend);
+		}
+	}
+
+	public function sustainMiss(character:Character, note:NoteSustain, countedMiss:Bool){
+		if(note.type == "dadNote" || note.type == "bothNote"){
+			playstate.defaultSustainMiss(note, dadFriend);
+		}
+	}
+	
+	override public function wrongPress(direction:Int){
+		playstate.defaultNoteMiss(direction, dadFriend);
+	}
+	
+	function gameoverFakeout(tag:String){
+		for(e in bgElements){
+			e.visible = false;
+		}
+
+		gf.visible = false;
+		boyfriend.color = 0xFFFFFFFFF;
+
+		var frame:Int = dad.curAnimFrame();
+		dad.playAnim(dad.curAnim, true, false, frame);
+	}
+	
+	function turnOff(tag:String){
+		turnOffSprite.playAnim("off", true);
+		turnOffSprite.visible = true;
+	}
+	
+	function einhoffFried(tag:String){
+		einhoffBopper.playAnim("fried", true);
+	}
+
+	function einhoffPuff(tag:String){
+		einhoffBopper.playAnim("puff", true);
+	}
+	
+	function toggleDadFriendAnimLock(tag:String){
+		dadFriend.canAutoAnim = !dadFriend.canAutoAnim;
+	}
+
+	function dadFriendPlayAnim(tag:String):Void{
+		var args = Events.getArgs(tag);
+		dadFriend.playAnim(args[0], true);
+	}
+	
+	function showMessage(tag:String):Void{
+		friendlyMessage.visible = true;
+		friendlyMessageBlack.visible = true;
+	}
+
+	function hideMessage(tag:String):Void{
+		friendlyMessage.visible = false;
+		friendlyMessageBlack.visible = false;
+	}
+
+}

@@ -1,0 +1,10 @@
+[
+
+{
+    "save": "getzrank", // Save key
+    "name": "FAILURE-1B", // Name
+    "description": "ACHIEVE A FAILING SCORE.", // Description
+    "hidden": false // Is hidden?
+},
+
+]

@@ -1,0 +1,131 @@
+package stages;
+
+import graphics.PerspectiveSkewSprite;
+
+class BkGarageSolo extends BaseStage
+{
+
+	final BACK_SCROLL_FACTOR:Float = 0.8;
+	final FRONT_SCROLL_FACTOR:Float = 1.2;
+
+	public function new(){
+		super();
+
+		name = "garage";
+		startingZoom = 0.8;
+
+		//var bgRef:FlxSprite = new FlxSprite(-340, -350).loadGraphic(Paths.image("tuesday1/stage/bg"));
+		//bgRef.scrollFactor.set(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		//bgRef.alpha = 0.3;
+		//addToBackground(bgRef);
+		
+		var backWall:FlxSprite = new FlxSprite(300, 150).loadGraphic(Paths.image("tuesday1/stage/back-wall"));
+		backWall.scrollFactor.set(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		addToBackground(backWall);
+
+		var ceiling = new PerspectiveSkewSprite();
+		ceiling.setPositions(745, 160, 745, 160-387);
+		ceiling.setScrollFactors(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		ceiling.sprite.loadGraphic(Paths.image("tuesday1/stage/ceiling"));
+		ceiling.updateSkew();
+		addToBackground(ceiling);
+		
+		var floor = new PerspectiveSkewSprite();
+		floor.setPositions(745, 560+387, 745, 560);
+		floor.setScrollFactors(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		floor.sprite.loadGraphic(Paths.image("tuesday1/stage/floor"));
+		floor.updateSkew();
+		addToBackground(floor);
+
+		var rightWall = new PerspectiveSkewSprite();
+		rightWall.setPositions(1170+882, 360, 1170, 360);
+		rightWall.setScrollFactors(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		rightWall.sprite.loadGraphic(Paths.image("tuesday1/stage/right-wall"));
+		rightWall.verticalSkew = true;
+		rightWall.updateSkew();
+		addToBackground(rightWall);
+
+		var leftWall = new PerspectiveSkewSprite();
+		leftWall.setPositions(315, 360, 315-882, 360);
+		leftWall.setScrollFactors(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR, FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		leftWall.sprite.loadGraphic(Paths.image("tuesday1/stage/left-wall"));
+		leftWall.verticalSkew = true;
+		leftWall.updateSkew();
+		addToBackground(leftWall);
+
+		var buttons:FlxSprite = new FlxSprite(1185, 350).loadGraphic(Paths.image("tuesday1/stage/buttons"));
+		buttons.scrollFactor.set(rightWall.getScrollFactorFromPosition(buttons.x + 30).x, rightWall.getScrollFactorFromPosition(buttons.x + 30).y);
+		addToBackground(buttons);
+
+		var board:FlxSprite = new FlxSprite(-400, 30).loadGraphic(Paths.image("tuesday1/stage/board"));
+		board.scrollFactor.set(leftWall.getScrollFactorFromPosition(board.x + 200).x, leftWall.getScrollFactorFromPosition(board.x + 200).y);
+		addToBackground(board);
+
+		var closedBox:FlxSprite = new FlxSprite(1240, 570).loadGraphic(Paths.image("tuesday1/stage/closed-box"));
+		closedBox.scrollFactor.set(floor.getScrollFactorFromPosition(closedBox.y + closedBox.height - 25).x, floor.getScrollFactorFromPosition(closedBox.y + closedBox.height - 25).y);
+		addToBackground(closedBox);
+		
+		var openBox:FlxSprite = new FlxSprite(1308, 563).loadGraphic(Paths.image("tuesday1/stage/open-box"));
+		openBox.scrollFactor.set(floor.getScrollFactorFromPosition(openBox.y + openBox.height - 50).x, floor.getScrollFactorFromPosition(openBox.y + openBox.height - 50).y);
+		addToBackground(openBox);
+
+		var glow:FlxSprite = new FlxSprite(160, 250).loadGraphic(Paths.image("tuesday1/stage/glow"));
+		glow.scrollFactor.set(BACK_SCROLL_FACTOR, BACK_SCROLL_FACTOR);
+		glow.blend = BlendMode.ADD;
+		addToBackground(glow);
+
+		var dummy:FlxSprite = new FlxSprite(790, 490).loadGraphic(Paths.image("tuesday1/stage/bf-dummy"));
+		dummy.scale.set(0.9, 0.9);
+		dummy.updateHitbox();
+		dummy.scrollFactor.set(floor.getScrollFactorFromPosition(dummy.y + dummy.height - 50).x, floor.getScrollFactorFromPosition(dummy.y + dummy.height - 50).y);
+		dummy.color = 0xFFF4C8BD;
+		addToCharacter(dummy);
+
+		var rightLight:AtlasSprite = new AtlasSprite(700, -250, Paths.getTextureAtlas("tuesday1/stage/lights"));
+		rightLight.addAnimationByLabel("on", "On");
+		rightLight.addAnimationByLabel("off", "Off");
+		rightLight.scrollFactor.set(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		rightLight.playAnim("off", true);
+		addToForeground(rightLight);
+
+		var leftLight:AtlasSprite = new AtlasSprite(-200, -250, Paths.getTextureAtlas("tuesday1/stage/lights"));
+		leftLight.addAnimationByLabel("on", "On");
+		leftLight.addAnimationByLabel("off", "Off");
+		leftLight.scrollFactor.set(FRONT_SCROLL_FACTOR, FRONT_SCROLL_FACTOR);
+		leftLight.playAnim("on", true);
+		addToForeground(leftLight);
+
+		var foregroundBox:FlxSprite = new FlxSprite(-225, 700).loadGraphic(Paths.image("tuesday1/stage/foreground-box"));
+		foregroundBox.scrollFactor.set(FRONT_SCROLL_FACTOR + 0.15, FRONT_SCROLL_FACTOR + 0.15);
+		addToForeground(foregroundBox);
+
+		var vignette:FlxSprite = new FlxSprite(0, 0).loadGraphic(Paths.image("tuesday1/stage/vignette"));
+		addToOverlay(vignette);
+
+		gfStart.x -= 20;
+		gfStart.y -= 20;
+		bfStart.x += 130;
+		dadStart.y -= 20;
+
+		useStaticStageCameras = true;
+		staticDadCamera.set(650, 450);
+		staticBfCamera.set(800, 450);
+		staticGfCamera.set(725, 400);
+
+		//boyfriend.scrollFactor.set(floor.getScrollFactorFromPosition(bfStart.y - 40).x, floor.getScrollFactorFromPosition(bfStart.y - 40).y);
+		//dad.scrollFactor.set(floor.getScrollFactorFromPosition(dadStart.y - 30).x, floor.getScrollFactorFromPosition(dadStart.y - 30).y);
+		//gf.scrollFactor.set(floor.getScrollFactorFromPosition(gfStart.y - 15).x, floor.getScrollFactorFromPosition(gfStart.y - 15).y);
+
+		boyfriend.scrollFactor.set(1.07, 1.07);
+		dad.scrollFactor.set(1.07, 1.07);
+		gf.scrollFactor.set(0.98, 0.98);
+
+		trace(boyfriend.scrollFactor);
+		trace(dad.scrollFactor);
+		trace(gf.scrollFactor);
+
+		gf.color = 0xFFF4C8BD;
+		boyfriend.color = 0xFFF4C8BD;
+	}
+
+}

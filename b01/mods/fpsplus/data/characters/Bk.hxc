@@ -1,0 +1,72 @@
+package characters;
+
+//import flixel.math.FlxMath;
+//import flixel.FlxG;
+
+class Bk extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "bk";
+		info.spritePath = "tuesday1/bk";
+		info.frameLoadType = setAtlas();
+		
+		info.iconName = "bk";
+		info.deathCharacter = "BkDead";
+		//info.focusOffset.set(100, -80);
+
+		addByLabel("idle0", offset(), "Idle Up", 24, loop(false));
+		addByLabel("idle1", offset(), "Idle Down", 24, loop(false));
+
+		addByLabel("singUP", offset(), "Sing Up", 24, loop(false));
+		addByLabel("singLEFT", offset(), "Sing Left", 24, loop(false));
+		addByLabel("singRIGHT", offset(), "Sing Right", 24, loop(false));
+		addByLabel("singDOWN", offset(), "Sing Down", 24, loop(false));
+
+		addByLabel("singUP-up", offset(), "Sing Up Up", 24, loop(false));
+		addByLabel("singLEFT-keep", offset(), "Sing Left Keep", 24, loop(false));
+		addByLabel("singRIGHT-try", offset(), "Sing Right Try", 24, loop(false));
+		addByLabel("singDOWN-to", offset(), "Sing Down To", 24, loop(false));
+		addByLabel("singLEFT-this", offset(), "Sing Left This", 24, loop(false));
+
+		addByLabel("singUPmiss", offset(), "Miss Up", 24, loop(false));
+		addByLabel("singLEFTmiss", offset(), "Miss Left", 24, loop(false));
+		addByLabel("singRIGHTmiss", offset(), "Miss Right", 24, loop(false));
+		addByLabel("singDOWNmiss", offset(), "Miss Down", 24, loop(false));
+		
+		addByLabelWithOffset("singUPmiss-faster", offset(), "Miss Up", 1, 19, 24, loop(false));
+		addByLabelWithOffset("singLEFTmiss-faster", offset(), "Miss Left", 1, 19, 24, loop(false));
+		addByLabelWithOffset("singRIGHTmiss-faster", offset(), "Miss Right", 1, 19, 24, loop(false));
+		addByLabelWithOffset("singDOWNmiss-faster", offset(), "Miss Down", 1, 19, 24, loop(false));
+
+		addByLabel("laugh", offset(), "LOL", 24, loop(false));
+		addByLabel("startUp", offset(), "Start Up", 24, loop(false));
+		addByLabel("explode", offset(), "Explosion", 24, loop(true, 21));
+
+		addByLabel("idle0-gameover", offset(), "Idle Green", 24, loop(false));
+		addByLabel("idle1-gameover", offset(), "Idle Blue", 24, loop(false));
+		addByLabel("laugh-gameover", offset(), "LOL Alt", 24, loop(false));
+
+		info.idleSequence = ["idle0", "idle1"];
+		info.bopFrequency = 1;
+
+		info.functions.update = update;
+	}
+
+	var swappedIcon:Bool = true;
+
+	function update(character:Character, elapsed:Float):Void{
+		if(ScriptingUtil.anyJustPressed(["NINE"])){
+			swappedIcon = !swappedIcon;
+			if(character.isPlayer){
+				playstate.iconP1.setIconCharacter(swappedIcon ? info.iconName : "bk-ee");
+			}
+			else{
+				playstate.iconP2.setIconCharacter(swappedIcon ? info.iconName : "bk-ee");
+			}
+		}
+	}
+
+}

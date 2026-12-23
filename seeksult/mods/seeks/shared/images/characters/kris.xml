@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="kris.png"><SubTexture name="kris idle0000" x="35" y="86" width="34" height="37" frameX="-12" frameY="-20" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris idle0001" x="69" y="86" width="35" height="37" frameX="-11" frameY="-20" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris idle0002" x="104" y="86" width="36" height="37" frameX="-10" frameY="-20" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris idle0003" x="119" y="0" width="36" height="38" frameX="-10" frameY="-19" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris idle0004" x="119" y="38" width="36" height="38" frameX="-10" frameY="-19" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris idle0005" x="0" y="86" width="35" height="38" frameX="-11" frameY="-19" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris up0000" x="0" y="0" width="29" height="44" frameX="-11" frameY="-13" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris up0001" x="58" y="0" width="28" height="42" frameX="-11" frameY="-15" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris right0000" x="155" y="0" width="41" height="37" frameX="-8" frameY="-20" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris right0001" x="155" y="37" width="40" height="37" frameX="-10" frameY="-20" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris down0000" x="28" y="44" width="33" height="40" frameX="-11" frameY="-24" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris down0001" x="86" y="40" width="24" height="39" frameX="-12" frameY="-24" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris left0000" x="40" y="124" width="29" height="36" frameX="-10" frameY="-21" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris left0001" x="69" y="124" width="28" height="36" frameX="-10" frameY="-21" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris upmiss0000" x="29" y="0" width="29" height="44" frameX="-11" frameY="-13" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris upmiss0001" x="0" y="44" width="28" height="42" frameX="-11" frameY="-15" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris rightmiss0000" x="155" y="74" width="41" height="37" frameX="-8" frameY="-20" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris rightmiss0001" x="0" y="124" width="40" height="37" frameX="-10" frameY="-20" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris downmiss0000" x="86" y="0" width="33" height="40" frameX="-11" frameY="-24" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris downmiss0001" x="61" y="44" width="24" height="39" frameX="-12" frameY="-24" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris leftmiss0000" x="97" y="124" width="29" height="36" frameX="-10" frameY="-21" frameWidth="54" frameHeight="72" />
+<SubTexture name="kris leftmiss0001" x="126" y="124" width="28" height="36" frameX="-10" frameY="-21" frameWidth="54" frameHeight="72" />
+</TextureAtlas>

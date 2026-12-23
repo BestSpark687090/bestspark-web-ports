@@ -1,0 +1,131 @@
+package events;
+
+import flixel.FlxG;
+import flixel.math.FlxMath;
+import flixel.math.FlxPoint;
+
+//This is for backwards compatiblity with events that have basically been replaced with a newer version of themselves.
+
+class LegacyEvents extends Events
+{
+
+	override function defineEvents() {
+		hideFromDropdown = true; //Hides this class from the chart editor's event class list.
+
+		registerEvent({prefix: "toggleCamMovement", eventFunction: toggleCamMovement, editor: {hidden: true}});
+
+		registerEvent({prefix: "bfBop",  eventFunction: bfBop,  editor: {hidden: true}});
+		registerEvent({prefix: "dadBop", eventFunction: dadBop, editor: {hidden: true}});
+		registerEvent({prefix: "gfBopFreq", eventFunction: gfBopFreq, editor: {hidden: true}});
+
+		registerEvent({prefix: "bfAnimLockToggle", eventFunction: bfAnimLockToggle, editor: {hidden: true}});
+		registerEvent({prefix: "dadAnimLockToggle", eventFunction: dadAnimLockToggle, editor: {hidden: true}});
+		registerEvent({prefix: "gfAnimLockToggle", eventFunction: gfAnimLockToggle, editor: {hidden: true}});
+
+		registerEvent({prefix: "camBopBig", eventFunction: camBopBig, editor: {hidden: true}});
+
+		registerEvent({prefix: "hudVisible", eventFunction: hudVisible, editor: {hidden: true}});
+
+		registerEvent({prefix: "camFocusBf", eventFunction: camFocusBf, executeAtStart: true, editor: {hidden: true, arguments: [
+			{name: "X Offset", type: "float", value: "0", step: 10}, {name: "Y Offset", type: "float", value: "0", step: 10}, {name: "Time", type: "time", value: "1.9"}, {name: "Ease", type: "ease", value: "expoOut"}
+		]}});
+		registerEvent({prefix: "camFocusDad", eventFunction: camFocusDad, executeAtStart: true, editor: {hidden: true, arguments: [
+			{name: "X Offset", type: "float", value: "0", step: 10}, {name: "Y Offset", type: "float", value: "0", step: 10}, {name: "Time", type: "time", value: "1.9"}, {name: "Ease", type: "ease", value: "expoOut"}
+		]}});
+		registerEvent({prefix: "camFocusGf", eventFunction: camFocusGf, executeAtStart: true, editor: {hidden: true, arguments: [
+			{name: "X Offset", type: "float", value: "0", step: 10}, {name: "Y Offset", type: "float", value: "0", step: 10}, {name: "Time", type: "time", value: "1.9"}, {name: "Ease", type: "ease", value: "expoOut"}
+		]}});
+		registerEvent({prefix: "camFocusCenter", eventFunction: camFocusCenter, executeAtStart: true, editor: {hidden: true, arguments: [
+			{name: "X Offset", type: "float", value: "0", step: 10}, {name: "Y Offset", type: "float", value: "0", step: 10}, {name: "Time", type: "time", value: "1.9"}, {name: "Ease", type: "ease", value: "expoOut"}
+		]}});
+	}
+
+	function toggleCamMovement(tag:String):Void{
+		trace("toggleCamMovement is no longer supported!");
+	}
+
+	function bfBop(tag:String):Void{
+		var args = Events.getArgs(tag);
+		switch(args[0]){
+			case "EveryBeat":
+				playstate.bfBopEvery = 1;
+				playstate.bfBopOffset = 0;
+			case "OddBeats":
+				playstate.bfBopEvery = 2;
+				playstate.bfBopOffset = 0;
+			case "EvenBeats":
+				playstate.bfBopEvery = 2;
+				playstate.bfBopOffset = 1;
+			case "Never":
+				playstate.bfBopEvery = 0;
+				playstate.bfBopOffset = 0;
+		}
+	}
+
+	function dadBop(tag:String):Void{
+		var args = Events.getArgs(tag);
+		switch(args[0]){
+			case "EveryBeat":
+				playstate.dadBopEvery = 1;
+				playstate.dadBopOffset = 0;
+			case "OddBeats":
+				playstate.dadBopEvery = 2;
+				playstate.dadBopOffset = 0;
+			case "EvenBeats":
+				playstate.dadBopEvery = 2;
+				playstate.dadBopOffset = 1;
+			case "Never":
+				playstate.dadBopEvery = 0;
+				playstate.dadBopOffset = 0;
+		}
+	}
+
+	function gfBopFreq(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.gfBopEvery = Events.parseInt(args[0]);
+		playstate.gfBopOffset = 0;
+	}
+
+	function bfAnimLockToggle(tag:String):Void{
+		boyfriend.canAutoAnim = !boyfriend.canAutoAnim;
+	}
+
+	function dadAnimLockToggle(tag:String):Void{
+		dad.canAutoAnim = !dad.canAutoAnim;
+	}
+
+	function gfAnimLockToggle(tag:String):Void{
+		gf.canAutoAnim = !gf.canAutoAnim;
+	}
+
+	function camBopBig(tag:String):Void{
+		playstate.uiBop(0.035, 0.06, 0.8);
+	}
+
+	function hudVisible(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camHUD.visible = Events.parseBool(args[0]);
+	}
+
+	function camFocusBf(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camFocusBF(Events.parseFloat(args[0]), Events.parseFloat(args[1]), Events.parseTime(args[2]), Events.parseEase(args[3]));
+	}
+	
+	function camFocusDad(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camFocusOpponent(Events.parseFloat(args[0]), Events.parseFloat(args[1]), Events.parseTime(args[2]), Events.parseEase(args[3]));
+	}
+	
+	function camFocusGf(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camFocusGF(Events.parseFloat(args[0]), Events.parseFloat(args[1]), Events.parseTime(args[2]), Events.parseEase(args[3]));
+	}
+	
+	function camFocusCenter(tag:String):Void{
+		var args = Events.getArgs(tag);
+		var pos:FlxPoint = new FlxPoint(FlxMath.lerp(playstate.getOpponentFocusPosition().x, playstate.getBfFocusPosition().x, 0.5), FlxMath.lerp(playstate.getOpponentFocusPosition().y, playstate.getBfFocusPosition().y, 0.5));
+		playstate.camMove(pos.x + Events.parseFloat(args[0]), pos.y + Events.parseFloat(args[1]), Events.parseTime(args[2]), Events.parseEase(args[3]), "center");
+	}
+
+}

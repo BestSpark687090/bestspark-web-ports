@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="menu_story_mode.png">
+<SubTexture name="story_mode idle0000" x="0" y="0" width="768" height="112" frameX="-16" frameY="-32" frameWidth="800" frameHeight="180" />
+<SubTexture name="story_mode selected0000" x="0" y="112" width="768" height="112" frameX="-16" frameY="-32" frameWidth="800" frameHeight="180" />
+</TextureAtlas>

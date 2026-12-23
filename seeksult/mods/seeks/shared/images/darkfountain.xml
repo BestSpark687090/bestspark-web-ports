@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="darkfountain.png"><SubTexture name="darkfountain idle0000" x="0" y="0" width="71" height="104" frameX="-231" frameY="0" frameWidth="538" frameHeight="244" />
+<SubTexture name="darkfountain idle0001" x="71" y="0" width="74" height="104" frameX="-229" frameY="0" frameWidth="538" frameHeight="244" />
+<SubTexture name="darkfountain idle0002" x="145" y="0" width="73" height="104" frameX="-230" frameY="0" frameWidth="538" frameHeight="244" />
+<SubTexture name="darkfountain idle0003" x="0" y="104" width="69" height="104" frameX="-232" frameY="0" frameWidth="538" frameHeight="244" />
+</TextureAtlas>

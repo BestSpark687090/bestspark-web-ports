@@ -1,0 +1,13 @@
+{
+  "title": "Seek's Ultimate Deltarune Mod",
+  "mods": [
+    {
+      "id": "seeks",
+      "title": "Seek's Ultimate Deltarune Mod",
+      "engine": "Ported by BestSpark687090",
+      "format": "psych",
+      "menuMusic": "shared/music/freakyMenu.ogg",
+      "menuBpm": 102
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="knight.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="knight idle0000" x="561" y="70" width="56" height="69" frameX="-44" frameY="-68" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight preproar0000" x="561" y="139" width="53" height="49" frameX="-41" frameY="-86" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight roar0000" x="188" y="301" width="80" height="67" frameX="-38" frameY="-71" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight roar0001" x="107" y="301" width="81" height="68" frameX="-38" frameY="-70" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0000" x="350" y="109" width="66" height="115" frameX="-33" frameY="-22" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0001" x="423" y="98" width="64" height="115" frameX="-33" frameY="-22" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0002" x="423" y="213" width="60" height="111" frameX="-30" frameY="-25" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0003" x="0" y="119" width="126" height="99" frameX="-8" frameY="-36" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0004" x="126" y="119" width="110" height="90" frameX="-37" frameY="-47" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0005" x="244" y="0" width="106" height="103" frameX="-39" frameY="-34" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0006" x="244" y="103" width="103" height="100" frameX="-41" frameY="-36" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0007" x="0" y="301" width="107" height="70" frameX="-41" frameY="-66" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0008" x="0" y="218" width="105" height="83" frameX="-44" frameY="-68" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0009" x="561" y="0" width="63" height="70" frameX="-42" frameY="-70" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0010" x="350" y="301" width="72" height="64" frameX="-33" frameY="-70" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0011" x="319" y="371" width="74" height="68" frameX="-30" frameY="-68" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0012" x="350" y="224" width="73" height="70" frameX="-29" frameY="-67" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight sword0013" x="75" y="442" width="72" height="69" frameX="-30" frameY="-68" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight idle-alt0000" x="75" y="442" width="72" height="69" frameX="-30" frameY="-68" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight prepattack0000" x="126" y="119" width="110" height="90" frameX="-37" frameY="-47" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight prepattack0001" x="244" y="0" width="106" height="103" frameX="-39" frameY="-34" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight prepattack0002" x="244" y="103" width="103" height="100" frameX="-41" frameY="-36" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight slashdown0000" x="123" y="0" width="121" height="119" frameX="-5" frameY="-28" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight slashdown0001" x="0" y="442" width="75" height="74" frameX="-36" frameY="-61" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight slashdown0002" x="244" y="371" width="75" height="71" frameX="-36" frameY="-64" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight slashup0000" x="0" y="0" width="123" height="119" frameX="-5" frameY="-28" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight slashup0001" x="350" y="0" width="73" height="109" frameX="-55" frameY="-29" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight slashup0002" x="423" y="0" width="76" height="98" frameX="-51" frameY="-37" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight prepflurry0000" x="499" y="0" width="62" height="92" frameX="-39" frameY="-45" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight flurry0000" x="105" y="218" width="98" height="82" frameX="1" frameY="-59" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight flurry0001" x="268" y="301" width="82" height="65" frameX="-18" frameY="-64" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight flurry0002" x="203" y="218" width="114" height="67" frameX="-4" frameY="-63" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight point0000" x="75" y="442" width="72" height="69" frameX="-30" frameY="-68" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight point0001" x="147" y="442" width="71" height="69" frameX="-30" frameY="-68" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight point0002" x="165" y="371" width="79" height="71" frameX="-24" frameY="-66" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight point0003" x="0" y="371" width="83" height="71" frameX="-21" frameY="-66" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight point0004" x="83" y="371" width="82" height="71" frameX="-22" frameY="-66" frameWidth="150" frameHeight="162"/>
+	<SubTexture name="knight pointloop0000" x="83" y="371" width="82" height="71" frameX="-22" frameY="-66" frameWidth="150" frameHeight="162"/>
+</TextureAtlas>

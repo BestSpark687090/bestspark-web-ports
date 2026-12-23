@@ -1,0 +1,9 @@
+{
+    "name": "Conquer Yourself",
+    "id": "tuesday1",
+    "sortOrder": 201,
+    "songs": ["TR-BK", "Killbind", "2v1"],
+    "characters": ["bk", "bf", "gf"],
+    "stickerSet": ["bf", "gf", "dad", "bk", "jack-einhoff"],
+    "color": "0x93DCA3"
+}

@@ -1,0 +1,27 @@
+{
+	"storyName": "the blue bird, intercepted,\nwill aid the queen's misguided venture.\n(ft. philliplol)  ",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "queen",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"haywire",
+			"no",
+			[
+				66,
+				113,
+				233
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "queen"
+}

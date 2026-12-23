@@ -1,0 +1,187 @@
+{
+	"events": [
+		{
+			"tag": "camFocus;dad;-60;28",
+			"lane": 0,
+			"time": 32.8947368421053
+		},
+		{
+			"tag": "camZoom;1.2;3b;expoOut",
+			"lane": 1,
+			"time": 32.8947368421053
+		},
+		{
+			"tag": "camFocus;dad;0;0;3b",
+			"lane": 0,
+			"time": 16842.1052631579
+		},
+		{
+			"tag": "camZoom;1;3b;expoOut",
+			"lane": 1,
+			"time": 16842.1052631579
+		},
+		{
+			"tag": "camFocus;dad;-60;21;1b",
+			"lane": 0,
+			"time": 33157.8947368421
+		},
+		{
+			"tag": "camZoom;1.15;1b;expoOut",
+			"lane": 1,
+			"time": 33157.8947368421
+		},
+		{
+			"tag": "camFocus;dad;-90;42;1b",
+			"lane": 0,
+			"time": 33421.0526315789
+		},
+		{
+			"tag": "camZoom;1.3;1b;expoOut",
+			"lane": 1,
+			"time": 33421.0526315789
+		},
+		{
+			"tag": "camFocus;dad;0;0;3b",
+			"lane": 0,
+			"time": 34078.947368421
+		},
+		{
+			"tag": "camZoom;1;3b;expoOut",
+			"lane": 1,
+			"time": 34078.947368421
+		},
+		{
+			"tag": "camFocus;dad;-60;21;1b",
+			"lane": 0,
+			"time": 50000
+		},
+		{
+			"tag": "camZoom;1.15;1b;expoOut",
+			"lane": 1,
+			"time": 50000
+		},
+		{
+			"tag": "camFocus;dad;-90;42;1b",
+			"lane": 0,
+			"time": 50263.1578947368
+		},
+		{
+			"tag": "camZoom;1.3;1b;expoOut",
+			"lane": 1,
+			"time": 50263.1578947368
+		},
+		{
+			"tag": "camFocus;dad;-110;56;3b",
+			"lane": 0,
+			"time": 50526.3157894737
+		},
+		{
+			"tag": "camZoom;1.4;3b;expoOut",
+			"lane": 1,
+			"time": 50526.3157894737
+		},
+		{
+			"tag": "camFocus;dad;0;0;3b",
+			"lane": 0,
+			"time": 52631.5789473684
+		},
+		{
+			"tag": "camZoom;1;3b;expoOut",
+			"lane": 1,
+			"time": 52631.5789473684
+		},
+		{
+			"tag": "camFocus;dad;-60;28",
+			"lane": 0,
+			"time": 86315.7894736842
+		},
+		{
+			"tag": "camZoom;1.2;3b;expoOut",
+			"lane": 1,
+			"time": 86315.7894736842
+		},
+		{
+			"tag": "camFocus;dad;0;0;3b",
+			"lane": 0,
+			"time": 94736.8421052631
+		},
+		{
+			"tag": "camZoom;1;3b;expoOut",
+			"lane": 1,
+			"time": 94736.8421052631
+		},
+		{
+			"tag": "camFocus;dad;-20;14;1b",
+			"lane": 0,
+			"time": 103157.894736842
+		},
+		{
+			"tag": "camZoom;1.1;1b;expoOut",
+			"lane": 1,
+			"time": 103157.894736842
+		},
+		{
+			"tag": "camFocus;dad;-40;28;1b",
+			"lane": 0,
+			"time": 103289.473684211
+		},
+		{
+			"tag": "camZoom;1.2;1b;expoOut",
+			"lane": 1,
+			"time": 103289.473684211
+		},
+		{
+			"tag": "camFocus;dad;-60;42;1b",
+			"lane": 0,
+			"time": 103552.631578947
+		},
+		{
+			"tag": "camZoom;1.3;1b;expoOut",
+			"lane": 1,
+			"time": 103552.631578947
+		},
+		{
+			"tag": "camFocus;dad;-80;56;1b",
+			"lane": 0,
+			"time": 103815.789473684
+		},
+		{
+			"tag": "camZoom;1.4;1b;expoOut",
+			"lane": 1,
+			"time": 103815.789473684
+		},
+		{
+			"tag": "camFocus;dad;-80;30;2b;elasticOut",
+			"lane": 0,
+			"time": 104078.947368421
+		},
+		{
+			"tag": "camZoom;1.2;2b;elasticOut",
+			"lane": 1,
+			"time": 104078.947368421
+		},
+		{
+			"tag": "camFocus;gf;0;20;8b;cubeInOut",
+			"lane": 0,
+			"time": 105263.157894737
+		},
+		{
+			"tag": "camZoom;0.9;8b;cubeInOut",
+			"lane": 1,
+			"time": 105263.157894737
+		},
+		{
+			"tag": "camFocus;gf;0;-90;8b;cubeIn",
+			"lane": 0,
+			"time": 109473.684210526
+		},
+		{
+			"tag": "fadeOutHud;6b",
+			"lane": 3,
+			"time": 110526.315789474
+		}
+	],
+	"meta": {
+		"format": "fpsplus_1"
+	}
+}

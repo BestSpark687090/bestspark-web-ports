@@ -1,0 +1,119 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle-alt",
+			"fps": 20,
+			"name": "knight idle-alt",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 20,
+			"name": "knight idle0",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "preproar",
+			"fps": 12,
+			"name": "knight preproar",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "roar",
+			"fps": 12,
+			"name": "knight roar",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "prepslash",
+			"fps": 12,
+			"name": "knight prepattack",
+			"indices": [0, 1, 2, 2, 2]
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "prepflurry",
+			"fps": 12,
+			"name": "knight prepflurry",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "flurry",
+			"fps": 20,
+			"name": "knight flurry",
+			"indices": []
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 20,
+			"anim": "sword",
+			"indices": [0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 3, 4, 4, 5, 5, 5, 5, 6, 6, 7, 7, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13],
+			"name": "knight sword"
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "point",
+			"indices": [0, 1, 2, 3, 4],
+			"name": "knight point"
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "slashup",
+			"fps": 19,
+			"name": "knight slashup",
+			"indices": [0, 1, 1, 2, 2, 2, 2, 2, 2]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "slashdown",
+			"fps": 20,
+			"name": "knight slashdown",
+			"indices": [0, 1, 1, 2, 2, 2, 2, 2, 2]
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle-point",
+			"indices": [0],
+			"name": "knight pointloop"
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "preloop",
+			"fps": 12,
+			"name": "knight prepattack",
+			"indices": [2]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/knight",
+	"position": [830, 200],
+	"healthicon": "no",
+	"flip_x": false,
+	"healthbar_colors": [40, 40, 40],
+	"camera_position": [-910, -240],
+	"sing_duration": 4.5,
+	"scale": 6,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Sonic Heroes</title>
+<link rel="icon" href="data:,">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #101418; color: #e6e9ec; font: 16px/1.5 system-ui, sans-serif; }
+  #start { max-width: 34rem; padding: 1.5rem; } h1 { font-size: 1.4rem; margin: 0 0 .5rem; } p { margin: .5rem 0; }
+  canvas { display: none; width: min(100vw, 133.33vh); aspect-ratio: 4/3; background: #000; } .on canvas { display: block; } .on #start { display: none; }
+  #msg { position: fixed; left: 1rem; bottom: 1rem; right: 1rem; } #msg.error { background: #7a1f1f; padding: .5rem .75rem; border-radius: 4px; }
+  #fps { position: fixed; right: .5rem; top: .25rem; font: 12px monospace; opacity: .7; } input, button { font: inherit; } #play { padding: .4rem 1.5rem; } kbd { background: #2a323a; padding: 0 .35em; border-radius: 3px; }
+</style>
+<main id="start">
+  <div id="found" hidden><h1>Ready to play</h1><p id="name"></p><p><button id="play">Play</button></p></div>
+  <div id="pick" hidden><h1>Open your Sonic Heroes disc image</h1>
+  <p>Pick your own RVZ of the North American GameCube version, or put it in the folder of <code>serve.mjs</code> and reload to skip this step. It stays on this computer.</p>
+  <p><label>Disc image <input id="file" type="file" accept=".rvz"></label></p></div>
+  <p>Arrows move, <kbd>Z</kbd> or <kbd>Space</kbd> A, <kbd>X</kbd> B, <kbd>A</kbd> X, <kbd>S</kbd> Y, <kbd>Q</kbd>/<kbd>E</kbd> L/R, <kbd>R</kbd> Z, <kbd>Enter</kbd> Start, <kbd>IJKL</kbd> camera, <kbd>TFGH</kbd> D-pad. Gamepads work too.</p>
+  <p>Saves go to a memory card kept in this browser. Clearing this site's data deletes them.</p>
+</main>
+<canvas id="screen" width="1280" height="960"></canvas>
+<div id="fps"></div><div id="msg" role="status"></div>
+<script type="module">
+  const $ = id => document.getElementById(id), msg = (t, error) => { $('msg').textContent = t; $('msg').className = error ? 'error' : ''; };
+  const B = { left: 1, right: 2, down: 4, up: 8, z: 0x10, r: 0x20, l: 0x40, a: 0x100, b: 0x200, x: 0x400, y: 0x800, start: 0x1000 };
+  const KEYS = { KeyZ: 'a', Space: 'a', KeyX: 'b', KeyA: 'x', KeyS: 'y', KeyQ: 'l', KeyE: 'r', KeyR: 'z', Enter: 'start', KeyT: 'up', KeyG: 'down', KeyF: 'left', KeyH: 'right' };
+  const PAD = ['a', 'b', 'x', 'y', 'l', 'r', 'l', 'r', 'z', 'start', null, null, 'up', 'down', 'left', 'right'];
+  const held = new Set(); let worker;
+  const read = () => {
+    let buttons = 0; const h = (...k) => k.some(x => held.has(x)) ? 1 : 0, ax = v => Math.round(128 + Math.max(-1, Math.min(1, v)) * 100);
+    let x = h('ArrowRight') - h('ArrowLeft'), y = h('ArrowUp') - h('ArrowDown'), cx = h('KeyL') - h('KeyJ'), cy = h('KeyI') - h('KeyK');
+    for (const k of held) if (KEYS[k]) buttons |= B[KEYS[k]];
+    const g = [...navigator.getGamepads()].find(g => g?.connected), dead = v => Math.abs(v) < .15 ? 0 : v;
+    if (g) { g.buttons.forEach((b, i) => { if (b.pressed && PAD[i]) buttons |= B[PAD[i]]; }); x ||= dead(g.axes[0]); y ||= -dead(g.axes[1]); cx ||= dead(g.axes[2] ?? 0); cy ||= -dead(g.axes[3] ?? 0); }
+    return { buttons, sx: ax(x), sy: ax(y), cx: ax(cx), cy: ax(cy), l: buttons & B.l ? 255 : 0, r: buttons & B.r ? 255 : 0 };
+  };
+  let sent = ''; const poll = () => { const p = read(), k = JSON.stringify(p); if (k !== sent) { sent = k; worker.postMessage({ type: 'pads', pads: [p, null, null, null] }); } requestAnimationFrame(poll); };
+  addEventListener('keydown', e => { if (worker && sound.state !== 'running') sound.resume(); if (worker && !e.ctrlKey && !e.metaKey && !e.altKey) { held.add(e.code); if (KEYS[e.code] || e.code.startsWith('Arrow')) e.preventDefault(); } });
+  addEventListener('keyup', e => held.delete(e.code)); addEventListener('blur', () => held.clear());
+  const sound = new AudioContext({ sampleRate: 32000 }), speaker = { ring: new Int16Array(new SharedArrayBuffer(1 << 16)), at: new Int32Array(new SharedArrayBuffer(8)) };
+  sound.audioWorklet.addModule('speaker.mjs').then(() => { const s = new AudioWorkletNode(sound, 'speaker', { numberOfInputs: 0, outputChannelCount: [2], processorOptions: speaker }); s.connect(sound.destination); }, e => msg('Sound failed to start: ' + e.message, true));
+  fetch('disc', { method: 'HEAD' }).then(r => { if (!r.ok) throw 0; $('name').textContent = decodeURIComponent(r.headers.get('x-name')); $('found').hidden = false; $('play').focus(); }).catch(() => { $('pick').hidden = false; }); // no RVZ next to serve.mjs: pick one by hand
+  $('play').onclick = () => start(null);
+  $('file').onchange = () => { const file = $('file').files[0]; if (file) start(file); };
+  const start = file => { // no file: serve.mjs supplies the disc
+    if (worker) return;
+    if (!('Suspending' in WebAssembly)) return msg('This browser lacks WebAssembly JSPI. Use a recent Chrome, Edge or Brave.', true);
+    if (!crossOriginIsolated) return msg('Open this page through serve.mjs, which sends the headers it needs.', true);
+    worker = new Worker('worker.mjs' + location.search, { type: 'module' }); window.gameLog = []; window.gameStats = null;
+    const render = new Worker('render.mjs' + location.search, { type: 'module' }), canvas = $('screen').transferControlToOffscreen();
+    worker.onerror = render.onerror = e => msg(e.message || 'The game failed to load.', true);
+    worker.onmessage = render.onmessage = ({ data: { type, data } }) => {
+      if (type === 'gpu') return render.postMessage({ canvas, ...data }, [canvas]);
+      if (type === 'status') msg(data); else if (type === 'error') { msg(data, true); window.gameError = data; }
+      else if (type === 'stats') { window.gameStats = { ...window.gameStats, ...data }; $('fps').textContent = `${window.gameStats.fps ?? 0} fps`; } else { window.gameLog.push(data); console.log(data); }
+    };
+    window.setSpeed = speed => worker.postMessage({ type: 'speed', speed }); // for tests
+    document.body.className = 'on';
+    poll(); worker.postMessage({ type: 'start', file, speaker }); sound.resume();
+    navigator.storage.persist?.(); // ask the browser not to evict the memory card
+  };
+</script>
+</html>

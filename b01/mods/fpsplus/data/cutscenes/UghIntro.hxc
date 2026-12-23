@@ -1,0 +1,84 @@
+package cutscenes;
+
+import flixel.sound.FlxSound;
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+
+class UghIntro extends ScriptedCutscene
+{
+
+	var tankman:AtlasSprite;
+
+	var bgm:FlxSound;
+
+	var originalZoom:Float;
+
+	public function new(args:Array<Dynamic>){
+		super(args);
+		
+		tankman = new AtlasSprite(-20, 272, Paths.getTextureAtlas("week7/cutscene/tankman"));
+		tankman.addAnimationByLabel("ugh1", "Ugh 1", 24, false);
+		tankman.addAnimationByLabel("ugh2", "Ugh 2", 24, false);
+		tankman.addAnimationByLabel("guns", "Guns", 24, false);
+		tankman.addAnimationByLabel("stress1", "Stress 1", 24, false);
+		tankman.addAnimationByLabel("stress2", "Stress 2", 24, false);
+
+		originalZoom = playstate.defaultCamZoom;
+
+		bgm = Utils.createPausedSound(Paths.music("week7/distorto"));
+		bgm.volume = 0;
+
+		addEvent(0, ugh1);
+		addEvent(3, ugh2);
+		addEvent(4.5, bfBeep);
+		addEvent(6, ugh3);
+		addEvent(12.1, ugh4);
+		addEvent(12.1 + Conductor.getCrotchet() * 5, swapBackToGameplayTankman);
+	}
+
+	function ugh1(){
+		addToCharacterLayer(tankman);
+		tankman.playAnim("ugh1", true);
+		gf.playAnim("idleLoop", true);
+		gf.idleSequenceIndex++; //Switch which idle she starts on to sync it to the idle loop better.
+		dad.visible = false;
+		FlxG.sound.play(Paths.sound("week7/wellWellWell"));
+		bgm.play();
+		bgm.fadeIn(5, 0, 0.2);
+		playstate.camFocusOpponent();
+		playstate.camChangeZoom(originalZoom * 1.2, 0);
+		playstate.camHUD.visible = false;
+	}
+
+	function ugh2(){
+		playstate.camFocusBF();
+	}
+
+	function bfBeep(){
+		boyfriend.playAnim('singUP');
+		FlxG.sound.play(Paths.sound("week7/bfBeep"), 1.0, false, null, true, function(){
+			boyfriend.playAnim('idle');
+		});
+	}
+
+	function ugh3(){
+		tankman.playAnim("ugh2", true);
+		FlxG.sound.play(Paths.sound("week7/killYou"));
+		playstate.camFocusOpponent();
+	}
+
+	function ugh4(){
+		bgm.fadeOut(Conductor.getCrotchet() * 5, 0);
+		playstate.camChangeZoom(originalZoom, Conductor.getCrotchet() * 5, FlxEase.quadInOut);
+		playstate.camHUD.visible = true;
+		focusCameraBasedOnFirstSection(Conductor.getCrotchet() * 5, FlxEase.quadInOut);
+		next();
+	}
+
+	function swapBackToGameplayTankman(){
+		dad.visible = true;
+		tankman.visible = false;
+		removeFromCharacterLayer(tankman);
+	}
+
+}

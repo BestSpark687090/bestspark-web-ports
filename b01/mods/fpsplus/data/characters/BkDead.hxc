@@ -1,0 +1,30 @@
+package characters;
+
+class BkDead extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		includeInCharacterList = false;
+
+		info.name = "bk";
+		info.spritePath = "tuesday1/bk-death";
+		info.frameLoadType = setAtlas();
+		
+		info.iconName = "bk";
+		info.facesLeft = true;
+		info.deathOffset.set(0, 90); 
+		
+		addByLabel("firstDeath", offset(), "Explosion", 24, loop(false));
+		addByLabel("deathLoop", offset(), "Loop", 24, loop(true));
+		addByLabel("deathConfirm", offset(), "Confirm", 24, loop(false));
+
+		addExtraData("deathSound", "tuesday1/bk-blow-up");
+		addExtraData("deathSong", "gameOver/gameOver-pico");
+		addExtraData("deathSongEnd", "gameOver/gameOverEnd-pico");
+		
+		addExtraData("repositionDeath", [20, -20]);
+	}
+
+}

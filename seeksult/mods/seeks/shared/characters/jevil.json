@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceLeft",
+			"fps": 12,
+			"name": "jevil danceleft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceRight",
+			"fps": 12,
+			"name": "jevil danceright",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "jevil left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "jevil right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "jevil up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, -6],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "jevil down",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/jevil",
+	"position": [750, 450],
+	"healthicon": "no",
+	"flip_x": false,
+	"healthbar_colors": [121, 101, 255],
+	"camera_position": [-810, -250],
+	"sing_duration": 4.5,
+	"scale": 6,
+	"_editor_isPlayer": false
+}

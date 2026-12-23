@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="soulgameoverpiece.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="11" y="0" width="11" height="10" frameX="-26" frameY="-27" frameWidth="64" frameHeight="64"/>
+	<SubTexture name="idle0001" x="0" y="12" width="10" height="9" frameX="-27" frameY="-28" frameWidth="64" frameHeight="64"/>
+	<SubTexture name="idle0002" x="0" y="0" width="11" height="12" frameX="-27" frameY="-26" frameWidth="64" frameHeight="64"/>
+	<SubTexture name="idle0003" x="0" y="12" width="10" height="9" frameX="-28" frameY="-28" frameWidth="64" frameHeight="64"/>
+</TextureAtlas>

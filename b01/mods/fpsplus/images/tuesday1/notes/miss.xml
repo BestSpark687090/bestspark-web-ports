@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bk note.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="forced miss note0000" x="133" y="1" width="130" height="134" frameX="0" frameY="0" frameWidth="130" frameHeight="135"/>
+	<SubTexture name="forced miss note0001" x="1" y="1" width="130" height="135"/>
+	<SubTexture name="forced miss note0002" x="133" y="137" width="129" height="134" frameX="0" frameY="0" frameWidth="130" frameHeight="135"/>
+	<SubTexture name="forced miss note0003" x="1" y="138" width="128" height="134" frameX="-1" frameY="-1" frameWidth="130" frameHeight="135"/>
+</TextureAtlas>

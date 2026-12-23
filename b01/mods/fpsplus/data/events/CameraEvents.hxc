@@ -1,0 +1,249 @@
+package events;
+
+import flixel.math.FlxMath;
+import flixel.math.FlxPoint;
+
+class CameraEvents extends Events
+{
+
+	override function defineEvents() {
+		registerEvent({prefix: "camMove", eventFunction: camMove, executeAtStart: true, editor: {description: CAM_MOVE_DESC, arguments: [
+			{name: "X Position", type: "float", value: "0", step: 10}, 
+			{name: "Y Position", type: "float", value: "0", step: 10},
+			{name: "Time", type: "time", value: "1.9"},
+			{name: "Ease", type: "ease", value: "expoOut"},
+			{name: "Relative To Current Position", type: "bool", value: "false"}
+		]}});
+		registerEvent({prefix: "camZoom", eventFunction: camZoom, executeAtStart: true, editor: {description: CAM_ZOOM_DESC, arguments: [
+			{name: "Zoom", type: "float", value: "1"}, {name: "Time", type: "time", value: "4b"}, {name: "Ease", type: "ease", value: "quadInOut"}, {name: "Relative To Default Zoom", type: "bool", value: "true"}
+		]}});
+		
+		registerEvent({prefix: "flash", eventFunction: flash, editor: {description: FLASH_DESC, arguments: [
+			{name: "Time", type: "time", value: "1b"}, {name: "Color", type: "color", value: "0xFFFFFF"}
+		]}});
+		registerEvent({prefix: "flashHud", eventFunction: flashHud, editor: {description: FLASH_HUD_DESC, arguments: [
+			{name: "Time", type: "time", value: "1b"}, {name: "Color", type: "color", value: "0xFFFFFF"}
+		]}});
+		registerEvent({prefix: "fadeOut", eventFunction: fadeOut, editor: {description: FADE_OUT_DESC, arguments: [
+			{name: "Time", type: "time", value: "1b"}, {name: "Color", type: "color", value: "0x000000"}
+		]}});
+		registerEvent({prefix: "fadeOutHud", eventFunction: fadeOutHud, editor: {description: FADE_OUT_HUD_DESC, arguments: [
+			{name: "Time", type: "time", value: "1b"}, {name: "Color", type: "color", value: "0x000000"}
+		]}});
+		
+		registerEvent({prefix: "camShake", eventFunction: camShake, editor: {description: CAM_SHAKE_DESC, arguments: [
+			{name: "Intensity", type: "float", value: "0.008", step: 0.001},
+			{name: "Frequency", type: "float", value: "0.042", step: 0.001},
+			{name: "Shake Time", type: "time", value: "1"},
+			{name: "Return Time", type: "time", value: "0.042", step: 0.001},
+			{name: "Ease", type: "ease", value: "linear"}
+		]}});
+		registerEvent({prefix: "startCamShake", eventFunction: startCamShake, editor: {description: CAM_SHAKE_START_DESC, arguments: [
+			{name: "Intensity", type: "float", value: "0.008", step: 0.001}, {name: "Frequency", type: "float", value: "0.042", step: 0.001}, {name: "Ease", type: "ease", value: "linear"}
+		]}});
+		registerEvent({prefix: "endCamShake", eventFunction: endCamShake, editor: {description: CAM_SHAKE_END_DESC, arguments: [
+			{name: "Return Time", type: "time", value: "0.042", step: 0.001}, {name: "Ease", type: "ease", value: "linear"}
+		]}});
+
+		registerEvent({prefix: "camFocus", eventFunction: camFocus, executeAtStart: true, editor: {description: CAM_FOCUS_DESC, arguments: [
+			{name: "Character", type: "character", value: "bf"},
+			{name: "X Offset", type: "float", value: "0", step: 10},
+			{name: "Y Offset", type: "float", value: "0", step: 10},
+			{name: "Time", type: "time", value: "1.9"},
+			{name: "Ease", type: "ease", value: "expoOut"}
+		]}});
+
+		registerEvent({prefix: "camFocusBetween", eventFunction: camFocusBetween, executeAtStart: true, editor: {description: CAM_FOCUS_BETWEEN_DESC, arguments: [
+			{name: "Start", type: "character", value: "dad"},
+			{name: "End", type: "character", value: "bf"},
+			{name: "Lerp", type: "normalizedFloat", value: "0.5"},
+			{name: "X Offset", type: "float", value: "0", step: 10},
+			{name: "Y Offset", type: "float", value: "0", step: 10},
+			{name: "Time", type: "time", value: "1.9"},
+			{name: "Ease", type: "ease", value: "expoOut"}
+		]}});
+		
+		registerEvent({prefix: "toggleCamBop", eventFunction: toggleCamBop, executeAtStart: true, editor: {description: TOGGLE_CAM_BOP_DESC}});
+		
+		registerEvent({prefix: "camBop", eventFunction: camBop, editor: {description: CAM_BOP_DESC, arguments: [
+			{name: "Intensity", type: "float", value: "1"}, {name: "Time", type: "time", value: "0.8"}, {name: "Ease", type: "ease", value: "quintOut"}
+		]}});
+		registerEvent({prefix: "camBopFreq", eventFunction: camBopFreq, executeAtStart: true, editor: {description: CAM_BOP_FREQ_DESC, arguments: [
+			{name: "Bop Every", type: "uint", value: "4"}, {name: "Beat Offset", type: "int", value: "0"}
+		]}});
+		registerEvent({prefix: "camBopIntensity", eventFunction: camBopIntensity, executeAtStart: true, editor: {description: CAM_BOP_INTENSITY_DESC, arguments: [
+			{name: "Multiplier", type: "float", value: "1"}
+		]}});
+		
+		registerEvent({prefix: "setDynamicCamAmount", eventFunction: setDynamicCamAmount, executeAtStart: true, editor: {description: SET_DYNAMIC_CAM_AMOUNT_DESC, arguments: [
+			{name: "Distance", type: "float", value: "20"}
+		]}});
+	}
+
+	function camMove(tag:String):Void{
+		var args = Events.getArgs(tag);
+		if(!Events.parseBool(args[4])){
+			playstate.camMove(Events.parseFloat(args[0]), Events.parseFloat(args[1]), Events.parseTime(args[2]), Events.parseEase(args[3]), null);
+		}
+		else{
+			playstate.camMove(playstate.camFollow.x + Events.parseFloat(args[0]), playstate.camFollow.y + Events.parseFloat(args[1]), Events.parseTime(args[2]), Events.parseEase(args[3]), null);
+		}
+	}
+
+	function camZoom(tag:String):Void{
+		var args = Events.getArgs(tag);
+		var zoomLevel = Events.parseFloat(args[0]);
+		if(Events.parseBool(args[3])){ zoomLevel *= playstate.stage.startingZoom; }
+		playstate.camChangeZoom(zoomLevel, Events.parseTime(args[1]), Events.parseEase(args[2]), null);
+	}
+
+	function camBopFreq(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camBopFrequency = Events.parseInt(args[0]);
+		playstate.camBopOffset = Events.parseInt(args[1]);
+	}
+	
+	function camBopIntensity(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camBopIntensity = Events.parseFloat(args[0]);
+	}
+
+	function toggleCamBop(tag:String):Void{
+		playstate.autoCamBop = !playstate.autoCamBop;
+	}
+	
+	function camBop(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.uiBop(0.0175 * Events.parseFloat(args[0]), 0.03 * Events.parseFloat(args[0]), Events.parseTime(args[1]), Events.parseEase(args[2]));
+	}
+
+	function flash(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camGame.stopFX();
+		playstate.camGame.fade(ScriptingUtil.colorFromString(args[1]), Events.parseTime(args[0]), true);
+	}
+
+	function flashHud(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camHUD.stopFX();
+		playstate.camHUD.fade(ScriptingUtil.colorFromString(args[1]), Events.parseTime(args[0]), true);
+	}
+
+	function fadeOut(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camGame.stopFX();
+		playstate.camGame.fade(ScriptingUtil.colorFromString(args[1]), Events.parseTime(args[0]));
+	}
+
+	function fadeOutHud(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camHUD.stopFX();
+		playstate.camHUD.fade(ScriptingUtil.colorFromString(args[1]), Events.parseTime(args[0]));
+	}
+
+	function startCamShake(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.startCamShake(Events.parseFloat(args[0]), Events.parseTime(args[1]), Events.parseEase(args[2]));
+	}
+
+	function endCamShake(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.endCamShake(Events.parseTime(args[0]), Events.parseEase(args[1]));
+	}
+
+	function camFocus(tag:String):Void{
+		var args = Events.getArgs(tag);
+		switch(args[0]){
+			case "dad":
+				playstate.camFocusOpponent(Events.parseFloat(args[1]), Events.parseFloat(args[2]), Events.parseTime(args[3]), Events.parseEase(args[4]));
+			case "gf":
+				playstate.camFocusGF(Events.parseFloat(args[1]), Events.parseFloat(args[2]), Events.parseTime(args[3]), Events.parseEase(args[4]));
+			default:
+				playstate.camFocusBF(Events.parseFloat(args[1]), Events.parseFloat(args[2]), Events.parseTime(args[3]), Events.parseEase(args[4]));
+		}
+	}
+
+	function camFocusBetween(tag:String):Void{
+		var args = Events.getArgs(tag);
+
+		var startPos:FlxPoint = FlxPoint.get();
+		var endPos:FlxPoint = FlxPoint.get();
+		var finalPos:FlxPoint = FlxPoint.get();
+
+		switch(args[0]){
+			case "dad":
+				startPos.x = playstate.getOpponentFocusPosition().x;
+				startPos.y = playstate.getOpponentFocusPosition().y;
+			case "gf":
+				startPos.x = playstate.getGfFocusPosition().x;
+				startPos.y = playstate.getGfFocusPosition().y;
+			default:
+				startPos.x = playstate.getBfFocusPosition().x;
+				startPos.y = playstate.getBfFocusPosition().y;
+		}
+
+		switch(args[1]){
+			case "dad":
+				endPos.x = playstate.getOpponentFocusPosition().x;
+				endPos.y = playstate.getOpponentFocusPosition().y;
+			case "gf":
+				endPos.x = playstate.getGfFocusPosition().x;
+				endPos.y = playstate.getGfFocusPosition().y;
+			default:
+				endPos.x = playstate.getBfFocusPosition().x;
+				endPos.y = playstate.getBfFocusPosition().y;
+		}
+
+		finalPos.x = FlxMath.lerp(startPos.x, endPos.x, Events.parseFloat(args[2]));
+		finalPos.y = FlxMath.lerp(startPos.y, endPos.y, Events.parseFloat(args[2]));
+
+		playstate.camMove(finalPos.x + Events.parseFloat(args[3]), finalPos.y + Events.parseFloat(args[4]), Events.parseTime(args[5]), Events.parseEase(args[6]), "center");
+
+		startPos.put();
+		endPos.put();
+		finalPos.put();
+	}
+	
+	function camFocusCenter(tag:String):Void{
+		var args = Events.getArgs(tag);
+		var pos:FlxPoint = new FlxPoint(FlxMath.lerp(playstate.getOpponentFocusPosition().x, playstate.getBfFocusPosition().x, 0.5), FlxMath.lerp(playstate.getOpponentFocusPosition().y, playstate.getBfFocusPosition().y, 0.5));
+		playstate.camMove(pos.x + Events.parseFloat(args[0]), pos.y + Events.parseFloat(args[1]), Events.parseTime(args[2]), Events.parseEase(args[3]), "center");
+	}
+	
+	function camShake(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camShake(Events.parseFloat(args[0]), Events.parseTime(args[1]), Events.parseTime(args[2]), Events.parseTime(args[3]), Events.parseEase(args[4]));
+	}
+	
+	function setDynamicCamAmount(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camOffsetAmount = Events.parseFloat(args[0]);
+	}
+
+
+
+	//Event descriptions. Not required but it helps with charting.
+	final CAM_MOVE_DESC:String = "Moves the camera over time.";
+	final CAM_ZOOM_DESC:String = "Change the camera zoom over time.";
+
+	final FLASH_DESC:String = "Flashes the game camera with a color.";
+	final FLASH_HUD_DESC:String = "Flashes the HUD camera with a color.";
+	final FADE_OUT_DESC:String = "Fades the game camera to a color.";
+	final FADE_OUT_HUD_DESC:String = "Fades the HUD camera to a color.";
+
+	final CAM_SHAKE_DESC:String = "Temporarily shakes the game camera.";
+	final CAM_SHAKE_START_DESC:String = "Starts to shakes the game camera.";
+	final CAM_SHAKE_END_DESC:String = "Stops shaking the game camera.";
+
+	final CAM_FOCUS_DESC:String = "Focuses the camera on a character.";
+	final CAM_FOCUS_BETWEEN_DESC:String = "Focuses the camera at some point between two characters.";
+
+	final TOGGLE_CAM_BOP_DESC:String = "Toggles whether the camera automatically bops on beat.";
+	final TOGGLE_CAM_MOVEMENT_DESC:String = "Toggles whether the camera automatically focuses on BF or Dad based on hit sections.";
+
+	final CAM_BOP_DESC:String = "Manually does a camera bop.";
+	final CAM_BOP_FREQ_DESC:String = "Sets the interval that the camera bops.";
+	final CAM_BOP_INTENSITY_DESC:String = "Sets a multiplier to the intensity of camera bops.";
+
+	final SET_DYNAMIC_CAM_AMOUNT_DESC:String = "Sets the distance the camera moves when hitting a note with dynamic camera turned on.";
+}

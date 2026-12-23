@@ -1,0 +1,21 @@
+package characters;
+
+class Einhoff extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		includeInCharacterList = false;
+		includeInGfList = true;
+
+		info.name = "einhoff";
+		info.spritePath = "tuesday1/einhoff";
+		info.frameLoadType = setAtlas();
+
+		addByLabel("idle", offset(), "Idle", 24, loop(false));
+
+		addExtraData("reposition", [0, 20]);
+	}
+
+}

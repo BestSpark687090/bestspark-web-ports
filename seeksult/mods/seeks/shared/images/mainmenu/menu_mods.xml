@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="menu_mods.png">
+<SubTexture name="mods idle0000" x="0" y="0" width="768" height="112" frameX="-16" frameY="-32" frameWidth="800" frameHeight="180" />
+<SubTexture name="mods selected0000" x="0" y="112" width="768" height="112" frameX="-16" frameY="-32" frameWidth="800" frameHeight="180" />
+</TextureAtlas>

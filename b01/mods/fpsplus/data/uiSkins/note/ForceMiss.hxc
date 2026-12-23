@@ -1,0 +1,36 @@
+package noteskins;
+
+class ForceMiss extends NoteSkinBase
+{
+
+	public function new(){
+		super();
+		
+		info.path = "tuesday1/notes/miss";
+		info.frameLoadType = setSparrow();
+		info.canGlow = false;
+		
+		setScrollAnimPrefix(left, "forced miss note", 12);
+		setHoldAnimPrefix(left, "forced miss note");
+		setEndAnimPrefix(left, "forced miss note");
+		info.offsets[left].set(4, 0);
+		
+		setScrollAnimPrefix(down, "forced miss note", 12);
+		setHoldAnimPrefix(down, "forced miss note");
+		setEndAnimPrefix(down, "forced miss note");
+		info.offsets[down].set(4, 0);
+		
+		setScrollAnimPrefix(up, "forced miss note", 12);
+		setHoldAnimPrefix(up, "forced miss note");
+		setEndAnimPrefix(up, "forced miss note");
+		info.offsets[up].set(4, 0);
+		
+		setScrollAnimPrefix(right, "forced miss note", 12);
+		setHoldAnimPrefix(right, "forced miss note");
+		setEndAnimPrefix(right, "forced miss note");
+		info.offsets[right].set(4, 0);
+
+		info.scale = 0.8;
+	}
+
+}

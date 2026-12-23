@@ -1,0 +1,13 @@
+{
+	"name": "Launch Sequence-R",
+	"artist": "JADS",
+	"album": "ebk",
+	"difficulties": [
+		3,
+		5,
+		7
+	],
+	"difficultySet": "standard",
+	"mixName": "Original",
+	"pauseMusic": "pause/gears-r-turning"
+}

@@ -1,0 +1,128 @@
+{
+	"camera_boyfriend": [
+		0,
+		0
+	],
+	"_editorMeta": {
+		"boyfriend": "ralsei",
+		"gf": "kris",
+		"dad": "queen"
+	},
+	"preload": {
+		"images/queen arena city": 3,
+		"images/darkfountain": 3
+	},
+	"girlfriend": [
+		483,
+		-120
+	],
+	"stageUI": "",
+	"boyfriend": [
+		596,
+		284
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"defaultZoom": 0.7,
+	"objects": [
+		{
+			"x": -771,
+			"y": -263,
+			"scale": [
+				6,
+				6
+			],
+			"image": "queen arena city",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "city",
+			"antialiasing": false,
+			"flipY": false,
+			"scroll": [
+				0.4,
+				0.9
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -729,
+			"y": -210,
+			"scale": [
+				6,
+				6
+			],
+			"image": "darkfountain",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "fountain",
+			"firstAnimation": "idle",
+			"antialiasing": false,
+			"flipY": false,
+			"scroll": [
+				0.8,
+				0.8
+			],
+			"alpha": 1,
+			"animations": [
+				{
+					"offsets": null,
+					"loop": true,
+					"fps": 6,
+					"anim": "idle",
+					"indices": [],
+					"name": "darkfountain idle"
+				}
+			],
+			"type": "animatedSprite"
+		},
+		{
+			"x": -774,
+			"y": -280,
+			"scale": [
+				6,
+				6
+			],
+			"image": "queen arena ground",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "ground",
+			"antialiasing": false,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_speed": 1,
+	"directory": "week1",
+	"opponent": [
+		572,
+		234
+	],
+	"camera_opponent": [
+		0,
+		0
+	],
+	"hide_girlfriend": false
+}

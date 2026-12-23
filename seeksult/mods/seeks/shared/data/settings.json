@@ -1,0 +1,26 @@
+[
+// All types:
+// bool - Has a checkbox only, meaning it can only be 'true' or 'false'.
+// int - Numbers with no decimals (ex. 1, 3, 9, -1)
+// float - Similar to int, but numbers can have decimals (ex. 1.5, 2.75)
+// percent - Similar to float, but the displayed value is multiplied by 100 (ex. 1.1 will be displayed as "110%")
+// string - A text instead of numbers/false and true, you gotta set up "options" variable to it
+// key - TO BE IMPLEMENTED
+
+
+{
+    "save": "heal",
+    "name": "Mechanics", //Name shown on the mod settings menu
+    "type": "bool",
+    "description": "When disabled, removes TP Bar, Heals and SWOON mechanics. It's highly recommended that you keep this enabled, but if you're REALLY struggling with the difficulty, you can turn it off.", //Description shown on the mod settings menu
+    "value": true //This is the default value
+},
+{
+    "save": "icekey",
+    "name": "Ice Key", //Name shown on the mod settings menu
+    "type": "bool",
+    "description": "AREN'T YOU FORGETTING SOMETHING IMPORTANT?", //Description shown on the mod settings menu
+    "value": false //This is the default value
+}
+
+]

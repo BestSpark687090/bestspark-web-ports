@@ -1,0 +1,5 @@
+king
+jevil
+queen
+queenFreeplay
+knight

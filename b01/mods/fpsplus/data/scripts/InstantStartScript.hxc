@@ -1,0 +1,10 @@
+package scripts;
+
+class InstantStartScript extends Script
+{
+
+	override public function create(){
+		playstate.stage.instantStart = true;
+	}
+
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="king.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="0" y="236" width="72" height="77" frameX="-42" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="idle0001" x="278" y="0" width="77" height="77" frameX="-37" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="idle0002" x="278" y="77" width="76" height="77" frameX="-38" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="idle0003" x="202" y="82" width="72" height="77" frameX="-42" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="idle0004" x="278" y="154" width="72" height="77" frameX="-42" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="right0000" x="0" y="160" width="81" height="76" frameX="-37" frameY="-22" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="right0001" x="79" y="77" width="85" height="77" frameX="-38" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="up0000" x="0" y="77" width="79" height="83" frameX="-44" frameY="-15" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="up0001" x="202" y="0" width="76" height="82" frameX="-48" frameY="-16" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="left0000" x="0" y="0" width="101" height="77" frameX="-21" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="left0001" x="101" y="0" width="101" height="77" frameX="-24" frameY="-21" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="down0000" x="81" y="160" width="92" height="62" frameX="-34" frameY="-36" frameWidth="143" frameHeight="128"/>
+	<SubTexture name="down0001" x="72" y="236" width="87" height="63" frameX="-38" frameY="-35" frameWidth="143" frameHeight="128"/>
+</TextureAtlas>

@@ -1,0 +1,27 @@
+{
+	"storyName": "the heroes defeat the king\nand stop the dragon.",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "king",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"spades",
+			"no",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekName": "king",
+	"hiddenUntilUnlocked": false
+}

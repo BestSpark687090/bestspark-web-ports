@@ -1,0 +1,34 @@
+package scripts;
+
+class LaunchSequenceRScript extends Script
+{
+
+	override public function create(){
+		var tempBf = boyfriend;
+		var tempDad = dad;
+
+		playstate.characterLayer.remove(playstate.dad);
+		playstate.characterLayer.remove(playstate.boyfriend);
+
+		playstate.dad = tempBf;
+		playstate.dad.isPlayer = false;
+		playstate.characterLayer.add(playstate.dad);
+
+		playstate.boyfriend = tempDad;
+		playstate.boyfriend.isPlayer = true;
+		playstate.characterLayer.add(playstate.boyfriend);
+
+		playstate.iconP1.setIconCharacter(boyfriend.iconName);
+		playstate.iconP2.setIconCharacter(dad.iconName);
+
+		playstate.iconP2.visible = false;
+		dad.visible = false;
+
+		playstate.forceCenteredNotes = true;
+	}
+
+	override public function countdownBeat(curBeat:Int){
+		playstate.iconP2.visible = false;
+	}
+
+}

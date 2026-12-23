@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="jevil.png"><SubTexture name="jevil danceleft0000" x="50" y="141" width="42" height="33" frameX="-19" frameY="-31" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil danceleft0001" x="86" y="0" width="41" height="49" frameX="-16" frameY="-15" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil danceleft0002" x="41" y="52" width="45" height="40" frameX="-13" frameY="-15" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil danceleft0003" x="43" y="101" width="45" height="39" frameX="-13" frameY="-16" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil danceright0000" x="92" y="141" width="42" height="33" frameX="-18" frameY="-31" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil danceright0001" x="0" y="52" width="41" height="49" frameX="-23" frameY="-15" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil danceright0002" x="127" y="0" width="45" height="40" frameX="-22" frameY="-15" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil danceright0003" x="88" y="101" width="45" height="39" frameX="-22" frameY="-16" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil up0000" x="0" y="0" width="44" height="52" frameX="-17" frameY="-1" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil up0001" x="44" y="0" width="42" height="51" frameX="-18" frameY="-3" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil left0000" x="172" y="38" width="48" height="37" frameX="-10" frameY="-18" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil left0001" x="172" y="75" width="47" height="37" frameX="-11" frameY="-18" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil right0000" x="127" y="40" width="44" height="40" frameX="-30" frameY="-18" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil right0001" x="0" y="101" width="43" height="40" frameX="-30" frameY="-18" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil down0000" x="0" y="141" width="50" height="36" frameX="-17" frameY="-29" frameWidth="80" frameHeight="80" />
+<SubTexture name="jevil down0001" x="172" y="0" width="49" height="38" frameX="-17" frameY="-27" frameWidth="80" frameHeight="80" />
+</TextureAtlas>

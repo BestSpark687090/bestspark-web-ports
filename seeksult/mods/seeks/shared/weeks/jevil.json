@@ -1,0 +1,27 @@
+{
+	"storyName": "though the clown was stopped mid-spree,\nmarvelous fun is soon to break free.",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "jevil",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"numbers-game",
+			"no",
+			[
+				106,
+				73,
+				215
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "jevil"
+}

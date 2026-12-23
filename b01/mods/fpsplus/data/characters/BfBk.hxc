@@ -1,0 +1,67 @@
+package characters;
+
+class BfBk extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "bf";
+		info.spritePath = "tuesday1/bf";
+		info.frameLoadType = setAtlas();
+		
+		info.iconName = "bf";
+		info.deathCharacter = "BfBkDead";
+		info.facesLeft = true;
+		info.focusOffset.set(130, -84);
+
+		addByLabel("idle0", offset(), "Idle", 24, loop(false));
+		addByLabel("idle1", offset(), "Idle", 24, loop(false));
+		
+		addByLabel("singUP", offset(), "Sing Up", 24, loop(false));
+		addByLabel("singLEFT", offset(), "Sing Left", 24, loop(false));
+		addByLabel("singRIGHT", offset(), "Sing Right", 24, loop(false));
+		addByLabel("singDOWN", offset(), "Sing Down", 24, loop(false));
+		
+		addByLabel("singUPmiss", offset(), "Miss Up", 24, loop(true, -4));
+		addByLabel("singLEFTmiss", offset(), "Miss Left", 24, loop(true, -4));
+		addByLabel("singRIGHTmiss", offset(), "Miss Right", 24, loop(true, -4));
+		addByLabel("singDOWNmiss", offset(), "Miss Down", 24, loop(true, -4));
+		
+		addByLabel("idle0-worried", offset(), "Idle Worried 1", 24, loop(true, -6));
+		addByLabel("idle1-worried", offset(), "Idle Worried 2", 24, loop(true, -6));
+		
+		addByLabel("singUP-worried", offset(), "Sing Up Worried", 24, loop(false));
+		addByLabel("singLEFT-worried", offset(), "Sing Left Worried", 24, loop(false));
+		addByLabel("singRIGHT-worried", offset(), "Sing Right Worried", 24, loop(false));
+		addByLabel("singDOWN-worried", offset(), "Sing Down Worried", 24, loop(false));
+		
+		addByLabel("hey", offset(), "Hey", 24, loop(false));
+		addByLabel("cheer", offset(), "Cheer", 24, loop(false));
+		addByLabel("fuck", offset(), "Fuck Dude... Fuck...", 24, loop(true, -4));
+		addByLabel("killbind", offset(), "Killbind", 24, loop(true, -65));
+		addByLabel("idleLoop", offset(), "Idle", 24, loop(true));
+		addByLabel("idea", offset(), "Idea", 24, loop(false));
+		
+		info.idleSequence = ["idle0", "idle1"];
+		
+		info.functions.update = update;
+		
+		addExtraData("reposition", [32, 5]);
+	}
+
+	var swappedIcon:Bool = true;
+
+	function update(character:Character, elapsed:Float):Void{
+		if(ScriptingUtil.anyJustPressed(["NINE"])){
+			swappedIcon = !swappedIcon;
+			if(character.isPlayer){
+				playstate.iconP1.setIconCharacter(swappedIcon ? info.iconName : "bf-ee");
+			}
+			else{
+				playstate.iconP2.setIconCharacter(swappedIcon ? info.iconName : "bf-ee");
+			}
+		}
+	}
+
+}

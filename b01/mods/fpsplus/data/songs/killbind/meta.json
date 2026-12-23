@@ -1,0 +1,13 @@
+{
+	"name": "Killbind",
+	"artist": "Speedz",
+	"album": "ebk",
+	"difficulties": [
+		2,
+		4,
+		6
+	],
+	"difficultySet": "standard",
+	"mixName": "Original",
+	"pauseMusic": "pause/gears-r-turning"
+}

@@ -1,0 +1,19 @@
+{
+	"startCutscene": {
+		"name": "VideoCutsceneBK",
+		"args": [
+			"tuesday1/bk-2v1-cutscene",
+			true,
+			false,
+			true
+		],
+		"storyOnly": false,
+		"playOnce": true
+	},
+	"endCutscene": {
+		"name": "BKFinalEnding",
+		"args": [],
+		"storyOnly": false,
+		"playOnce": true
+	}
+}

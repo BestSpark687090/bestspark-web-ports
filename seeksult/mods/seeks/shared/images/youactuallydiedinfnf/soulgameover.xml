@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="soulgameover.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="alive0000" x="25" y="0" width="19" height="19" frameX="-23" frameY="-22" frameWidth="64" frameHeight="64"/>
+	<SubTexture name="dead0000" x="0" y="0" width="25" height="20" frameX="-20" frameY="-21" frameWidth="64" frameHeight="64"/>
+</TextureAtlas>

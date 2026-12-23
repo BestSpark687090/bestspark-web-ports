@@ -1,0 +1,106 @@
+{
+	"camera_boyfriend": [
+		0,
+		0
+	],
+	"preload": {
+		"images/darkfountain": 3,
+		"images/queen arena city": 3
+	},
+	"_editorMeta": {
+		"boyfriend": "ralsei",
+		"dad": "king",
+		"gf": "kris"
+	},
+	"boyfriend": [
+		613,
+		294
+	],
+	"stageUI": "",
+	"girlfriend": [
+		481,
+		-118
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"defaultZoom": 0.7,
+	"objects": [
+		{
+			"x": -818,
+			"y": -204,
+			"scale": [
+				6,
+				6
+			],
+			"image": "darkfountain",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "fountain",
+			"firstAnimation": "idle",
+			"antialiasing": false,
+			"flipY": false,
+			"scroll": [
+				0.8,
+				0.8
+			],
+			"alpha": 1,
+			"animations": [
+				{
+					"loop": true,
+					"offsets": null,
+					"anim": "idle",
+					"fps": 6,
+					"name": "darkfountain idle",
+					"indices": []
+				}
+			],
+			"type": "animatedSprite"
+		},
+		{
+			"x": -745,
+			"y": 70,
+			"scale": [
+				6,
+				6
+			],
+			"image": "king arena ground",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": false,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"opponent": [
+		540,
+		234
+	],
+	"directory": "week1",
+	"camera_speed": 1,
+	"hide_girlfriend": false,
+	"camera_opponent": [
+		0,
+		0
+	]
+}

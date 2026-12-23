@@ -1,0 +1,36 @@
+package events;
+
+class BKEvents extends Events
+{
+
+	override function defineEvents() {
+		registerEvent({prefix: "allowDeath", eventFunction: allowDeath, editor: {arguments: [
+			{name: "Allowed", type: "bool", value: "true"}
+		]}});
+
+		registerEvent({prefix: "tweenHealthToZero", eventFunction: tweenHealthToZero, editor: {arguments: [
+			{name: "Time", type: "time", value: "1b"}
+		]}});
+
+		registerEvent({prefix: "flashHudAtStart", eventFunction: flashHudAtStart, executeAtStart: true, editor: {arguments: [
+			{name: "Time", type: "time", value: "1b"}, {name: "Color", type: "color", value: "0xFFFFFF"}
+		]}});
+	}
+
+	function allowDeath(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.canDie = Events.parseBool(args[0]);
+	}
+	
+	function tweenHealthToZero(tag:String):Void{
+		var args = Events.getArgs(tag);
+		tween.tween(playstate, {health: 0}, Events.parseTime(args[0]));
+	}
+
+	function flashHudAtStart(tag:String):Void{
+		var args = Events.getArgs(tag);
+		playstate.camHUD.stopFX();
+		playstate.camHUD.fade(ScriptingUtil.colorFromString(args[1]), Events.parseTime(args[0]), true);
+	}
+
+}

@@ -1,0 +1,71 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 12,
+			"name": "ralsei idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "ralsei left",
+			"indices": [0, 1, 1, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "ralsei down",
+			"indices": [0, 1, 1, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "ralsei up",
+			"indices": [0, 1, 1, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "ralsei right",
+			"indices": [0, 1, 1, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "heal",
+			"fps": 12,
+			"name": "ralsei heal",
+			"indices": []
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle-dead",
+			"loop": true,
+			"name": "ralsei dead"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/ralsei",
+	"position": [-480, 560],
+	"healthicon": "soul",
+	"flip_x": true,
+	"healthbar_colors": [255, 0, 0],
+	"camera_position": [-460, -320],
+	"sing_duration": 5,
+	"scale": 6,
+	"_editor_isPlayer": true
+}

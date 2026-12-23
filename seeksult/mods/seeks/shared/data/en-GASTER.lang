@@ -1,0 +1,286 @@
+ENGLISH (DEVICE)
+
+// DIFFICULTY
+difficulty_: ""
+
+difficulty_easy: "SIMPLE"
+difficulty_normal: "REGULAR"
+difficulty_hard: "STRUGGLE"
+
+// Achievements
+achievement_: ""
+description_: ""
+
+achievement_friday_night_play: "NAME OF THE GAME"
+description_friday_night_play: "RUN EXPERIMENT ON THE TITLE DATE."
+
+achievement_week1_nomiss: "FATHER"
+description_week1_nomiss: "DEFEAT THE DEMON'S FATHER UNHARMED."
+
+achievement_week2_nomiss: "CANDY"
+description_week2_nomiss: "SAVE THE CHILDREN AND DEFEAT THE MONSTER UNHARMED."
+
+achievement_week3_nomiss: "HITMAN"
+description_week3_nomiss: "DEFEAT THE HITMAN UNHARMED."
+
+achievement_week4_nomiss: "MOTHER"
+description_week4_nomiss: "DEFEAT THE DEMON'S MOTHER UNHARMED."
+
+achievement_week5_nomiss: "HOLIDAY"
+description_week5_nomiss: "DEFEAT THE PARENTS, UNHARMED, ON CHRISTMAS DAY."
+
+achievement_week6_nomiss: "FICTION"
+description_week6_nomiss: "DEFEAT THE SOUL TRAPPED IN PIXELS UNHARMED."
+
+achievement_week7_nomiss: "WAR"
+description_week7_nomiss: "DEFEAT THE CAPTAIN UNHARMED."
+
+achievement_ur_bad: "PAIN 1B"
+description_ur_bad: "STRUGGLE GREATLY."
+
+achievement_ur_good: "COMPLETION"
+description_ur_good: "COMPLETE A CHALLENGE WITHOUT ERROR."
+
+achievement_roadkill_enthusiast: "REPEATED DEMISE"
+description_roadkill_enthusiast: "WATCH THE HENCHMEN DIE 50 TIMES."
+
+achievement_oversinging: "PERSISTENCE"
+description_oversinging: "PERFORM FOR A LONG TIME WITHOUT PAUSE FOR BREATH."
+
+achievement_hype: "VOICE"
+description_hype: "PERFORM FOR A LONG TIME WITHOUT RESTING YOUR BODY."
+
+achievement_two_keys: "ONLY TWO"
+description_two_keys: "COMPLETE A TRIAL WITH ONLY TWO INPUTS."
+
+achievement_toastie: "NOT IDEAL CONDITIONS"
+description_toastie: "RUN TRIAL UNDER UNFIT CONDITIONS."
+
+achievement_debugger: "OFF TRACK"
+description_debugger: "FIND A TEST NOT MEANT TO BE SEEN."
+
+// Freeplay
+musicplayer_playing: "PLAYING: {1}"
+musicplayer_paused: "PLAYING: {1} (PAUSED)"
+musicplayer_tip: "PRESS SPACE TO PAUSE / PRESS ESCAPE TO EXIT / PRESS R TO RESET"
+
+// Options
+setting_scroll_type: "SCROLL TYPE"
+setting_scroll_speed: "SCROLL SPEED"
+setting_playback_rate: "PLAYBACK RATE"
+setting_health_gain_multiplier: "HEALTH GAIN MULTIPLIER"
+setting_health_loss_multiplier: "HEALTH LOSS MULTIPLIER"
+setting_instakill_on_miss: "LOSS UPON ERROR"
+setting_practice_mode: "PRACTICE MODE"
+setting_botplay: "AUTOPLAY"
+
+gameplay_menu: "SENSORY PARAMETERS"
+graphics_menu: "PERFORMANCE PARAMETERS"
+visuals_menu: "VISION PARAMETERS"
+
+setting_low_quality: "GENEROUS PERFORMANCE"
+description_low_quality: "IF ACTIVATED, REDUCES HEAVY ASSETS,\nASSISTING PERFORMANCE."
+
+setting_anti-aliasing: "FOCUSED VISION"
+description_anti-aliasing: "IF DEACIVATED, WILL HELP PERFORMANCE\nAT THE COST OF FOCUS."
+
+setting_shaders: "STIMULUS DISTORTION"
+description_shaders: "IF UNCHECKED, DISABLES CERTAIN VISUAL EFFECTS.\nHELPS RUN THE EXPERIMENT ON INADEQUATE DEVICES."
+
+setting_gpu_caching: "GPU CACHING"
+description_gpu_caching: "IF CHECKED, ALLOWS GPU TO CACHE SOME VISUALS, DECREASING RAM USAGE.\nBE AWARE OF DEVICE'S GRAPHICS CARD."
+
+setting_framerate: "VISUAL PROCESS RATE"
+description_framerate: "SELECT THE AMOUNT OF VISUAL INFORMATION PERCEIVED PER SECOND."
+
+setting_note_skins: "SIGNAL SHAPE:"
+description_note_skins: "PLEASE SELECT THE SHAPE THAT YOU PREFER."
+
+setting_note_splashes: "SIGNAL FEEDBACK:"
+description_note_splashes: "SELECT OR DEACTIVATE VISUAL FEEDBACK UPON INPUT."
+
+setting_note_splash_opacity: "FEEDBACK TRANSPARENCY"
+description_note_splash_opacity: "CHANGE THE OPACITY OF VISUAL INDICATORS AS YOU PLEASE."
+
+setting_hide_hud: "HIDE INFORMATION"
+description_hide_hud: "IF ACTIVATED, HIDES CERTAIN RESULTS FROM SIMULATION."
+
+setting_time_bar: "PROGRESS FIELD:"
+description_time_bar: "WHAT DOES IT DISPLAY?"
+
+setting_flashing_lights: "SEIZURE AWARENESS"
+description_flashing_lights: "FOR YOUR SAFETY, DISABLE IF YOU DON'T ACKNOWLEDGE\nTHE POSSIBILITY OF SEIZURE."
+
+setting_camera_zooms: "ENHANCE ON BEAT"
+description_camera_zooms: "IF DISABLED, YOUR HEARTBEAT MAY NOT DISTRACT YOU."
+
+setting_score_text_grow_on_hit: "REACTIVE INFORMATION"
+description_score_text_grow_on_hit: "IF DISABLED, THE TRIAL NUMBERS MAY NOT VISUALLY\nREACT TO YOUR INPUT."
+
+setting_health_bar_opacity: "LIFE DISPLAY"
+description_health_bar_opacity: "ADJUST THE OPACITY OF YOUR HEALTH DISPLAY."
+
+setting_fps_counter: "PERCEPTION DISPLAY"
+description_fps_counter: "IF DISABLED, HIDES THE DISPLAY OF MOVEMENT PERCEIVED."
+
+setting_pause_screen_song: "PAUSE TRACK:"
+description_pause_screen_song: "SELECT THE WAITING TRACK THAT YOU PREFER."
+
+setting_discord_rich_presence: "SOCIAL PRESENCE"
+description_discord_rich_presence: "UNCHECK TO PREVENT LEAKS, IT WILL HIDE THE APPLICATION FROM A COMMUNICATION PROGRAM."
+
+setting_combo_stacking: "ACCURACY DISPLAY LIMIT"
+description_combo_stacking: "IF DISABLED, YOUR RESULT DISPLAY SHALL NOT OVERWHELM YOU."
+
+setting_downscroll: "ADJUST SIGNAL GRAVITY"
+description_downscroll: "IF ENABLED, THE RISING INPUT SIGNAL SHALL FALL INSTEAD."
+
+setting_middlescroll: "SIGNAL EMPHASIS"
+description_middlescroll: "IF ENABLED, INPUT SIGNAL WILL BE CENTERED AND CLEAR."
+
+setting_opponent_notes: "OPPONENT SIGNAL"
+description_opponent_notes: "IF DISABLED, ONLY SHOWS YOUR OWN INPUT SIGNALS."
+
+setting_ghost_tapping: "SILENT INPUT"
+description_ghost_tapping: "IF ENABLED, YOU WON'T FAIL BY EMPTY INPUTS."
+
+setting_auto_pause: "AUTOMATIC PAUSE"
+description_auto_pause: "IF ENABLED, TEMPORARILY CEASE CONNECTION UPON DISTRACTION."
+
+setting_disable_reset_button: "PREVENT RESET."
+description_disable_reset_button: "IF ENABLED, YOU MAY NOT RESTART YOUR TRIAL UPON INPUT."
+
+setting_hitsound_volume: "AUDITORY REACTION"
+description_hitsound_volume: "AUDIBLY LISTEN TO YOUR INPUTS."
+
+setting_rating_offset: "ACCURACY OFFSET"
+description_rating_offset: "ADJUST THE INPUT'S REACTION TIME\nHIGHER VALUES REQUIRE LATER INPUT."
+
+setting_sick_hit_window: "PERFECT HIT WINDOW"
+description_sick_hit_window: "ADJUST WINDOW OF TIME FOR A PERFECT INPUT."
+
+setting_good_hit_window: "IDEAL HIT WINDOW"
+description_good_hit_window: "ADJUST WINDOW OF TIME FOR AN IDEAL INPUT."
+
+setting_bad_hit_window: "FAILED HIT WINDOW"
+description_bad_hit_window: "ADJUST WINDOW OF TIME FOR A FAILED INPUT."
+
+setting_safe_frames: "INVULNERABILITY TIME"
+description_safe_frames: "ADJUST YOUR INVULNERABILITY TIME UPON ERROR."
+
+setting_sustains_as_one_note: "OUTDATED INPUT SYSTEM"
+description_sustains_as_one_note: "IF CHECKED,\nALLOWS AN OBSOLETE VERSION OF THE INPUT SYSTEM."
+
+// Control Rebinding
+controls_rebinding: "Rebinding {1}"
+controls_rebinding2: "Hold ESC to Cancel\nHold Backspace to Delete"
+
+keygroup_NOTES: "NOTES"
+key_note_left: "Left"
+key_note_down: "Down"
+key_note_up: "Up"
+key_note_right: "Right"
+
+keygroup_UI: "UI"
+key_ui_left: "Left"
+key_ui_down: "Down"
+key_ui_up: "Up"
+key_ui_right: "Right"
+key_reset: "Reset"
+key_accept: "Accept"
+key_back: "Back"
+key_pause: "Pause"
+
+keygroup_VOLUME: "VOLUME"
+key_volume_mute: "Mute"
+key_volume_up: "Up"
+key_volume_down: "Down"
+
+keygroup_DEBUG: "DEBUG"
+key_debug_1: "Key 1"
+key_debug_2: "Key 2"
+
+delay_beat_hit: "Beat Hit!"
+combo_rating_offset: "Rating Offset:"
+combo_numbers_offset: "Numbers Offset:"
+delay_curren"t_offset: "Current offset: {1} ms"
+combo_offset: "Combo Offset"
+note_delay: "Note/Beat Delay"
+switch_on_accept: "(Press Accept to Switch)"
+switch_on_start: "(Press Start to Switch)"
+
+note_colors_tip: "Press RESET to Reset the selected Note Part."
+note_colors_shift: "Shift"
+note_colors_lb: "Left Shoulder Button"
+note_colors_hold_tip: "Hold {1} + Press RESET key to fully reset the selected Note."
+
+options_note_colors: "INPUT COLORS"
+options_controls: "CONTROL PARAMETERS"
+options_adjust_delay_and_combo: "ADJUST INPUT TIMING"
+options_graphics: "PROCESSING CLARITY"
+options_visuals: "PERCEPTION"
+options_gameplay: "SENSORY PARAMETERS"
+options_language: "DIALECT"
+
+reset_achievement: "RESET TROPHY:"
+
+yes: "YES"
+no: "NO"
+
+freeplay_tip: "SPACE TO LISTEN / CTRL FOR SENSORY ADJUSTMENT / RESET FOR A FRESH START"
+personal_best: "HIGHEST ATTEMPT: {1} ({2}%)"
+
+now_loading: "LOADING{1}"
+
+reload_button: "RELOAD"
+enable_all_button: "ENABLE ALL"
+disable_all_button: "DISABLE ALL"
+no_mods_installed: "NO MODS INSTALLED\nPRESS BACK TO EXIT OR INSTALL A MOD"
+no_mods_found: "No Mods found."
+mod_restart: "* Moving or Toggling On/Off this Mod will restart the game."
+
+botplay: "AUTOPLAY"
+
+rating_you_suck: "FAILED"
+rating_shit: "CLOSE CALL"
+rating_bad: "INTERESTING"
+rating_bruh: "BELOW AVERAGE"
+rating_meh: "AVERAGE"
+rating_nice: "ABOVE AVERAGE"
+rating_good: "ABOVE AVERAGE"
+rating_great: "IDEAL"
+rating_sick: "WONDERFUL"
+rating_perfect: "PERFECT"
+
+clear: "CLEAR"
+sdcb: "SDCB"
+fc: "FC"
+gfc: "GFC"
+sfc: "SFC"
+
+score_text: "SCORE: {1} | FAULTS: {2} | VERDICT: {3}"
+score_text_instakill: "SCORE: {1} | VERDICT: {2}"
+
+week_score: "TRIAL SCORE: {1}"
+
+blueballed: "DEFEATS: {1}"
+practice_mode: "TESTING MODE"
+charting_mode: "MAPPING MODE"
+
+pause_resume: "RESUME"
+pause_restart_song: "RESTART"
+pause_change_difficulty: "CHANGE DIFFICULTY"
+pause_options: "CUSTOMIZE"
+pause_exit_to_menu: "GIVE UP"
+
+reset_score: "RESET THE SCORE OF"
+
+storyname_tutorial: "TEACHINGS"
+storyname_week1: "FATHER"
+storyname_week2: "CANDY"
+storyname_week3: "HITMAN"
+storyname_week4: "MOTHER"
+storyname_week5: "HOLIDAY"
+storyname_week6: "SIMULATOR"
+storyname_week7: "WAR"
+storyname_weekend1: "DEBTS"

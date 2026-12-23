@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ralseich1.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="ralsei idle0000" x="108" y="46" width="30" height="47" frameX="-9" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei idle0001" x="144" y="47" width="30" height="47" frameX="-9" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei idle0002" x="144" y="0" width="30" height="47" frameX="-9" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei idle0003" x="0" y="97" width="29" height="47" frameX="-10" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei idle0004" x="29" y="97" width="29" height="47" frameX="-10" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei up0000" x="72" y="49" width="36" height="47" frameX="-8" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei up0001" x="108" y="0" width="36" height="46" frameX="-8" frameY="-13" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei left0000" x="58" y="97" width="28" height="47" frameX="-13" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei left0001" x="114" y="97" width="28" height="47" frameX="-13" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei down0000" x="174" y="45" width="29" height="44" frameX="-13" frameY="-15" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei down0001" x="174" y="0" width="29" height="45" frameX="-13" frameY="-14" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei right0000" x="142" y="97" width="28" height="47" frameX="-14" frameY="-11" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei right0001" x="86" y="97" width="28" height="47" frameX="-14" frameY="-11" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei heal0000" x="0" y="49" width="36" height="48" frameX="-8" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei heal0001" x="36" y="0" width="36" height="49" frameX="-8" frameY="-10" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei heal0002" x="0" y="0" width="36" height="49" frameX="-8" frameY="-10" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei heal0003" x="72" y="0" width="36" height="48" frameX="-8" frameY="-11" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei heal0004" x="36" y="49" width="36" height="47" frameX="-8" frameY="-12" frameWidth="54" frameHeight="72"/>
+	<SubTexture name="ralsei dead0000" x="0" y="144" width="33" height="26" frameX="-10" frameY="-35" frameWidth="54" frameHeight="72"/>
+</TextureAtlas>

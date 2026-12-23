@@ -1,0 +1,41 @@
+package cutscenes;
+
+import flixel.sound.FlxSound;
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+
+class TRBKIntro extends ScriptedCutscene
+{
+
+	public function new(args:Array<Dynamic>){
+		super(args);
+
+		destroyOnEnd = false;
+
+		FlxG.sound.cache(Paths.sound("tuesday1/laughing"));
+
+		addEvent(0, playStartUp);
+		addEvent(7, laugh);
+		addEvent(7.5, end);
+	}
+
+	function playStartUp(){
+		dad.playAnim("startUp", true);
+		gf.playAnim("idleLoop", true);
+		playstate.executeEvent("camFocus;dad;-220;60");
+		playstate.executeEvent("camZoom;1.4;1.9;expoOut");
+		playstate.playSound(Paths.sound("tuesday1/bk-start-up"));
+	}
+	
+	function laugh(){
+		playstate.executeEvent("garage-forceLaugh");
+		playstate.executeEvent("camZoom;1;1.9;expoOut");
+		playstate.executeEvent("camFocus;dad;30;0");
+		playstate.playSound(Paths.sound("tuesday1/laughing"));
+	}
+	
+	function end(){
+		next();
+	}
+
+}
