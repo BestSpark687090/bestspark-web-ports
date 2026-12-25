@@ -59,5 +59,8 @@
 {"name": "FNF: Seek's Cool Deltarune Mod", "location": "seeksfun/index.html", "image": "seeksfun/favicon.png"},
 {"name": "FNF: Seek's Ultimate Deltarune Mod", "location": "seeksult/index.html", "image": "seeksult/favicon.png"},
 {"name": "Sonic Heroes", "location": "sonicheroes/index.html", "image": "sonicheroes/icon.jpg"},
-{"name": "Jewelrift", "location": "jewelrift/Jewelrift.html", "image": "jewelrift/icon.jpg"}
+{"name": "Jewelrift", "location": "jewelrift/Jewelrift.html", "image": "jewelrift/icon.jpg"},
+{"name": "FNF: Breaker Bundle", "location": "breaker/index.html", "image": "breaker/favicon.png"},
+{"name": "FNF: Mew4Mew", "location": "mew4mew/index.html", "image": "mew4mew/favicon.png"},
+{"name": "FNF: Furry Funkers", "location": "furryfunkers/index.html", "image": "furryfunkers/favicon.png"}
 ]

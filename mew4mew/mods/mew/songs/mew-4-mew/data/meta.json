@@ -1,0 +1,16 @@
+{
+	"freeplayIcon": "pinktes",
+	"freeplayColor": "0xfc03df",
+
+	"displayName": "Mew 4 Mew",
+	"hasBorder": true,
+	"border": "borderAlt",
+	"discordIcon": "mew_mew",
+	"discordBG": "school",
+	
+	"charters": "Skiter",
+	"coders": "Mario M Opt",
+	"difficulties": ["hard"],
+	"composers":"adnerryee",	
+	"artists": "who dat"
+}

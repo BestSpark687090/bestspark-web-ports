@@ -1,0 +1,21 @@
+{
+    "name": "Mew4Mew",
+    "discordClientID": "1573324611842478110",
+    "description": "Friday Night Funkin mod about the infamous Deltarune character 'Pink'",
+    "global": false,
+
+    "windowTitle": "Mew4Mew",
+    "iconFile": "ui/window icon",
+    "defaultTransition": "base",
+    "defaultFont": "Deltarune.ttf",
+
+
+
+    "stateRedirects": {
+        "Splash": "MewSplash",
+        "TitleState": "MewTitle",
+        "MainMenuState": "MewMenu",
+        "FreeplayState": "MewFreeplay",
+        "CreditsState": "MewCredits"
+    }
+}

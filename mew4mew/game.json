@@ -1,0 +1,13 @@
+{
+  "title": "Mew4Mew",
+  "mods": [
+    {
+      "id": "mew",
+      "title": "Mew4Mew",
+      "engine": "Ported by BestSpark687090",
+      "menuMusic": "music/freakyMenu.ogg",
+      "menuBpm": 102,
+      "format": "nmv"
+    }
+  ]
+}

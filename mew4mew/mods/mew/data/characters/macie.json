@@ -1,0 +1,105 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-36,
+				-261
+			],
+			"anim": "singDOWN",
+			"fps": 22,
+			"name": "down",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				122,
+				-38
+			],
+			"anim": "singLEFT",
+			"fps": 22,
+			"name": "left",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-69,
+				-7
+			],
+			"anim": "singRIGHT",
+			"fps": 22,
+			"name": "right",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-5,
+				9
+			],
+			"anim": "singUP",
+			"fps": 22,
+			"name": "up",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				84,
+				96
+			],
+			"anim": "danceRight",
+			"fps": 22,
+			"name": "danceRight",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				84,
+				96
+			],
+			"anim": "danceLeft",
+			"fps": 22,
+			"name": "danceLeft",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/the_vessel",
+	"position": [
+		380,
+		-30
+	],
+	"dance_every": 1,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "face",
+	"gameover_character": null,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colour": -6356737,
+	"camera_position": [
+		-103,
+		2
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4.50000000000001,
+	"scale": 0.9,
+	"_editor_isPlayer": false
+}

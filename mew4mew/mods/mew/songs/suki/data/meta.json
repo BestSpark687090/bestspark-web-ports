@@ -1,0 +1,16 @@
+{
+	"freeplayIcon": "pinktes",
+	"freeplayColor": "0xfc03df",
+
+	"displayName": "Suki",
+	"hasBorder": false,
+	"border": "borderAlt",
+	"discordIcon": "heart",
+	"discordBG": "vessel",
+	
+	"charters": "Skiter",
+	"coders": "Mario M Opt",
+	"difficulties": ["hard"],
+	"composers":"adnerryee",	
+	"artists": "who dat"
+}

@@ -1,0 +1,16 @@
+{
+	"freeplayIcon": "pinktes",
+	"freeplayColor": "0xfc03df",
+
+	"displayName": "Cutie Mew Mew Magic",
+	"hasBorder": true,
+	"border": "borderPink",
+	"discordIcon": "mew_mew",
+	"discordBG": "room",
+	
+	"charters": "Skiter",
+	"coders": "Mario M Opt",
+	"difficulties": ["hard"],
+	"composers": "NetoNero & RiruChan",	
+	"artists": "Nesso & Blochy"
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="GF_Dialogue.png" width="2666" height="1266">
+	<SubTexture name="GF0000" x="1772" y="835" width="293" height="414" frameX="-0" frameY="-0" frameWidth="293" frameHeight="414"/>
+	<SubTexture name="GF CONFUSED0000" x="1469" y="1" width="293" height="414" frameX="-0" frameY="-0" frameWidth="293" frameHeight="414"/>
+	<SubTexture name="GF CONFUSED LOOP0000" x="286" y="1" width="293" height="423" frameX="-3" frameY="-0" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF CONFUSED LOOP0001" x="286" y="1" width="293" height="423" frameX="-3" frameY="-0" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF CONFUSED LOOP0002" x="1174" y="1" width="292" height="419" frameX="-0" frameY="-3" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF CONFUSED LOOP0003" x="1174" y="1" width="292" height="419" frameX="-0" frameY="-3" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF CONFUSED LOOP0004" x="885" y="851" width="293" height="414" frameX="-4" frameY="-8" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF CONFUSED LOOP0005" x="2061" y="1" width="295" height="413" frameX="-4" frameY="-9" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF DEMON0000" x="1476" y="835" width="293" height="414" frameX="-0" frameY="-0" frameWidth="293" frameHeight="414"/>
+	<SubTexture name="GF DEMON0001" x="1476" y="835" width="293" height="414" frameX="-0" frameY="-0" frameWidth="293" frameHeight="414"/>
+	<SubTexture name="GF DEMON0002" x="1765" y="1" width="293" height="414" frameX="-0" frameY="-0" frameWidth="293" frameHeight="414"/>
+	<SubTexture name="GF DEMON0003" x="1765" y="1" width="293" height="414" frameX="-0" frameY="-0" frameWidth="293" frameHeight="414"/>
+	<SubTexture name="GF DEMON LOOP0000" x="293" y="427" width="293" height="423" frameX="-3" frameY="-0" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF DEMON LOOP0001" x="293" y="427" width="293" height="423" frameX="-3" frameY="-0" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF DEMON LOOP0002" x="1179" y="423" width="292" height="419" frameX="-0" frameY="-3" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF DEMON LOOP0003" x="1179" y="423" width="292" height="419" frameX="-0" frameY="-3" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF DEMON LOOP0004" x="1474" y="418" width="293" height="414" frameX="-4" frameY="-8" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF DEMON LOOP0005" x="2066" y="417" width="295" height="413" frameX="-4" frameY="-9" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF EXCITED0000" x="885" y="426" width="291" height="422" frameX="-0" frameY="-0" frameWidth="292" frameHeight="422"/>
+	<SubTexture name="GF EXCITED LOOP0000" x="1" y="1" width="282" height="446" frameX="-10" frameY="-0" frameWidth="302" frameHeight="446"/>
+	<SubTexture name="GF EXCITED LOOP0001" x="1" y="1" width="282" height="446" frameX="-10" frameY="-0" frameWidth="302" frameHeight="446"/>
+	<SubTexture name="GF EXCITED LOOP0002" x="1" y="450" width="289" height="432" frameX="-0" frameY="-9" frameWidth="302" frameHeight="446"/>
+	<SubTexture name="GF EXCITED LOOP0003" x="1" y="450" width="289" height="432" frameX="-0" frameY="-9" frameWidth="302" frameHeight="446"/>
+	<SubTexture name="GF EXCITED LOOP0004" x="582" y="1" width="292" height="423" frameX="-7" frameY="-16" frameWidth="302" frameHeight="446"/>
+	<SubTexture name="GF EXCITED LOOP0005" x="877" y="1" width="294" height="422" frameX="-8" frameY="-17" frameWidth="302" frameHeight="446"/>
+	<SubTexture name="GF LOOP0000" x="589" y="427" width="293" height="423" frameX="-3" frameY="-0" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF LOOP0001" x="589" y="427" width="293" height="423" frameX="-3" frameY="-0" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF LOOP0002" x="1181" y="845" width="292" height="419" frameX="-0" frameY="-3" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF LOOP0003" x="1181" y="845" width="292" height="419" frameX="-0" frameY="-3" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF LOOP0004" x="1770" y="418" width="293" height="414" frameX="-4" frameY="-8" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF LOOP0005" x="2068" y="833" width="295" height="413" frameX="-4" frameY="-9" frameWidth="299" frameHeight="424"/>
+	<SubTexture name="GF SHOCK0000" x="2364" y="396" width="301" height="392" frameX="-84" frameY="-0" frameWidth="385" frameHeight="392"/>
+	<SubTexture name="GF SHOCK LOOP0000" x="293" y="853" width="284" height="411" frameX="-101" frameY="-0" frameWidth="390" frameHeight="412"/>
+	<SubTexture name="GF SHOCK LOOP0001" x="293" y="853" width="284" height="411" frameX="-101" frameY="-0" frameWidth="390" frameHeight="412"/>
+	<SubTexture name="GF SHOCK LOOP0002" x="580" y="853" width="297" height="396" frameX="-88" frameY="-11" frameWidth="390" frameHeight="412"/>
+	<SubTexture name="GF SHOCK LOOP0003" x="580" y="853" width="297" height="396" frameX="-88" frameY="-11" frameWidth="390" frameHeight="412"/>
+	<SubTexture name="GF SHOCK LOOP0004" x="2359" y="1" width="300" height="392" frameX="-86" frameY="-14" frameWidth="390" frameHeight="412"/>
+	<SubTexture name="GF SHOCK LOOP0005" x="2366" y="791" width="297" height="391" frameX="-93" frameY="-15" frameWidth="390" frameHeight="412"/>
+</TextureAtlas>

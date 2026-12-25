@@ -1,0 +1,32 @@
+{
+	"storyName": "Vs Raeal Freeplay",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"songs": [
+		[
+			"Real",
+			"raeal",
+			[
+				101,
+				100,
+				221
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Raeal Freeplay",
+	"hiddenUntilUnlocked": false
+}

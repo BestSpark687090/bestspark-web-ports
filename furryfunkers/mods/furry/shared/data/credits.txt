@@ -1,0 +1,42 @@
+Furry Funkers Cast
+Raeal the Protogen::real::The proot man himself!::https://raealtheprotogen.carrd.co::6564DD
+???::comingsoon::And more to come!\nFollow us on Twitter for updates.::https://twitter.com/FurFunkTeam::5B0080
+
+Furry Funkers Dev Team
+viral::viral::Director | Main Artist | Logo Design\nOriginal idea for game over theme::https://twitter.com/RealViralArtist::77C4E7
+Geo::geo::Music Director\nComposed all story mode instrumentals, as well as pause music "Fruity Friday"::::56E2FB
+Terionic::terios::Composed menu music, as well as vocals for Friendly Virus::https://twitter.com/Terionic2440::40B34E
+__Hawk::hawk::Composed and charted REAL\nLUA Programming help::https://twitter.com/__Hawkreal::8595E6
+NotHereBoi::log::Composed and charted Furchinery\nGeneral Programming Help | Made chromatics::https://www.nothereboi.com::801933
+ne_eo::neo::Code Optimization::https://twitter.com/Ne_Eo_Twitch::79CFE9
+SpeedyAquas::aqua::Will help with porting to Codename::::E54C4C
+Bromaster819::bro::::::4DC8DE
+Zimby::zimby::Team Motivator::::62C8E8
+Issac/Kybu::isaac::Additional Composer::::8A1C1C
+ecliptic::::Composed vocals for Protogenesis::::A1A1A1
+SnoWave::snowave::Programming Assistance::::A1A1A1
+
+Psych Engine Team
+Shadow Mario::shadowmario::Main Programmer and Head of Psych Engine::https://ko-fi.com/shadowmario::444444
+Riveren::riveren::Main Artist/Animator of Psych Engine::https://twitter.com/riverennn::14967B
+
+Former Engine Members
+bb-panzu::bb::Ex-Programmer of Psych Engine::https://twitter.com/bbsub3::3E813A
+
+Engine Contributors
+CrowPlexus::crowplexus::Input System v3, Major Help and Other PRs::https://twitter.com/crowplexus::A1A1A1
+Keoiki::keoiki::Note Splash Animations and Latin Alphabet::https://twitter.com/Keoiki_::D2D2D2
+SqirraRNG::sqirra::Crash Handler and Base code for\nChart Editor's Waveform::https://twitter.com/gedehari::E1843A
+EliteMasterEric::mastereric::Runtime Shaders support::https://twitter.com/EliteMasterEric::FFBD40
+PolybiusProxy::proxy::.MP4 Video Loader Library (hxCodec)::https://twitter.com/polybiusproxy::DCD294
+Tahir::tahir::Implementing & Maintaining SScript and Other PRs::https://twitter.com/tahirk618::A04397
+iFlicky::flicky::Composer of Psync and Tea Time\nMade the Dialogue Sounds::https://twitter.com/flicky_i::9E29CF
+KadeDev::kade::Fixed some issues on Chart Editor and Other PRs::https://twitter.com/kade0912::64A250
+superpowers04::superpowers04::LUA JIT Fork::https://twitter.com/superpowers04::B957ED
+CheemsAndFriends::::Creator of FlxAnimate::https://twitter.com/CheemsnFriendos::A1A1A1
+
+Funkin' Crew
+ninjamuffin99::ninjamuffin99::Programmer of Friday Night Funkin'::https://twitter.com/ninja_muffin99::CF2D2D
+PhantomArcade::phantomarcade::Animator of Friday Night Funkin'::https://twitter.com/PhantomArcade3K::FADC45
+evilsk8r::evilsk8r::Artist of Friday Night Funkin'::https://twitter.com/evilsk8r::5ABD4B
+kawaisprite::kawaisprite::Composer of Friday Night Funkin'::https://twitter.com/kawaisprite::378FC7

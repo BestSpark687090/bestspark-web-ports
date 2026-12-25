@@ -1,0 +1,50 @@
+{
+	"storyName": "Vs Raeal",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"ProtoGenesis",
+			"raeal",
+			[
+				101,
+				100,
+				221
+			]
+		],
+		[
+			"Friendly Virus",
+			"raeal",
+			[
+				101,
+				100,
+				221
+			]
+		],
+		[
+			"Furchinery",
+			"raeal",
+			[
+				101,
+				100,
+				221
+			]
+		]
+	],
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "Vs Raeal"
+}

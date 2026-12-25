@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="right_arrow.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="arrow_right0000" x="0" y="269" width="87" height="115" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0001" x="0" y="269" width="87" height="115" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0002" x="0" y="269" width="87" height="115" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0003" x="0" y="269" width="87" height="115" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0004" x="0" y="135" width="88" height="114" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0005" x="0" y="135" width="88" height="114" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0006" x="0" y="135" width="88" height="114" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0007" x="0" y="135" width="88" height="114" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0008" x="107" y="269" width="88" height="113" frameX="0" frameY="-1" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0009" x="107" y="269" width="88" height="113" frameX="0" frameY="-1" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0010" x="107" y="269" width="88" height="113" frameX="0" frameY="-1" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right0011" x="107" y="269" width="88" height="113" frameX="0" frameY="-1" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right_sel0000" x="0" y="0" width="88" height="115"/>
+	<SubTexture name="arrow_right_sel0001" x="0" y="0" width="88" height="115"/>
+	<SubTexture name="arrow_right_sel0002" x="108" y="134" width="87" height="113" frameX="0" frameY="-1" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right_sel0003" x="108" y="134" width="87" height="113" frameX="0" frameY="-1" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right_sel0004" x="108" y="0" width="87" height="114" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+	<SubTexture name="arrow_right_sel0005" x="108" y="0" width="87" height="114" frameX="0" frameY="0" frameWidth="88" frameHeight="115"/>
+</TextureAtlas>

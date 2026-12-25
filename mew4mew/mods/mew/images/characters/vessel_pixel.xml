@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="vessel_pixel.png">
+<SubTexture name="idle0000" x="44" y="0" width="23" height="41" frameX="-7" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="idle0001" x="44" y="0" width="23" height="41" frameX="-7" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="idle0002" x="44" y="0" width="23" height="41" frameX="-7" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="idle0003" x="44" y="0" width="23" height="41" frameX="-7" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="left0000" x="67" y="0" width="27" height="41" frameX="-1" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="left0001" x="0" y="43" width="26" height="41" frameX="-3" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="right0000" x="26" y="43" width="26" height="41" frameX="-9" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="right0001" x="52" y="43" width="23" height="41" frameX="-9" frameY="-7" frameWidth="32" frameHeight="50" />
+<SubTexture name="up0000" x="0" y="0" width="21" height="43" frameX="-8" frameY="-5" frameWidth="32" frameHeight="50" />
+<SubTexture name="up0001" x="21" y="0" width="23" height="42" frameX="-7" frameY="-6" frameWidth="32" frameHeight="50" />
+<SubTexture name="down0000" x="118" y="0" width="25" height="38" frameX="-6" frameY="-10" frameWidth="32" frameHeight="50" />
+<SubTexture name="down0001" x="94" y="0" width="24" height="40" frameX="-7" frameY="-8" frameWidth="32" frameHeight="50" />
+</TextureAtlas>

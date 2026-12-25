@@ -1,0 +1,14 @@
+{
+	"directory": "raeal",
+	"defaultZoom": 0.5,
+	"stageUI": "",
+
+	"boyfriend": [2500, 1000],
+	"girlfriend": [1900, 950],
+	"opponent": [1125, 1000],
+
+	"camera_boyfriend": [-200, 0],
+	"camera_opponent": [200, 0],
+	"camera_girlfriend": [0, 0],
+	"camera_speed": 1
+}

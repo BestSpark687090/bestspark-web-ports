@@ -1,0 +1,16 @@
+{
+	"freeplayIcon": "pinktes",
+	"freeplayColor": "0xfc03df",
+
+	"displayName": "Mew 4 Mew [Meaner Mix]",
+	"hasBorder": true,
+	"border": "borderAlt",
+	"discordIcon": "mew_mew",
+	"discordBG": "school_night",
+	
+	"charters": "Skiter",
+	"coders": "Mario M Opt",
+	"difficulties": ["hard"],
+	"composers":"LunarzNova & adnerryee",	
+	"artists": "iHasa, kayycreation"
+}

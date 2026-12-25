@@ -1,0 +1,22 @@
+{
+  "title": "Breaker Bundle [V1]",
+  "mods": [
+    {
+      "id": "breaker",
+      "title": "Breaker Bundle [V1]",
+      "engine": "Ported by BestSpark687090",
+      "menuMusic": "shared/music/freakyMenu.ogg",
+      "menuBpm": 102,
+      "format": "psych",
+      "noteRGB": false,
+      "psychVersion": "0.6.3",
+      "versionText": "Snail Engine V: 0.4 (Breaker release)",
+      "mainMenu": [
+        "story_mode",
+        "freeplay",
+        "credits",
+        "options"
+      ]
+    }
+  ]
+}

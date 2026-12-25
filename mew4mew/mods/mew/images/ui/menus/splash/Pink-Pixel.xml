@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Pink-Pixel.png">
+<SubTexture name="Pink-Pixel idleDown0000" x="45" y="0" width="33" height="43" frameX="0" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel idleLeft0000" x="78" y="0" width="23" height="43" frameX="-7" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel idleRight0000" x="0" y="45" width="23" height="43" frameX="-3" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel idleUp0000" x="23" y="45" width="33" height="43" frameX="0" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkDown0000" x="56" y="45" width="33" height="43" frameX="0" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkDown0001" x="101" y="0" width="33" height="43" frameX="0" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkDown0002" x="56" y="45" width="33" height="43" frameX="0" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkDown0003" x="101" y="43" width="33" height="43" frameX="0" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkLeft0000" x="0" y="88" width="23" height="43" frameX="-7" frameY="0" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkLeft0001" x="167" y="0" width="23" height="41" frameX="-7" frameY="-1" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkLeft0002" x="23" y="88" width="24" height="43" frameX="-7" frameY="0" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkLeft0003" x="167" y="41" width="23" height="41" frameX="-7" frameY="-1" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkRight0000" x="47" y="88" width="23" height="43" frameX="-3" frameY="0" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkRight0001" x="167" y="82" width="23" height="41" frameX="-3" frameY="-1" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkRight0002" x="47" y="88" width="23" height="43" frameX="-3" frameY="0" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkRight0003" x="0" y="131" width="23" height="41" frameX="-3" frameY="-1" frameWidth="33" frameHeight="43" />
+<SubTexture name="Pink-Pixel walkUp0000" x="70" y="88" width="33" height="43" frameX="0" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkUp0001" x="134" y="0" width="33" height="43" frameX="0" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkUp0002" x="70" y="88" width="33" height="43" frameX="0" frameY="0" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel walkUp0003" x="134" y="43" width="33" height="43" frameX="0" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel run0000" x="99" y="131" width="38" height="36" frameX="0" frameY="0" frameWidth="38" frameHeight="38" />
+<SubTexture name="Pink-Pixel run0001" x="23" y="131" width="38" height="37" frameX="0" frameY="-1" frameWidth="38" frameHeight="38" />
+<SubTexture name="Pink-Pixel run0002" x="61" y="131" width="38" height="37" frameX="0" frameY="0" frameWidth="38" frameHeight="38" />
+<SubTexture name="Pink-Pixel kiss0000" x="0" y="0" width="23" height="45" frameX="-5" frameY="-1" frameWidth="41" frameHeight="46" />
+<SubTexture name="Pink-Pixel kiss0001" x="23" y="0" width="22" height="45" frameX="-5" frameY="-1" frameWidth="41" frameHeight="46" />
+<SubTexture name="Pink-Pixel laugh0000" x="103" y="88" width="31" height="42" frameX="-2" frameY="-2" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0001" x="134" y="86" width="31" height="43" frameX="-2" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0002" x="103" y="88" width="31" height="42" frameX="-2" frameY="-2" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0003" x="134" y="86" width="31" height="43" frameX="-2" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0004" x="103" y="88" width="31" height="42" frameX="-2" frameY="-2" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0005" x="134" y="86" width="31" height="43" frameX="-2" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0006" x="103" y="88" width="31" height="42" frameX="-2" frameY="-2" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0007" x="134" y="86" width="31" height="43" frameX="-2" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0008" x="103" y="88" width="31" height="42" frameX="-2" frameY="-2" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0009" x="134" y="86" width="31" height="43" frameX="-2" frameY="-1" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0010" x="103" y="88" width="31" height="42" frameX="-2" frameY="-2" frameWidth="33" frameHeight="44" />
+<SubTexture name="Pink-Pixel laugh0011" x="134" y="86" width="31" height="43" frameX="-2" frameY="-1" frameWidth="33" frameHeight="44" />
+</TextureAtlas>

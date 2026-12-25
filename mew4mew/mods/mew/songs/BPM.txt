@@ -1,0 +1,3 @@
+Cutie: 180
+Mew: 148
+Vessel: 177
