@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="meatboy.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="meatdown0000" x="0" y="0" width="707" height="529"/>
+	<SubTexture name="meatdown0001" x="712" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0002" x="712" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0003" x="1408" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0004" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0005" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0006" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0007" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0008" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0009" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0010" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0011" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0012" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0013" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0014" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0015" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0016" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0017" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0018" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatdown0019" x="2104" y="0" width="685" height="529" frameX="0" frameY="0" frameWidth="707" frameHeight="529"/>
+	<SubTexture name="meatidle0000" x="0" y="536" width="685" height="529"/>
+	<SubTexture name="meatidle0001" x="696" y="536" width="685" height="529"/>
+	<SubTexture name="meatidle0002" x="696" y="536" width="685" height="529"/>
+	<SubTexture name="meatidle0003" x="1392" y="536" width="685" height="529"/>
+	<SubTexture name="meatidle0004" x="2088" y="536" width="685" height="529"/>
+	<SubTexture name="meatidle0005" x="1392" y="536" width="685" height="529"/>
+	<SubTexture name="meatidle0006" x="0" y="1072" width="685" height="529"/>
+	<SubTexture name="meatidle0007" x="696" y="1072" width="685" height="529"/>
+	<SubTexture name="meatidle0008" x="696" y="1072" width="685" height="529"/>
+	<SubTexture name="meatleft0000" x="1392" y="1072" width="685" height="529"/>
+	<SubTexture name="meatleft0001" x="2088" y="1072" width="685" height="529"/>
+	<SubTexture name="meatleft0002" x="2088" y="1072" width="685" height="529"/>
+	<SubTexture name="meatleft0003" x="0" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0004" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0005" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0006" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0007" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0008" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0009" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0010" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0011" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0012" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0013" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0014" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0015" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0016" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0017" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0018" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatleft0019" x="696" y="1608" width="685" height="529"/>
+	<SubTexture name="meatright0000" x="1392" y="1608" width="685" height="529"/>
+	<SubTexture name="meatright0001" x="2088" y="1608" width="685" height="529"/>
+	<SubTexture name="meatright0002" x="2088" y="1608" width="685" height="529"/>
+	<SubTexture name="meatright0003" x="0" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0004" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0005" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0006" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0007" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0008" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0009" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0010" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0011" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0012" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0013" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0014" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0015" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0016" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0017" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0018" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatright0019" x="696" y="2144" width="685" height="529"/>
+	<SubTexture name="meatup0000" x="1392" y="2144" width="685" height="529"/>
+	<SubTexture name="meatup0001" x="2088" y="2144" width="685" height="529"/>
+	<SubTexture name="meatup0002" x="2088" y="2144" width="685" height="529"/>
+	<SubTexture name="meatup0003" x="0" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0004" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0005" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0006" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0007" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0008" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0009" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0010" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0011" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0012" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0013" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0014" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0015" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0016" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0017" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0018" x="696" y="2680" width="685" height="529"/>
+	<SubTexture name="meatup0019" x="696" y="2680" width="685" height="529"/>
+</TextureAtlas>

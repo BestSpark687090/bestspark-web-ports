@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="globo4.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="globo40000" x="0" y="4832" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40001" x="0" y="4832" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40002" x="0" y="4832" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40003" x="0" y="4832" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40004" x="0" y="0" width="2988" height="2405"/>
+	<SubTexture name="globo40005" x="0" y="0" width="2988" height="2405"/>
+	<SubTexture name="globo40006" x="0" y="0" width="2988" height="2405"/>
+	<SubTexture name="globo40007" x="0" y="0" width="2988" height="2405"/>
+	<SubTexture name="globo40008" x="0" y="7240" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40009" x="0" y="7240" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40010" x="0" y="7240" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40011" x="0" y="7240" width="2988" height="2404" frameX="0" frameY="0" frameWidth="2988" frameHeight="2405"/>
+	<SubTexture name="globo40012" x="0" y="2416" width="2988" height="2405"/>
+	<SubTexture name="globo40013" x="0" y="2416" width="2988" height="2405"/>
+	<SubTexture name="globo40014" x="0" y="2416" width="2988" height="2405"/>
+	<SubTexture name="globo40015" x="0" y="2416" width="2988" height="2405"/>
+</TextureAtlas>

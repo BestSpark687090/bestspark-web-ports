@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="povcolumnaizq.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="columna izq0000" x="0" y="0" width="249" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0001" x="256" y="0" width="283" height="2081" frameX="-5" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0002" x="544" y="0" width="283" height="2081" frameX="-5" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0003" x="832" y="0" width="259" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0004" x="1096" y="0" width="264" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0005" x="1368" y="0" width="264" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0006" x="1640" y="0" width="262" height="2081" frameX="0" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0007" x="1640" y="0" width="262" height="2081" frameX="0" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0008" x="1912" y="0" width="249" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0009" x="2168" y="0" width="265" height="2081" frameX="-6" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0010" x="2440" y="0" width="265" height="2081" frameX="-6" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0011" x="0" y="2088" width="249" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0012" x="256" y="2088" width="249" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0013" x="512" y="2088" width="249" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0014" x="768" y="2088" width="249" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0015" x="0" y="0" width="249" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0016" x="256" y="0" width="283" height="2081" frameX="-5" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0017" x="544" y="0" width="283" height="2081" frameX="-5" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0018" x="832" y="0" width="259" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+	<SubTexture name="columna izq0019" x="1096" y="0" width="264" height="2081" frameX="-13" frameY="0" frameWidth="288" frameHeight="2081"/>
+</TextureAtlas>

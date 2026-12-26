@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tmkplaya.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="tmk_down0000" x="0" y="3952" width="655" height="825" frameX="0" frameY="-31" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0001" x="0" y="3952" width="655" height="825" frameX="0" frameY="-31" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0002" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0003" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0004" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0005" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0006" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0007" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0008" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0009" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0010" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_down0011" x="1328" y="3048" width="635" height="856" frameX="-11" frameY="0" frameWidth="655" frameHeight="856"/>
+	<SubTexture name="tmk_idle0000" x="1288" y="2136" width="603" height="898"/>
+	<SubTexture name="tmk_idle0001" x="1288" y="2136" width="603" height="898"/>
+	<SubTexture name="tmk_idle0002" x="1288" y="2136" width="603" height="898"/>
+	<SubTexture name="tmk_idle0003" x="1288" y="2136" width="603" height="898"/>
+	<SubTexture name="tmk_idle0004" x="1896" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_idle0005" x="1896" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_idle0006" x="1896" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_idle0007" x="1896" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_idle0008" x="2504" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_idle0009" x="2504" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_idle0010" x="2504" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_idle0011" x="2504" y="2136" width="602" height="898" frameX="0" frameY="0" frameWidth="603" frameHeight="898"/>
+	<SubTexture name="tmk_left0000" x="0" y="3048" width="712" height="898" frameX="0" frameY="-6" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0001" x="0" y="3048" width="712" height="898" frameX="0" frameY="-6" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0002" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0003" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0004" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0005" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0006" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0007" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0008" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0009" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0010" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_left0011" x="608" y="2136" width="673" height="902" frameX="-28" frameY="0" frameWidth="712" frameHeight="904"/>
+	<SubTexture name="tmk_right0000" x="1968" y="3048" width="766" height="841" frameX="-3" frameY="0" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0001" x="1968" y="3048" width="766" height="841" frameX="-3" frameY="0" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0002" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0003" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0004" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0005" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0006" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0007" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0008" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0009" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0010" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_right0011" x="2744" y="3048" width="783" height="833" frameX="0" frameY="-6" frameWidth="783" frameHeight="841"/>
+	<SubTexture name="tmk_up0000" x="0" y="0" width="536" height="1211" frameX="-24" frameY="0" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0001" x="0" y="0" width="536" height="1211" frameX="-24" frameY="0" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0002" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0003" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0004" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0005" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0006" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0007" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0008" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0009" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0010" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_up0011" x="544" y="0" width="573" height="1161" frameX="0" frameY="-46" frameWidth="573" frameHeight="1211"/>
+	<SubTexture name="tmk_voice0000" x="0" y="2136" width="603" height="907" frameX="-34" frameY="-25" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0001" x="0" y="2136" width="603" height="907" frameX="-34" frameY="-25" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0002" x="720" y="3048" width="603" height="898" frameX="-34" frameY="-34" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0003" x="720" y="3048" width="603" height="898" frameX="-34" frameY="-34" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0004" x="1128" y="0" width="630" height="934" frameX="0" frameY="0" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0005" x="1768" y="0" width="590" height="934" frameX="-40" frameY="0" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0006" x="2976" y="0" width="623" height="916" frameX="-20" frameY="-16" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0007" x="0" y="1216" width="614" height="916" frameX="-29" frameY="-16" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0008" x="2368" y="0" width="603" height="917" frameX="-34" frameY="-15" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0009" x="2368" y="0" width="603" height="917" frameX="-34" frameY="-15" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0010" x="1232" y="1216" width="603" height="912" frameX="-34" frameY="-20" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0011" x="1840" y="1216" width="603" height="912" frameX="-34" frameY="-20" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0012" x="2448" y="1216" width="603" height="912" frameX="-34" frameY="-20" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0013" x="624" y="1216" width="603" height="916" frameX="-34" frameY="-16" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0014" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0015" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0016" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0017" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0018" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0019" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0020" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0021" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+	<SubTexture name="tmk_voice0022" x="3056" y="1216" width="611" height="909" frameX="-31" frameY="-23" frameWidth="643" frameHeight="934"/>
+</TextureAtlas>

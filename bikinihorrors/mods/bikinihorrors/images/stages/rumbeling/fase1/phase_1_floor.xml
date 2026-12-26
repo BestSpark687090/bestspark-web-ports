@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="phase_1_floor.png"><SubTexture name="idle0000" x="0" y="0" width="5477" height="2293" frameX="-68" frameY="-3" frameWidth="5669" frameHeight="2376" />
+<SubTexture name="idle0001" x="0" y="0" width="5477" height="2293" frameX="-68" frameY="-3" frameWidth="5669" frameHeight="2376" />
+<SubTexture name="idle0002" x="0" y="4384" width="5421" height="2068" frameX="-68" frameY="-3" frameWidth="5669" frameHeight="2376" />
+<SubTexture name="idle0003" x="0" y="4384" width="5421" height="2068" frameX="-68" frameY="-3" frameWidth="5669" frameHeight="2376" />
+<SubTexture name="idle0004" x="0" y="2304" width="5504" height="2072" frameX="-68" frameY="-3" frameWidth="5669" frameHeight="2376" />
+<SubTexture name="idle0005" x="0" y="2304" width="5504" height="2072" frameX="-68" frameY="-3" frameWidth="5669" frameHeight="2376" />
+</TextureAtlas>

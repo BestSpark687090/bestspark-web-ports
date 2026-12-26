@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="kennysfront.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="loop0001" x="0" y="0" width="3956" height="534"/>
+	<SubTexture name="loop0000" x="0" y="544" width="3956" height="534" pivotX="1177" pivotY="572.4"/>
+	<SubTexture name="loop0002" x="0" y="1088" width="3956" height="534"/>
+	<SubTexture name="loop0003" x="0" y="1632" width="3956" height="534"/>
+	<SubTexture name="loop0004" x="0" y="2176" width="3956" height="534"/>
+	<SubTexture name="loop0005" x="0" y="2720" width="3956" height="534"/>
+	<SubTexture name="loop0006" x="0" y="3264" width="3956" height="534"/>
+	<SubTexture name="loop0007" x="0" y="3808" width="3956" height="534"/>
+	<SubTexture name="loop0008" x="0" y="4352" width="3956" height="534"/>
+	<SubTexture name="loop0009" x="0" y="4896" width="3956" height="534"/>
+	<SubTexture name="loop0010" x="0" y="5440" width="3956" height="534"/>
+	<SubTexture name="loop0011" x="0" y="5984" width="3956" height="534"/>
+	<SubTexture name="loop0012" x="0" y="6528" width="3956" height="534"/>
+	<SubTexture name="loop0013" x="0" y="7072" width="3956" height="534"/>
+	<SubTexture name="loop0014" x="0" y="7616" width="3956" height="534"/>
+	<SubTexture name="loop0015" x="0" y="8160" width="3956" height="534"/>
+	<SubTexture name="loop0016" x="0" y="8704" width="3956" height="534"/>
+	<SubTexture name="loop0017" x="0" y="9248" width="3956" height="534"/>
+	<SubTexture name="loop0018" x="0" y="9792" width="3956" height="534"/>
+	<SubTexture name="loop0019" x="0" y="10336" width="3956" height="534"/>
+	<SubTexture name="loop0020" x="0" y="10880" width="3956" height="534"/>
+	<SubTexture name="loop0021" x="0" y="11424" width="3956" height="534"/>
+	<SubTexture name="loop0022" x="0" y="11968" width="3956" height="534"/>
+	<SubTexture name="loop0023" x="0" y="12512" width="3956" height="534"/>
+	<SubTexture name="suprised0000" x="3960" y="12512" width="1774" height="523" pivotX="79.75" pivotY="572.35"/>
+	<SubTexture name="suprised0001" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0002" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0003" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0004" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0005" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0006" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0007" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0008" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0009" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0010" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0011" x="3960" y="12512" width="1774" height="523"/>
+	<SubTexture name="suprised0012" x="3960" y="12512" width="1774" height="523"/>
+</TextureAtlas>

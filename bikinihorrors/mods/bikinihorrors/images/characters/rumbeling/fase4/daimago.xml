@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="daimago.png"><SubTexture name="idle0000" x="0" y="3864" width="1783" height="1796" frameX="-2074" frameY="-2330" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0001" x="0" y="3864" width="1783" height="1796" frameX="-2074" frameY="-2330" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0002" x="0" y="3864" width="1783" height="1796" frameX="-2074" frameY="-2330" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0003" x="3512" y="3864" width="1706" height="1739" frameX="-2074" frameY="-2387" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0004" x="3512" y="3864" width="1706" height="1739" frameX="-2074" frameY="-2387" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0005" x="3512" y="3864" width="1706" height="1739" frameX="-2074" frameY="-2387" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0006" x="1792" y="3864" width="1713" height="1768" frameX="-2074" frameY="-2358" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0007" x="1792" y="3864" width="1713" height="1768" frameX="-2074" frameY="-2358" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="idle0008" x="1792" y="3864" width="1713" height="1768" frameX="-2074" frameY="-2358" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="left0000" x="1904" y="2008" width="1861" height="1815" frameX="-1894" frameY="-2342" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="left0001" x="1904" y="2008" width="1861" height="1815" frameX="-1894" frameY="-2342" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="left0002" x="3776" y="2008" width="1857" height="1815" frameX="-1904" frameY="-2342" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="left0003" x="3776" y="2008" width="1857" height="1815" frameX="-1904" frameY="-2342" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="up0000" x="0" y="0" width="1902" height="1997" frameX="-2038" frameY="-2175" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="up0001" x="0" y="0" width="1902" height="1997" frameX="-2038" frameY="-2175" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="up0002" x="0" y="2008" width="1896" height="1847" frameX="-2044" frameY="-2325" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="up0003" x="0" y="2008" width="1896" height="1847" frameX="-2044" frameY="-2325" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="down0000" x="0" y="7384" width="2012" height="1518" frameX="-2082" frameY="-2583" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="down0001" x="0" y="7384" width="2012" height="1518" frameX="-2082" frameY="-2583" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="down0002" x="3616" y="5664" width="2005" height="1633" frameX="-2081" frameY="-2487" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="down0003" x="3616" y="5664" width="2005" height="1633" frameX="-2081" frameY="-2487" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="right0000" x="0" y="5664" width="1895" height="1715" frameX="-2102" frameY="-2411" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="right0001" x="0" y="5664" width="1895" height="1715" frameX="-2102" frameY="-2411" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="right0002" x="1904" y="5664" width="1701" height="1710" frameX="-2079" frameY="-2416" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="right0003" x="1904" y="5664" width="1701" height="1710" frameX="-2079" frameY="-2416" frameWidth="7789" frameHeight="4172" />
+<SubTexture name="lanzar0000" x="1912" y="0" width="1505" height="1984" frameX="-71" frameY="0" frameWidth="1579" frameHeight="1984" />
+<SubTexture name="lanzar0001" x="1912" y="0" width="1505" height="1984" frameX="-71" frameY="0" frameWidth="1579" frameHeight="1984" />
+<SubTexture name="lanzar0002" x="3424" y="0" width="1579" height="1972" frameX="0" frameY="-4" frameWidth="1579" frameHeight="1984" />
+<SubTexture name="lanzar0003" x="3424" y="0" width="1579" height="1972" frameX="0" frameY="-4" frameWidth="1579" frameHeight="1984" />
+<SubTexture name="lanzar0004" x="3424" y="0" width="1579" height="1972" frameX="0" frameY="-4" frameWidth="1579" frameHeight="1984" />
+<SubTexture name="lanzar0005" x="3424" y="0" width="1579" height="1972" frameX="0" frameY="-4" frameWidth="1579" frameHeight="1984" />
+</TextureAtlas>

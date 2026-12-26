@@ -1,0 +1,32 @@
+<TextureAtlas imagePath="gf-car.png">
+<SubTexture name="GF Dancing Beat Hair blowing CAR0000" x="0" y="0" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0001" x="471" y="0" width="469" height="352" frameX="0" frameY="-1" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0002" x="942" y="0" width="511" height="352" frameX="0" frameY="-1" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0003" x="1455" y="0" width="464" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0004" x="1921" y="0" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0005" x="2392" y="0" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0006" x="2863" y="0" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0007" x="3376" y="0" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0008" x="0" y="354" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0009" x="513" y="354" width="464" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0010" x="979" y="354" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0011" x="1450" y="354" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0012" x="1921" y="354" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0013" x="2434" y="354" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0014" x="2905" y="354" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0015" x="3418" y="354" width="464" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0016" x="0" y="708" width="469" height="352" frameX="0" frameY="-1" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0017" x="471" y="708" width="469" height="352" frameX="0" frameY="-1" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0018" x="942" y="708" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0019" x="1455" y="708" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0020" x="1926" y="708" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0021" x="2439" y="708" width="464" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0022" x="2905" y="708" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0023" x="3376" y="708" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0024" x="0" y="1062" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0025" x="513" y="1062" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0026" x="984" y="1062" width="511" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0027" x="1497" y="1062" width="464" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0028" x="1963" y="1062" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+<SubTexture name="GF Dancing Beat Hair blowing CAR0029" x="2434" y="1062" width="469" height="352" frameX="0" frameY="0" frameWidth="511" frameHeight="353"/>
+</TextureAtlas>

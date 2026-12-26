@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="vagon1.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="vagon1_final instancia 10000" x="0" y="0" width="1820" height="2924"/>
+	<SubTexture name="vagon1_final instancia 10001" x="0" y="2928" width="1820" height="2916" frameX="0" frameY="0" frameWidth="1820" frameHeight="2924"/>
+	<SubTexture name="vagon1_final instancia 10002" x="1824" y="0" width="1820" height="2918" frameX="0" frameY="0" frameWidth="1820" frameHeight="2924"/>
+</TextureAtlas>

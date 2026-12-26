@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="guaterdemontransform.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="transform0000" x="0" y="0" width="451" height="1284" pivotX="91" pivotY="1133.5"/>
+	<SubTexture name="transform0001" x="456" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0002" x="456" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0003" x="912" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0004" x="1368" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0005" x="1824" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0006" x="2280" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0007" x="2736" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0008" x="3192" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0009" x="3648" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0010" x="4104" y="0" width="451" height="1284"/>
+	<SubTexture name="transform0011" x="0" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0012" x="456" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0013" x="912" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0014" x="1368" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0015" x="1824" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0016" x="2280" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0017" x="2736" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0018" x="3192" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0019" x="3648" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0020" x="3648" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0021" x="4104" y="1288" width="451" height="1284"/>
+	<SubTexture name="transform0022" x="0" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0023" x="456" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0024" x="456" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0025" x="912" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0026" x="912" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0027" x="912" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0028" x="912" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0029" x="1368" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0030" x="1824" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0031" x="2280" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0032" x="2736" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0033" x="3192" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0034" x="3648" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0035" x="2736" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0036" x="3192" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0037" x="3648" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0038" x="2736" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0039" x="3192" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0040" x="3648" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0041" x="2736" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0042" x="3192" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0043" x="4104" y="2576" width="451" height="1284"/>
+	<SubTexture name="transform0044" x="0" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0045" x="456" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0046" x="912" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0047" x="1368" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0048" x="1824" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0049" x="2280" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0050" x="2736" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0051" x="1824" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0052" x="2280" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0053" x="2736" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0054" x="1824" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0055" x="2280" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0056" x="2736" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0057" x="1824" y="3864" width="451" height="1284"/>
+	<SubTexture name="transform0058" x="2280" y="3864" width="451" height="1284"/>
+</TextureAtlas>

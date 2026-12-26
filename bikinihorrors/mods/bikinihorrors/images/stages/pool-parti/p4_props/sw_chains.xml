@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sw_chains.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="chains0000" x="0" y="0" width="4066" height="2351"/>
+	<SubTexture name="chains0001" x="0" y="0" width="4066" height="2351"/>
+	<SubTexture name="chains0002" x="0" y="0" width="4066" height="2351"/>
+	<SubTexture name="chains0003" x="0" y="0" width="4066" height="2351"/>
+	<SubTexture name="chains0004" x="0" y="0" width="4066" height="2351"/>
+	<SubTexture name="chains0005" x="0" y="0" width="4066" height="2351"/>
+	<SubTexture name="chains0006" x="0" y="0" width="4066" height="2351"/>
+	<SubTexture name="chains0007" x="0" y="2360" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+	<SubTexture name="chains0008" x="0" y="2360" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+	<SubTexture name="chains0009" x="0" y="2360" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+	<SubTexture name="chains0010" x="0" y="2360" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+	<SubTexture name="chains0011" x="0" y="2360" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+	<SubTexture name="chains0012" x="0" y="2360" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+	<SubTexture name="chains0013" x="0" y="4720" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+	<SubTexture name="chains0014" x="0" y="4720" width="4065" height="2349" frameX="-1" frameY="-1" frameWidth="4066" frameHeight="2351"/>
+</TextureAtlas>

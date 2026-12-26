@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="horror_corrupt.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="horror_down0000" x="0" y="2904" width="865" height="608" frameX="0" frameY="-29" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0001" x="0" y="2904" width="865" height="608" frameX="0" frameY="-29" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0002" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0003" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0004" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0005" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0006" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0007" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0008" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0009" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0010" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0011" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0012" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0013" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_down0014" x="928" y="2256" width="859" height="637" frameX="-19" frameY="0" frameWidth="878" frameHeight="637"/>
+	<SubTexture name="horror_idle0000" x="616" y="888" width="681" height="668"/>
+	<SubTexture name="horror_idle0001" x="616" y="888" width="681" height="668"/>
+	<SubTexture name="horror_idle0002" x="616" y="888" width="681" height="668"/>
+	<SubTexture name="horror_idle0003" x="616" y="888" width="681" height="668"/>
+	<SubTexture name="horror_idle0004" x="0" y="1584" width="630" height="666" frameX="-51" frameY="-1" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_idle0005" x="0" y="1584" width="630" height="666" frameX="-51" frameY="-1" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_idle0006" x="0" y="1584" width="630" height="666" frameX="-51" frameY="-1" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_idle0007" x="0" y="1584" width="630" height="666" frameX="-51" frameY="-1" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_idle0008" x="1304" y="888" width="629" height="668" frameX="-51" frameY="0" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_idle0009" x="1304" y="888" width="629" height="668" frameX="-51" frameY="0" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_idle0010" x="1304" y="888" width="629" height="668" frameX="-51" frameY="0" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_idle0011" x="1304" y="888" width="629" height="668" frameX="-51" frameY="0" frameWidth="681" frameHeight="668"/>
+	<SubTexture name="horror_left0000" x="1296" y="0" width="603" height="714" frameX="-13" frameY="0" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0001" x="1296" y="0" width="603" height="714" frameX="-13" frameY="0" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0002" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0003" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0004" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0005" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0006" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0007" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0008" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0009" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_left0010" x="0" y="888" width="612" height="687" frameX="0" frameY="-28" frameWidth="616" frameHeight="715"/>
+	<SubTexture name="horror_right0000" x="0" y="2256" width="919" height="641" frameX="0" frameY="-25" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0001" x="0" y="2256" width="919" height="641" frameX="0" frameY="-25" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0002" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0003" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0004" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0005" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0006" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0007" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0008" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_right0009" x="640" y="1584" width="875" height="665" frameX="-8" frameY="0" frameWidth="919" frameHeight="666"/>
+	<SubTexture name="horror_up0000" x="0" y="0" width="603" height="881" frameX="-9" frameY="0" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0001" x="0" y="0" width="603" height="881" frameX="-9" frameY="0" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0002" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0003" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0004" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0005" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0006" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0007" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0008" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0009" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+	<SubTexture name="horror_up0010" x="608" y="0" width="684" height="827" frameX="0" frameY="-53" frameWidth="684" frameHeight="881"/>
+</TextureAtlas>

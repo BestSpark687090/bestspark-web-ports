@@ -1,0 +1,12 @@
+{
+  "title": "Bikini Horrors V3",
+  "mods": [
+    {
+      "id": "bikinihorrors",
+      "title": "Bikini Horrors V3",
+      "engine": "Ported by BestSpark687090",
+      "format": "codename",
+      "menuBpm": 102
+    }
+  ]
+}

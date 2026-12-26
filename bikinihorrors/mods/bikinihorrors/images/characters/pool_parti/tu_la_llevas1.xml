@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tu la llevas1.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="tulallevas0000" x="0" y="0" width="519" height="578" pivotX="266.4" pivotY="578.15"/>
+	<SubTexture name="tulallevas0001" x="528" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0002" x="1056" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0003" x="1584" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0004" x="2112" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0005" x="2640" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0006" x="3168" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0007" x="3696" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0008" x="4224" y="0" width="519" height="578"/>
+	<SubTexture name="tulallevas0009" x="0" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0010" x="528" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0011" x="1056" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0012" x="1584" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0013" x="2112" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0014" x="2640" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0015" x="3168" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0016" x="3696" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0017" x="4224" y="584" width="519" height="578"/>
+	<SubTexture name="tulallevas0018" x="0" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0019" x="528" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0020" x="1056" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0021" x="1584" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0022" x="2112" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0023" x="2640" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0024" x="3168" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0025" x="3696" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0026" x="4224" y="1168" width="519" height="578"/>
+	<SubTexture name="tulallevas0027" x="0" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0028" x="528" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0029" x="1056" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0030" x="1584" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0031" x="2112" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0032" x="2640" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0033" x="3168" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0034" x="3696" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0035" x="4224" y="1752" width="519" height="578"/>
+	<SubTexture name="tulallevas0036" x="0" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0037" x="528" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0038" x="1056" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0039" x="1584" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0040" x="2112" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0041" x="2640" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0042" x="3168" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0043" x="3696" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0044" x="4224" y="2336" width="519" height="578"/>
+	<SubTexture name="tulallevas0045" x="0" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0046" x="528" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0047" x="1056" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0048" x="1584" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0049" x="2112" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0050" x="2640" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0051" x="3168" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0052" x="3696" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0053" x="4224" y="2920" width="519" height="578"/>
+	<SubTexture name="tulallevas0054" x="0" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0055" x="528" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0056" x="1056" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0057" x="1584" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0058" x="2112" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0059" x="2640" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0060" x="3168" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0061" x="3696" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0062" x="4224" y="3504" width="519" height="578"/>
+	<SubTexture name="tulallevas0063" x="0" y="4088" width="519" height="578"/>
+	<SubTexture name="tulallevas0064" x="528" y="4088" width="519" height="578"/>
+	<SubTexture name="tulallevas0065" x="1056" y="4088" width="519" height="578"/>
+	<SubTexture name="tulallevas0066" x="1584" y="4088" width="519" height="578"/>
+	<SubTexture name="tulallevas0067" x="2112" y="4088" width="519" height="578"/>
+	<SubTexture name="tulallevas0068" x="2640" y="4088" width="519" height="578"/>
+	<SubTexture name="tulallevas0069" x="3168" y="4088" width="519" height="578"/>
+	<SubTexture name="tulallevas0070" x="3696" y="4088" width="519" height="578"/>
+</TextureAtlas>

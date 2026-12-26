@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="fondo.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="fondo0000" x="0" y="0" width="2628" height="1153"/>
+	<SubTexture name="fondo0001" x="0" y="0" width="2628" height="1153"/>
+	<SubTexture name="fondo0002" x="0" y="0" width="2628" height="1153"/>
+	<SubTexture name="fondo0003" x="0" y="0" width="2628" height="1153"/>
+	<SubTexture name="fondo0004" x="0" y="1160" width="2614" height="1153" frameX="-9" frameY="0" frameWidth="2628" frameHeight="1153"/>
+	<SubTexture name="fondo0005" x="0" y="1160" width="2614" height="1153" frameX="-9" frameY="0" frameWidth="2628" frameHeight="1153"/>
+	<SubTexture name="fondo0006" x="0" y="1160" width="2614" height="1153" frameX="-9" frameY="0" frameWidth="2628" frameHeight="1153"/>
+	<SubTexture name="fondo0007" x="0" y="1160" width="2614" height="1153" frameX="-9" frameY="0" frameWidth="2628" frameHeight="1153"/>
+</TextureAtlas>

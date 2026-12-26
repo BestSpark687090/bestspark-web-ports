@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FNF Web Port</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/fengari-web.js"></script>
+<script src="vendor/hscript.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" width="1280" height="720"></canvas>
+
+  <section class="screen" id="boot">
+    <h1><span id="bootTitle">Friday Night Funkin'</span><small>web port</small></h1>
+    <p id="bootStatus">Reading mod…</p>
+    <button id="startBtn" hidden>Click to start</button>
+    <button id="unlockall" hidden onclick="(()=>{const k='cne_save_bikinihorrors',s=JSON.parse(localStorage.getItem(k)||'{}');s.data=Object.assign(s.data||{},{unlockedV2:true,megaMortalMode:false,correCorreMode:false,clearedSongs:'guater-game,f-is-for-fevil,infinete,sunderwater,catch-and-fish,bubbletwister,vash-a-morir,paracetamol,ups-me-caigo,rent-due,rumbeling,powerscaling,barnacles,made-in-china,steamunlocked,flintstone,pool-parti,mega-mortal-madness,i-am-back,wordle,fertility,so-retro,no-phone-zone,chromosome,daddatel,try-and-trong,aloha-aloha,unheard,go-to-eat,pneumonoultramicroscopicsilicovolcanoconiosis,carmaland-retake,pop-a-corn,spotting,kaka,ayuda-por-favor,la-playa,for-you-someday,corre-corre-que-te-pillo'.split(',')});localStorage.setItem(k,JSON.stringify(s));location.reload()})()">Unlock all (reloads frame)</button>
+  </section>
+
+  <section class="screen" id="loading" hidden>
+    <p id="loadStatus">Loading…</p>
+  </section>
+
+  <div id="toasts"></div>
+</div>
+</body>
+</html>
