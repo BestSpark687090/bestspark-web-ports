@@ -1,0 +1,204 @@
+{
+  "title": "FNF: Yoylecake Central",
+  "mods": [
+    {
+      "id": "yoylecake",
+      "title": "Yoylecake Central",
+      "engine": "Ported by BestSpark687090",
+      "menuMusic": "shared/music/freakyMenu.ogg",
+      "menuBpm": 102,
+      "format": "psych",
+      "noteRGB": false,
+      "psychVersion": "0.6.2",
+      "versionText": "FIRREEYYYYYYY ENGINE v0.6.2",
+      "menus": "yoylecake",
+      "introLines": {
+        "1": [
+          "vs BFDI yoylecake by..."
+        ],
+        "3": [
+          "vs BFDI yoylecake by...",
+          "FIREYYYYYYYY"
+        ],
+        "4": [],
+        "5": [
+          "Not associated",
+          "with"
+        ],
+        "+7": [
+          "newgrounds"
+        ],
+        "8": []
+      },
+      "freeplay": [
+        {
+          "id": "story",
+          "art": "StoryMode",
+          "songs": [
+            [
+              "Zeeky-Boogy-Doog",
+              "firey"
+            ],
+            [
+              "Skidoo",
+              "leafy"
+            ],
+            [
+              "Yoyleberries",
+              "bubble"
+            ],
+            [
+              "Bug-Intolerance",
+              "flower"
+            ],
+            [
+              "Evil-Look",
+              "evil-leafy"
+            ],
+            [
+              "Blocked-Up",
+              "lego-brick"
+            ],
+            [
+              "Melody",
+              "tune"
+            ],
+            [
+              "Batter",
+              "waffle"
+            ],
+            [
+              "Stupid-Murder",
+              "four"
+            ],
+            [
+              "Variable",
+              "x"
+            ],
+            [
+              "Tea-Pot",
+              "two"
+            ],
+            [
+              "Equations",
+              "equations"
+            ],
+            [
+              "Bowling-With-Explosions",
+              "watery"
+            ]
+          ]
+        },
+        {
+          "id": "objectshows",
+          "art": "ObjectShows",
+          "songs": [
+            [
+              "Fatslob",
+              "mephone"
+            ],
+            [
+              "Replay",
+              "party-hat"
+            ],
+            [
+              "Shooting-Keemstar",
+              "psvita"
+            ],
+            [
+              "Ah-A-Ah",
+              "parallelogram"
+            ],
+            [
+              "Self-Titled",
+              "liam"
+            ],
+            [
+              "Entry",
+              "orager"
+            ]
+          ]
+        },
+        {
+          "id": "parodies",
+          "art": "Parodies",
+          "songs": [
+            [
+              "Washable",
+              "find-marker"
+            ],
+            [
+              "Beefy-Die",
+              "beefy"
+            ],
+            [
+              "Only-Six",
+              "firey-wihy"
+            ],
+            [
+              "Illegal-Immigrant",
+              "stop-sign"
+            ]
+          ]
+        },
+        {
+          "id": "extra",
+          "art": "Extra",
+          "songs": [
+            [
+              "Disturbing-Footage",
+              "firey-underwear"
+            ],
+            [
+              "Consumption",
+              "mouth"
+            ],
+            [
+              "Plushified",
+              "firey-plush"
+            ],
+            [
+              "Yeah-I-Know",
+              "duo"
+            ],
+            [
+              "Large BBQ",
+              "ruby"
+            ],
+            [
+              "Lore",
+              "katyj98"
+            ],
+            [
+              "Newbie-Alliance",
+              "gelatinlolli"
+            ],
+            [
+              "Puppetry",
+              "leafy-af"
+            ]
+          ]
+        }
+      ],
+      "loadingArt": {
+        "overlay": "bolb1",
+        "images": [
+          "bolb2",
+          "bolb3",
+          "bolb4",
+          "bolb5",
+          "bolb6",
+          "bolb7",
+          "bolb8",
+          "bolb9",
+          "bolb10",
+          "bolb11",
+          "bolb12",
+          "bolb13",
+          "bolb14",
+          "bolb15"
+        ]
+      }
+    }
+  ]
+}

@@ -62,5 +62,7 @@
 {"name": "Jewelrift", "location": "jewelrift/Jewelrift.html", "image": "jewelrift/icon.jpg"},
 {"name": "FNF: Breaker Bundle", "location": "breaker/index.html", "image": "breaker/favicon.png"},
 {"name": "FNF: Mew4Mew", "location": "mew4mew/index.html", "image": "mew4mew/favicon.png"},
-{"name": "FNF: Furry Funkers", "location": "furryfunkers/index.html", "image": "furryfunkers/favicon.png"}
+{"name": "FNF: Furry Funkers", "location": "furryfunkers/index.html", "image": "furryfunkers/favicon.png"},
+{"name": "FNF: Bikini Horrors", "location": "bikinihorrors/index.html", "image": "bikinihorrors/favicon.png"},
+{"name": "FNF: Yoylecake Central", "location": "yoylecake/index.html", "image": "yoylecake/favicon.png"}
 ]

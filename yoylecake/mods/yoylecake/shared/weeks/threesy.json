@@ -1,0 +1,59 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "Hard",
+	"hideFreeplay": true,
+	"weekBackground": "stage3",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"Evil Look",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Blocked Up",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Melody",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Batter",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "Custom Week"
+}

@@ -1,0 +1,59 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "Hard",
+	"hideFreeplay": true,
+	"weekBackground": "stage4",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"songs": [
+		[
+			"Stupid Murder",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Variable",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Tea Pot",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Equations",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Custom Week",
+	"hiddenUntilUnlocked": false
+}
